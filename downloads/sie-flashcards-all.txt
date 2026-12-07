@@ -71,3 +71,101 @@ Secondary offering vs. follow-on offering	Secondary: existing holders sell their
 Blue-sky laws	State securities laws. Exchange-listed securities are exempt from state registration under federal law, but states can still go after fraud.	SIE::S1::1.4
 Due diligence	A reasonable investigation of the issuer by the people preparing the offering's disclosure.	SIE::S1::1.4
 Underwriting syndicate vs. selling group	Syndicate: underwriters that help the lead manager distribute a new issue. Selling group: other broker-dealers that help sell it.	SIE::S1::1.4
+Common vs. preferred stock	Common: votes, dividends, last in line. Preferred: usually no vote, paid dividends first, ahead of common in a liquidation.	SIE::S2::2.1
+Order of payment in a liquidation	Bondholders, then preferred stockholders, then common stockholders (who may get nothing).	SIE::S2::2.1
+Cumulative preferred	Missed dividends keep accruing and must be paid before common stockholders get any dividend.	SIE::S2::2.1
+Callable preferred	The company can buy the shares back at a set price.	SIE::S2::2.1
+Convertible preferred	The holder can exchange the shares for common stock.	SIE::S2::2.1
+Preemptive right	Existing shareholders may buy new shares before outsiders, in proportion to their holdings, to avoid dilution.	SIE::S2::2.1
+Rights (subscription rights)	Short-term right for existing shareholders to buy new shares, usually below the market price.	SIE::S2::2.1
+Warrant	Long-term right to buy shares at a set exercise price, often above the price when issued.	SIE::S2::2.1
+ADR	American Depositary Receipt: represents shares of a non-U.S. company held by a U.S. depositary bank; trades in U.S. dollars.	SIE::S2::2.1
+Sponsored vs. unsponsored ADR	Sponsored: the foreign company has an agreement with the depositary bank. Unsponsored: set up without the company's cooperation.	SIE::S2::2.1
+Stock split vs. reverse split	Split: more shares at a lower price. Reverse split: fewer shares at a higher price. Total value doesn't change.	SIE::S2::2.1
+Record date vs. ex-dividend date	Record date: you must be on the books to get the dividend. Ex-date: usually the record date; buy on or after it and the seller gets the dividend.	SIE::S2::2.1
+Treasury stock	Shares the company bought back. Issued but not outstanding.	SIE::S2::2.1
+Bond price vs. interest rates	Opposite directions. Rates up, prices down; rates down, prices up.	SIE::S2::2.2
+Current yield	Annual coupon ÷ current market price.	SIE::S2::2.2
+Discount vs. premium bond yields	Discount: YTM > current yield > coupon. Premium: coupon > current yield > YTM.	SIE::S2::2.2
+Yield to worst	The lower of yield to call and yield to maturity.	SIE::S2::2.2
+Investment grade	BBB- (S&P, Fitch) or Baa3 (Moody's) and above. Lower = high-yield, speculative.	SIE::S2::2.2
+Treasury bills, notes, bonds	Bills: 52 weeks or less, sold at a discount. Notes: 2-10 years. Bonds: 20 or 30 years. Notes and bonds pay interest every six months.	SIE::S2::2.2
+TIPS	Principal adjusts with inflation; interest is paid on the adjusted principal; at maturity you get the greater of adjusted or original principal.	SIE::S2::2.2
+Treasury interest taxes	Federal tax yes; state and local income tax no.	SIE::S2::2.2
+Ginnie Mae	The only federal agency whose MBS carry an explicit full faith and credit guarantee.	SIE::S2::2.2
+Prepayment risk	Rates fall, homeowners refinance, principal comes back early and must be reinvested at lower rates.	SIE::S2::2.2
+GO vs. revenue bond	GO: backed by the issuer's taxing power. Revenue: repaid from a project's income (tolls, fees).	SIE::S2::2.2
+Tax-equivalent yield	Muni yield ÷ (1 − tax rate).	SIE::S2::2.2
+Debenture	An unsecured corporate bond (no collateral).	SIE::S2::2.2
+Accrued interest	Interest earned since the last coupon. The buyer pays it to the seller.	SIE::S2::2.2
+Commercial paper	Unsecured, short-term corporate debt; up to 270 days; usually sold at a discount.	SIE::S2::2.2
+Call vs. put (buyer)	Call: right to buy at the strike. Put: right to sell at the strike.	SIE::S2::2.3
+Call vs. put (writer)	Call writer must sell at the strike if assigned. Put writer must buy at the strike if assigned.	SIE::S2::2.3
+Premium	Paid up front by the buyer to the seller; non-refundable.	SIE::S2::2.3
+Contract size	One contract generally = 100 shares. Multiply the premium by 100.	SIE::S2::2.3
+In the money	Call: stock above strike. Put: stock below strike.	SIE::S2::2.3
+Intrinsic vs. time value	Intrinsic = in-the-money amount. Time value = premium − intrinsic value.	SIE::S2::2.3
+Breakeven	Call: strike + premium. Put: strike − premium.	SIE::S2::2.3
+Unlimited loss	Writing an uncovered (naked) call.	SIE::S2::2.3
+Max loss for an option buyer	The premium paid.	SIE::S2::2.3
+Covered call	Own stock + sell call. Income, but gains capped. Max gain = strike − cost + premium.	SIE::S2::2.3
+Protective put / collar	Protective put: own stock + buy put (floor). Collar: own stock + buy put + sell call.	SIE::S2::2.3
+American vs. European	American: exercise any business day before expiration. European: only at expiration.	SIE::S2::2.3
+FINRA 2360 account steps	ODD at or before approval; written approval by a qualified principal; signed agreement within 15 days after approval.	SIE::S2::2.3
+Three types of investment companies	Face-amount certificate companies, unit investment trusts (UITs) and management companies (open-end or closed-end).	SIE::S2::2.4
+Open-end vs. closed-end	Open-end (mutual fund): continuous shares, redeemed at NAV. Closed-end: fixed shares from an IPO, trade on exchanges at a premium or discount to NAV.	SIE::S2::2.4
+Diversified fund (75-5-10)	75% of assets in holdings where no issuer is over 5% of fund assets or 10% of the issuer's voting stock.	SIE::S2::2.4
+NAV	(Assets − liabilities) ÷ shares outstanding. Computed at least once each business day.	SIE::S2::2.4
+Forward pricing	Orders fill at the next NAV computed after the order is received.	SIE::S2::2.4
+Sales charge %	(POP − NAV) ÷ POP. FINRA max: 8.5% of the offering price.	SIE::S2::2.4
+Share classes	A: front-end load, lower 12b-1. B: deferred charge that declines. C: level load (higher 12b-1, about 1% a year).	SIE::S2::2.4
+Breakpoints, LOI, ROA	Breakpoints: volume discounts on A-share loads. LOI: reach it within (usually) 13 months. ROA: count shares you already own.	SIE::S2::2.4
+No-load	No front-end or deferred load, and 12b-1 plus service fees of 0.25% a year or less.	SIE::S2::2.4
+Money market funds	Government and retail funds may keep a stable $1.00 NAV; institutional prime funds float. Not FDIC insured.	SIE::S2::2.4
+UIT	One-time offering of redeemable units; fixed, unmanaged portfolio; ends on a set date.	SIE::S2::2.4
+Variable annuity taxes	Earnings grow tax-deferred; withdrawals of earnings are ordinary income; 10% penalty before 59½.	SIE::S2::2.4
+Variable annuity costs	Surrender charges (often 6-8 years, declining), M&E charge (about 1.25% a year), fund expenses.	SIE::S2::2.4
+Section 1035 exchange	Swap one annuity for another without tax.	SIE::S2::2.4
+FINRA 2330	Deferred VAs: disclose surrender charges, M&E fees, tax penalty; check exchanges in past 36 months; principal review within 7 business days.	SIE::S2::2.4
+Municipal fund security	A municipal security that would be an investment company but for the government exemption. Examples: 529 savings plans, ABLE programs, LGIPs.	SIE::S2::2.5
+Who regulates 529 plan sales	MSRB rules apply to the dealers that sell them. Supervising principal: Series 51.	SIE::S2::2.5
+Two types of 529 plans	Education savings plans (investments, often mutual funds) and prepaid tuition plans (protect against rising tuition).	SIE::S2::2.5
+529 withdrawal taxes	Qualified: no federal tax on earnings. Non-qualified: earnings taxed as income + 10% penalty.	SIE::S2::2.5
+529 K-12 limit (2026)	$20,000 a year per student (was $10,000). Now covers tuition, books, tutoring, testing fees and more.	SIE::S2::2.5
+529 to Roth IRA	Up to $35,000 lifetime; 529 open more than 15 years; direct transfer; counts against the annual Roth limit.	SIE::S2::2.5
+ABLE accounts (2026)	Disability began before 46 (was 26); contributions generally up to $20,000; tax-free for qualified disability expenses.	SIE::S2::2.5
+LGIP	Local government investment pool: lets state and local governments invest public funds together.	SIE::S2::2.5
+Direct participation program	A program with flow-through tax treatment: income, gains, losses and deductions pass to investors. Mostly limited partnerships. REITs excluded.	SIE::S2::2.6
+DPP examples	Oil and gas, real estate, agricultural, cattle and condominium programs; equipment leasing.	SIE::S2::2.6
+General vs. limited partner	GP: manages, fiduciary duty, unlimited liability. LP: passive, limited voting, liability limited to investment.	SIE::S2::2.6
+Schedule K-1	Shows each partner's share of partnership income, losses and deductions.	SIE::S2::2.6
+Passive activity losses	Offset passive income only; unused losses carry forward. Publicly traded partnership: only against income from the same partnership.	SIE::S2::2.6
+DPP suitability (FINRA 2310)	Customer must be able to handle illiquidity and possible loss; disclose lack of liquidity and marketability.	SIE::S2::2.6
+DPP/REIT statement values (FINRA 2231)	Per-share estimated value using net investment or appraised value method, plus illiquidity disclosure.	SIE::S2::2.6
+REIT	A company that owns, and typically operates, income-producing real estate. Created by Congress in 1960.	SIE::S2::2.7
+Equity vs. mortgage REIT	Equity: owns property, earns rent. Mortgage: provides financing, earns interest.	SIE::S2::2.7
+REIT qualification	Distribute at least 90% of taxable income; 100+ shareholders; 75% of assets and 75% of income from real estate.	SIE::S2::2.7
+REIT dividends	Generally taxed as ordinary income.	SIE::S2::2.7
+Non-traded REITs	Illiquid, fees up to 15%, limited redemptions, distributions may come from offering proceeds or borrowings, liquidity event may take 10+ years.	SIE::S2::2.7
+REIT vs. DPP	REITs don't pass losses through; FINRA's DPP definition excludes them.	SIE::S2::2.7
+Hedge fund	Private pooled fund with flexible strategies (leverage, short selling, derivatives), lighter regulation and less disclosure.	SIE::S2::2.8
+Accredited investor tests (hedge funds)	Net worth over $1M excluding primary residence; or income over $200K ($300K joint) for 2 years; or Series 7, 65 or 82 in good standing.	SIE::S2::2.8
+Accredited investor proposal (Sept. 30, 2026)	Proposed adding CPA, CFA, CFP, Series 79/86/87 and a FINRA accredited investor exam. Comments closed Dec. 4, 2026; not final.	SIE::S2::2.8
+3(c)(1) vs. 3(c)(7)	3(c)(1): up to 100 beneficial owners. 3(c)(7): qualified purchasers only ($5M+ in investments for individuals).	SIE::S2::2.8
+Hedge fund fees	1-2% of assets + 20% of profits. Fund of funds = two layers of fees.	SIE::S2::2.8
+Lock-up	A period, often a year or more, when investors can't redeem. Afterward, redemptions are periodic.	SIE::S2::2.8
+ETF	Registered investment company whose shares trade on exchanges all day at market prices; can be a premium or discount to NAV.	SIE::S2::2.9
+Authorized participants & creation units	Only APs create and redeem ETF shares with the fund, in large blocks (creation units). Retail investors trade on exchanges.	SIE::S2::2.9
+ETF vs. mutual fund	Mutual fund: bought from the fund at next NAV, once a day. ETF: bought on an exchange at market price, any time. ETFs: historically more tax efficient.	SIE::S2::2.9
+Leveraged / inverse ETFs	Seek a multiple or the opposite of daily index returns; reset daily; compounding; typically unsuitable for retail holding longer than one session.	SIE::S2::2.9
+ETN	Unsecured debt of a financial institution; tracks an index; no portfolio; issuer credit risk; may be hard to sell.	SIE::S2::2.9
+Risk and return	Higher risk generally comes with higher expected return.	SIE::S2::2.10
+Systematic vs. unsystematic risk	Systematic: market-wide, can't be diversified away. Unsystematic: company-specific, reduced by diversification.	SIE::S2::2.10
+Inflation (purchasing power) risk	Rising prices shrink what money buys. Biggest worry for fixed-rate bonds and cash.	SIE::S2::2.10
+Interest rate risk & duration	Rising rates lower bond prices; all bonds have it. Duration 5 = about 5% price drop per 1-point rate rise.	SIE::S2::2.10
+Credit vs. liquidity risk	Credit: issuer can't pay. Liquidity: no market to sell at a fair price.	SIE::S2::2.10
+Call, reinvestment, prepayment risk	All hit when rates fall: bonds called or mortgages repaid, cash reinvested at lower rates.	SIE::S2::2.10
+Currency & political risk	Foreign investing: exchange-rate moves and a country's politics or economy can hurt returns.	SIE::S2::2.10
+Asset allocation	Dividing money among stocks, bonds and cash, based on time horizon and risk tolerance.	SIE::S2::2.10
+Rebalancing	Return the portfolio to its original mix, e.g., every 6 or 12 months.	SIE::S2::2.10
+Dollar-cost averaging	Invest steadily over time; buys more shares when prices are low. No guaranteed profit.	SIE::S2::2.10

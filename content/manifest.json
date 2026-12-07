@@ -1,5 +1,5 @@
 {
-  "version": "ac8e04a3fbc3",
+  "version": "839e93e6770c",
   "repo": "https://github.com/Bekefeller/sie-study-kit",
   "site": "https://bekefeller.github.io/sie-study-kit/",
   "exam": {
@@ -63,90 +63,90 @@
           "title": "Equity securities",
           "outline": "2.1.1",
           "target": 30,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.1.md",
+          "questions": 30,
+          "cards": 13
         },
         {
           "id": "2.2",
           "title": "Debt instruments",
           "outline": "2.1.2",
           "target": 34,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.2.md",
+          "questions": 44,
+          "cards": 15
         },
         {
           "id": "2.3",
           "title": "Options",
           "outline": "2.1.3",
           "target": 30,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.3.md",
+          "questions": 32,
+          "cards": 13
         },
         {
           "id": "2.4",
           "title": "Investment companies and variable contracts",
           "outline": "2.1.4",
           "target": 34,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.4.md",
+          "questions": 38,
+          "cards": 15
         },
         {
           "id": "2.5",
           "title": "Municipal fund securities",
           "outline": "2.1.5",
           "target": 20,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.5.md",
+          "questions": 22,
+          "cards": 8
         },
         {
           "id": "2.6",
           "title": "Direct participation programs",
           "outline": "2.1.6",
           "target": 20,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.6.md",
+          "questions": 20,
+          "cards": 7
         },
         {
           "id": "2.7",
           "title": "REITs",
           "outline": "2.1.7",
           "target": 20,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.7.md",
+          "questions": 20,
+          "cards": 6
         },
         {
           "id": "2.8",
           "title": "Hedge funds",
           "outline": "2.1.8",
           "target": 18,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.8.md",
+          "questions": 19,
+          "cards": 6
         },
         {
           "id": "2.9",
           "title": "Exchange-traded products",
           "outline": "2.1.9",
           "target": 24,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.9.md",
+          "questions": 24,
+          "cards": 5
         },
         {
           "id": "2.10",
           "title": "Investment risks",
           "outline": "2.2",
           "target": 34,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/2.10.md",
+          "questions": 36,
+          "cards": 10
         }
       ]
     },
@@ -292,10 +292,12 @@
     }
   ],
   "questionFiles": [
-    "content/questions/section-1.json"
+    "content/questions/section-1.json",
+    "content/questions/section-2.json"
   ],
   "flashcardFiles": [
-    "content/flashcards/section-1.tsv"
+    "content/flashcards/section-1.tsv",
+    "content/flashcards/section-2.tsv"
   ],
   "searchIndex": "content/search-index.json",
   "downloads": {
@@ -303,8 +305,8 @@
     "guide": "downloads/sie-study-guide.md"
   },
   "totals": {
-    "questions": 96,
-    "lessons": 4,
-    "cards": 70
+    "questions": 381,
+    "lessons": 14,
+    "cards": 168
   }
 }

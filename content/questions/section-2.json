@@ -1,0 +1,2286 @@
+{
+  "section": 2,
+  "title": "Understanding Products and Their Risks",
+  "questions": [
+    {
+      "id": "2.1-001", "topic": "2.1", "difficulty": "easy",
+      "question": "Which right do common stockholders typically have that preferred stockholders usually don't?",
+      "choices": ["Voting at shareholder meetings", "A set dividend rate", "First claim on assets in a bankruptcy", "A guaranteed return of the price paid"],
+      "answer": 0,
+      "explanation": "Common stock entitles owners to vote at shareholder meetings and receive dividends. Preferred holders usually don't vote, but they're paid dividends before common holders.",
+      "source": {"label": "Investor.gov: Stocks FAQs", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks"}
+    },
+    {
+      "id": "2.1-002", "topic": "2.1", "difficulty": "medium",
+      "question": "In a liquidation, preferred stockholders are paid:",
+      "choices": ["After both bondholders and common stockholders", "At the same time as common stockholders", "After bondholders but before common stockholders", "Before bondholders but after common stockholders"],
+      "answer": 2,
+      "explanation": "Bondholders have priority over shareholders, and preferred stock has priority over common stock if the company's assets are liquidated.",
+      "source": {"label": "Investor.gov: Stocks FAQs", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks"}
+    },
+    {
+      "id": "2.1-003", "topic": "2.1", "difficulty": "medium",
+      "question": "Which investor is most likely to lose everything if a company fails?",
+      "choices": ["A common stockholder", "A preferred stockholder", "A senior bondholder", "A secured bondholder"],
+      "answer": 0,
+      "explanation": "Common stockholders get whatever is left after everyone ahead of them is paid, which may be nothing.",
+      "source": {"label": "Investor.gov: What Is Risk?", "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk"}
+    },
+    {
+      "id": "2.1-004", "topic": "2.1", "difficulty": "medium",
+      "question": "A company skips two quarterly dividends on its cumulative preferred stock. Before it can pay a dividend on its common stock, it must:",
+      "choices": ["Pay the skipped preferred dividends plus the current one", "Pay only the current quarter's preferred dividend, not the missed ones", "Get the SEC's approval to resume dividends", "Convert the preferred shares into common shares"],
+      "answer": 0,
+      "explanation": "Cumulative preferred dividends that go unpaid keep accruing and must be paid before any dividend on common stock.",
+      "source": {"label": "Example prospectus: cumulative preferred dividends (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1224133/000119312505024843/d424b4.htm"}
+    },
+    {
+      "id": "2.1-005", "topic": "2.1", "difficulty": "medium",
+      "question": "Callable preferred stock gives the issuer the right to:",
+      "choices": ["Skip dividends without owing them later", "Make holders buy additional shares", "Buy the shares back at a set price", "Change the dividend rate every year"],
+      "answer": 2,
+      "explanation": "A call (buyback) clause lets the company buy back the preferred stock at a certain price.",
+      "source": {"label": "Cornell LII: Preferred stock", "url": "https://www.law.cornell.edu/wex/preferred_stock"}
+    },
+    {
+      "id": "2.1-006", "topic": "2.1", "difficulty": "medium",
+      "question": "Convertible preferred stock lets the holder:",
+      "choices": ["Collect dividends ahead of bondholders", "Exchange the preferred shares for common shares", "Cast extra votes in board elections", "Exchange the preferred shares for the company's bonds"],
+      "answer": 1,
+      "explanation": "Convertible preferred can be exchanged for a set number of common shares, for example one common share for each preferred share.",
+      "source": {"label": "Example offering: convertible preferred stock (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1770501/000164117225010005/partii.htm"}
+    },
+    {
+      "id": "2.1-007", "topic": "2.1", "difficulty": "easy",
+      "question": "Compared with common stock, preferred stock usually offers:",
+      "choices": ["More votes but less income", "A guaranteed return of the price paid", "More votes and more growth, but less steady income", "Steadier income but less say in the company"],
+      "answer": 3,
+      "explanation": "Preferred has priority for dividends and gives holders more stable income, but holders usually don't vote.",
+      "source": {"label": "Cornell LII: Preferred stock", "url": "https://www.law.cornell.edu/wex/preferred_stock"}
+    },
+    {
+      "id": "2.1-008", "topic": "2.1", "difficulty": "medium",
+      "question": "A preemptive right protects existing shareholders against:",
+      "choices": ["Losses from a falling stock price", "Their broker-dealer going out of business", "Changes in market interest rates", "Dilution of their ownership stake"],
+      "answer": 3,
+      "explanation": "A preemptive right lets existing shareholders buy newly issued stock before outsiders, protecting them from dilution in value or control.",
+      "source": {"label": "Cornell LII: Preemptive right", "url": "https://www.law.cornell.edu/wex/preemptive_right"}
+    },
+    {
+      "id": "2.1-009", "topic": "2.1", "difficulty": "medium",
+      "question": "In a rights offering, who gets the first chance to buy the new shares?",
+      "choices": ["The underwriter's largest institutional customers", "Outside investors picked by the company's board of directors", "Whoever places the earliest order with a broker", "Existing shareholders, in proportion to their holdings"],
+      "answer": 3,
+      "explanation": "Existing shareholders get the right to buy new shares, usually in proportion to what they already own.",
+      "source": {"label": "Cornell LII: Preemptive right", "url": "https://www.law.cornell.edu/wex/preemptive_right"}
+    },
+    {
+      "id": "2.1-010", "topic": "2.1", "difficulty": "medium",
+      "question": "In a typical rights offering, the subscription price is:",
+      "choices": ["Above the stock's current market price", "Equal to the stock's par value", "Set each day by the exchange", "Below the stock's current market price"],
+      "answer": 3,
+      "explanation": "Rights offerings usually let existing shareholders buy new shares at a discount to the market price.",
+      "source": {"label": "Example rights offering at a discount to market (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1276533/000183988225001332/jfr-497ad_010825.htm"}
+    },
+    {
+      "id": "2.1-011", "topic": "2.1", "difficulty": "medium",
+      "question": "Which statement about warrants is TRUE?",
+      "choices": ["They are issued only to existing shareholders, in proportion", "They must be used within a few weeks or they expire worthless", "They pay the holder a fixed quarterly dividend until exercised", "They let the holder buy shares at a set price, often for years"],
+      "answer": 3,
+      "explanation": "A warrant gives the right to buy shares at a set exercise price for a long period, for example five years from issuance.",
+      "source": {"label": "Example warrants exercisable for five years (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/946644/000149315226006944/form424b4.htm"}
+    },
+    {
+      "id": "2.1-012", "topic": "2.1", "difficulty": "hard",
+      "question": "A company sells units for $10, each with one share and one warrant to buy a share at $11.50. The warrant's exercise price is:",
+      "choices": ["Above the offering price, so it pays off only if the stock rises", "Equal to the share's par value", "Below the offering price, so the warrant is already profitable today", "Reset each day by the stock exchange"],
+      "answer": 0,
+      "explanation": "Warrants are often issued with an exercise price above the current price. This one is worth using only if the stock climbs above $11.50.",
+      "source": {"label": "Example units with warrants at $11.50 (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526005030/spac424b4102626.htm"}
+    },
+    {
+      "id": "2.1-013", "topic": "2.1", "difficulty": "easy",
+      "question": "What does an American Depositary Receipt (ADR) represent?",
+      "choices": ["Shares of a non-U.S. company held by a U.S. depositary bank", "A mutual fund holding stocks of many non-U.S. companies", "Shares of a U.S. company that are sold only to foreign investors", "A bond issued by a foreign government and sold in U.S. dollars"],
+      "answer": 0,
+      "explanation": "An ADR represents shares of a non-U.S. company that are held by a U.S. depositary bank.",
+      "source": {"label": "SEC Investor Bulletin: American Depositary Receipts", "url": "https://www.sec.gov/files/adr-bulletin.pdf"}
+    },
+    {
+      "id": "2.1-014", "topic": "2.1", "difficulty": "medium",
+      "question": "Which statement about ADRs is accurate?",
+      "choices": ["They trade only in the issuer's home currency, not U.S. dollars", "Each one must equal exactly one foreign share", "They can be bought only through foreign brokers", "They trade in U.S. dollars and clear through U.S. systems"],
+      "answer": 3,
+      "explanation": "ADRs trade in U.S. dollars and clear through U.S. settlement systems, so holders avoid dealing in a foreign currency.",
+      "source": {"label": "SEC Investor Bulletin: American Depositary Receipts", "url": "https://www.sec.gov/files/adr-bulletin.pdf"}
+    },
+    {
+      "id": "2.1-015", "topic": "2.1", "difficulty": "medium",
+      "question": "One ADR may represent:",
+      "choices": ["One foreign share, several shares or a fraction of one", "Only a fraction of a single foreign share", "Only shares of U.S. companies sold abroad", "Exactly one foreign share, as the SEC's ADR rules require"],
+      "answer": 0,
+      "explanation": "ADRs can represent the underlying shares one-for-one, several shares, or a fraction of a share. The ratio helps price the ADR sensibly.",
+      "source": {"label": "SEC Investor Bulletin: American Depositary Receipts", "url": "https://www.sec.gov/files/adr-bulletin.pdf"}
+    },
+    {
+      "id": "2.1-016", "topic": "2.1", "difficulty": "medium",
+      "question": "A sponsored ADR is one where:",
+      "choices": ["The SEC sponsors the listing on an exchange", "The foreign company has an agreement with the depositary bank", "The depositary bank pays a fixed dividend", "A U.S. broker-dealer guarantees the value of each ADR it sells"],
+      "answer": 1,
+      "explanation": "In a sponsored ADR, the non-U.S. company enters into an agreement directly with the U.S. depositary bank.",
+      "source": {"label": "SEC Investor Bulletin: American Depositary Receipts", "url": "https://www.sec.gov/files/adr-bulletin.pdf"}
+    },
+    {
+      "id": "2.1-017", "topic": "2.1", "difficulty": "hard",
+      "question": "An unsponsored ADR is:",
+      "choices": ["Set up without the foreign company's cooperation", "Guaranteed by the foreign company's home government", "Sold only to qualified institutional buyers", "Backed by the depositary bank's own capital"],
+      "answer": 0,
+      "explanation": "Unsponsored ADRs are set up without the cooperation of the non-U.S. company and may be started by a broker-dealer.",
+      "source": {"label": "SEC Investor Bulletin: American Depositary Receipts", "url": "https://www.sec.gov/files/adr-bulletin.pdf"}
+    },
+    {
+      "id": "2.1-018", "topic": "2.1", "difficulty": "medium",
+      "question": "How do depositary banks usually collect their custody fees on ADRs?",
+      "choices": ["By deducting them from dividends paid on the ADRs", "By selling a few ADRs from each holder's account yearly", "By charging the SEC a filing fee", "By raising the ADR ratio every year"],
+      "answer": 0,
+      "explanation": "Depositary banks charge fees per ADR, and the custody fee is often deducted from dividends.",
+      "source": {"label": "SEC Investor Bulletin: American Depositary Receipts", "url": "https://www.sec.gov/files/adr-bulletin.pdf"}
+    },
+    {
+      "id": "2.1-019", "topic": "2.1", "difficulty": "easy",
+      "question": "After a 2-for-1 stock split, an investor who had 100 shares at $60 will have:",
+      "choices": ["200 shares at about $60", "200 shares at about $30", "50 shares at about $120", "100 shares at about $30"],
+      "answer": 1,
+      "explanation": "A split increases the number of shares without changing shareholders' equity, so the price adjusts: 2 x 100 shares at half the price.",
+      "source": {"label": "Investor.gov: Glossary (stock split)", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/all"}
+    },
+    {
+      "id": "2.1-020", "topic": "2.1", "difficulty": "medium",
+      "question": "After a 1-for-4 reverse split, an investor who had 400 shares at $2 will have:",
+      "choices": ["400 shares at about $8", "1,600 shares at about $0.50", "100 shares at about $8", "100 shares at about $2"],
+      "answer": 2,
+      "explanation": "A reverse split cuts the share count and raises the price by the same factor, so the total value stays about $800.",
+      "source": {"label": "Investor.gov: Glossary (stock split)", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/all"}
+    },
+    {
+      "id": "2.1-021", "topic": "2.1", "difficulty": "medium",
+      "question": "A stock split changes:",
+      "choices": ["The company's total shareholders' equity and earnings", "The voting rights of preferred holders", "The number of shares, not shareholders' equity", "The company's earnings for the year"],
+      "answer": 2,
+      "explanation": "A stock split increases the number of shares without changing shareholders' equity.",
+      "source": {"label": "Investor.gov: Glossary (stock split)", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/all"}
+    },
+    {
+      "id": "2.1-022", "topic": "2.1", "difficulty": "medium",
+      "question": "When a company declares a dividend, the record date is:",
+      "choices": ["The date the board of directors votes to pay the dividend", "The date the dividend is actually paid", "The last day to sell the shares at a profit", "The date you must be on the company's books to get it"],
+      "answer": 3,
+      "explanation": "The record date is when you must be on the company's books as a shareholder to receive the dividend.",
+      "source": {"label": "Investor.gov: Ex-Dividend Dates", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"}
+    },
+    {
+      "id": "2.1-023", "topic": "2.1", "difficulty": "hard",
+      "question": "Under today's one-day settlement cycle, a stock's ex-dividend date is usually:",
+      "choices": ["One business day after the record date", "The same day the dividend is paid", "Two business days before the record date", "The same business day as the record date"],
+      "answer": 3,
+      "explanation": "The ex-dividend date for stocks is usually set as the record date, or one business day before if the record date isn't a business day.",
+      "source": {"label": "Investor.gov: Ex-Dividend Dates", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"}
+    },
+    {
+      "id": "2.1-024", "topic": "2.1", "difficulty": "medium",
+      "question": "An investor buys a stock on its ex-dividend date. Who receives the upcoming dividend?",
+      "choices": ["The buyer", "The buyer and seller split it", "The seller", "Nobody, because it's canceled"],
+      "answer": 2,
+      "explanation": "If you buy on or after the ex-dividend date, you don't get the next dividend; the seller does.",
+      "source": {"label": "Investor.gov: Ex-Dividend Dates", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"}
+    },
+    {
+      "id": "2.1-025", "topic": "2.1", "difficulty": "medium",
+      "question": "Treasury stock is:",
+      "choices": ["Shares held in a savings bond fund", "Preferred stock owned by a bank", "Stock the issuing company has bought back", "Stock issued by the U.S. Treasury Department"],
+      "answer": 2,
+      "explanation": "Treasury stock is stock that has been reacquired by the issuing corporation.",
+      "source": {"label": "Cornell LII: Treasury stock", "url": "https://www.law.cornell.edu/wex/treasury_stock"}
+    },
+    {
+      "id": "2.1-026", "topic": "2.1", "difficulty": "hard",
+      "question": "While a company holds its own treasury stock, those shares are considered:",
+      "choices": ["Retired and never reissued", "Both issued and outstanding", "Issued but not outstanding", "Outstanding but not issued"],
+      "answer": 2,
+      "explanation": "Treasury stock held by the issuer is considered issued but not outstanding.",
+      "source": {"label": "Cornell LII: Treasury stock", "url": "https://www.law.cornell.edu/wex/treasury_stock"}
+    },
+    {
+      "id": "2.1-027", "topic": "2.1", "difficulty": "medium",
+      "question": "How is an ADR's price generally set in the U.S. market?",
+      "choices": ["By the depositary bank once at the end of each month", "By the SEC at a fixed rate published each quarter", "By the foreign company's board at each of its annual meetings", "From the home-market share price, adjusted for the ADR ratio"],
+      "answer": 3,
+      "explanation": "An ADR's price is based on the price of the foreign shares in their home market, adjusted for how many shares each ADR represents. ADRs trade in U.S. dollars.",
+      "source": {"label": "Investor.gov: International Investing", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing"}
+    },
+    {
+      "id": "2.1-028", "topic": "2.1", "difficulty": "hard",
+      "question": "A rights offering gives one right per share, and each right buys one new share at $6.90. An investor with 500 shares may buy:",
+      "choices": ["Up to 500 new shares at $6.90 each", "Any number of new shares at $6.90 each", "Up to 500 new shares at the market price", "Exactly 50 new shares at $6.90 each"],
+      "answer": 0,
+      "explanation": "Rights are handed out in proportion to holdings: 500 shares means 500 rights, and each right buys one new share at the subscription price.",
+      "source": {"label": "Example rights offering: one right per share at $6.90 (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/61004/000143774926019661/lglg20260521_424b3.htm"}
+    },
+    {
+      "id": "2.1-029", "topic": "2.1", "difficulty": "medium",
+      "question": "After a 3-for-2 stock split, an investor who had 200 shares at $45 will have:",
+      "choices": ["300 shares at about $30", "133 shares at about $67.50", "400 shares at about $22.50", "300 shares at about $45"],
+      "answer": 0,
+      "explanation": "A 3-for-2 split gives 3 shares for every 2 held, so 200 becomes 300. The price drops by the same factor, from $45 to about $30, and the total value stays about $9,000.",
+      "source": {"label": "Investor.gov: Glossary (stock split)", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/all"}
+    },
+    {
+      "id": "2.1-030", "topic": "2.1", "difficulty": "easy",
+      "question": "Which preferred stock feature protects holders if the company skips a dividend?",
+      "choices": ["Cumulative", "Adjustable-rate", "Convertible", "Callable"],
+      "answer": 0,
+      "explanation": "With cumulative preferred, skipped dividends build up and must be paid before common stockholders get any dividend. Callable and convertible features don't protect against a skipped dividend.",
+      "source": {"label": "Example prospectus: cumulative preferred dividends (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1224133/000119312505024843/d424b4.htm"}
+    },
+    {
+      "id": "2.2-001", "topic": "2.2", "difficulty": "easy",
+      "question": "A $1,000 bond with a 5% coupon typically pays:",
+      "choices": ["$25 a year, as one payment", "$50 a year, as two $25 payments", "$500 a year, as two $250 payments", "$5 a year, as two $2.50 payments"],
+      "answer": 1,
+      "explanation": "The coupon is a yearly rate on face value: 5% of $1,000 is $50. Fixed-rate bonds typically pay it in two semiannual installments.",
+      "source": {"label": "MSRB: Interest Payments", "url": "https://www.msrb.org/Interest-Payments"}
+    },
+    {
+      "id": "2.2-002", "topic": "2.2", "difficulty": "easy",
+      "question": "A bond with a $1,000 face value is quoted at 98. What does it cost?",
+      "choices": ["$9,800", "$980", "$1,098", "$98"],
+      "answer": 1,
+      "explanation": "Bond prices can be quoted as a percentage of face value. 98% of $1,000 is $980.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.2-003", "topic": "2.2", "difficulty": "easy",
+      "question": "When market interest rates rise, the prices of existing bonds generally:",
+      "choices": ["Stay the same", "Jump to par", "Rise", "Fall"],
+      "answer": 3,
+      "explanation": "Bond prices move opposite to interest rates. New bonds pay more, so older, lower-coupon bonds are worth less.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.2-004", "topic": "2.2", "difficulty": "medium",
+      "question": "How is a bond's current yield calculated?",
+      "choices": ["Annual coupon divided by the bond's par value", "Annual coupon divided by current market price", "Current market price divided by annual coupon", "Par value divided by the current market price"],
+      "answer": 1,
+      "explanation": "Current yield is the annual coupon payment divided by the bond's current price. Coupon divided by par is the coupon (nominal) yield.",
+      "source": {"label": "FINRA: Bond Yield and Return", "url": "https://www.finra.org/investors/insights/bond-yield-return"}
+    },
+    {
+      "id": "2.2-005", "topic": "2.2", "difficulty": "medium",
+      "question": "A 4% coupon bond is priced at $900. Its current yield is about:",
+      "choices": ["5.31%", "4.00%", "3.60%", "4.44%"],
+      "answer": 3,
+      "explanation": "The bond pays $40 a year. $40 / $900 = 4.44%. (5.31% is its yield to maturity, which also counts the $100 gain at maturity.)",
+      "source": {"label": "FINRA: Bond Yield and Return", "url": "https://www.finra.org/investors/insights/bond-yield-return"}
+    },
+    {
+      "id": "2.2-006", "topic": "2.2", "difficulty": "hard",
+      "question": "For a bond bought at a discount, which order runs from highest to lowest yield?",
+      "choices": ["Yield to maturity, coupon rate, current yield", "Yield to maturity, current yield, coupon rate", "Coupon rate, current yield, yield to maturity", "Current yield, coupon rate, yield to maturity"],
+      "answer": 1,
+      "explanation": "Example: a 4% coupon bond at 90 has a current yield of 4.44% and a YTM of 5.31%. The discount adds to the return, so YTM is highest and the coupon lowest.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.2-007", "topic": "2.2", "difficulty": "hard",
+      "question": "A 10-year bond with a 4% coupon is priced at 110. Its yield to maturity will be:",
+      "choices": ["Above 4%, because the buyer paid more than par", "Below 4%, because the buyer paid more than par", "Above 4%, because premium bonds pay extra interest", "Exactly 4%, because the coupon rate never changes"],
+      "answer": 1,
+      "explanation": "A buyer who pays $1,100 gets only $1,000 back at maturity, which lowers the return. Investor.gov's example shows a YTM of 2.84% at a price of 110.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.2-008", "topic": "2.2", "difficulty": "medium",
+      "question": "A bond's yield to worst is:",
+      "choices": ["The lower of its yield to call and yield to maturity", "Its coupon rate minus its current yield", "Its yield if the issuer were to default tomorrow", "The higher of its yield to call and yield to maturity"],
+      "answer": 0,
+      "explanation": "Yield to worst is the lower of yield to call and yield to maturity, the lowest return you could get if the issuer doesn't default.",
+      "source": {"label": "FINRA: Bond key terms", "url": "https://www.finra.org/investors/investing/investment-products/bonds/key-terms"}
+    },
+    {
+      "id": "2.2-009", "topic": "2.2", "difficulty": "medium",
+      "question": "Yield to call is usually calculated assuming the bond is:",
+      "choices": ["Held until its final maturity date, whatever happens", "Converted into the issuer's stock", "Redeemed at the first date it can be called", "Sold at today's price next year"],
+      "answer": 2,
+      "explanation": "Yield to call shows the return if the bond is called before maturity, often using the first date the issuer could call it.",
+      "source": {"label": "FINRA: Notice to Members 05-21", "url": "https://www.finra.org/rules-guidance/notices/05-21"}
+    },
+    {
+      "id": "2.2-010", "topic": "2.2", "difficulty": "medium",
+      "question": "An issuer is most likely to call its bonds when:",
+      "choices": ["Its credit rating has just been lowered by an agency", "Interest rates have fallen below the bond's coupon", "The bonds are trading at a deep discount", "Interest rates have risen above the bond's coupon"],
+      "answer": 1,
+      "explanation": "When rates drop below the bond's rate, the issuer can save money by paying off the bonds and borrowing again at a lower rate, much like refinancing a mortgage.",
+      "source": {"label": "Investor.gov: Callable or Redeemable Bonds", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/callable-or-redeemable-bonds"}
+    },
+    {
+      "id": "2.2-011", "topic": "2.2", "difficulty": "medium",
+      "question": "What is the main risk to an investor whose bond is called?",
+      "choices": ["Paying the issuer an early-call penalty", "Owing tax on interest never received", "Reinvesting the money at a lower rate", "Losing the bond's entire face value"],
+      "answer": 2,
+      "explanation": "A called bond stops paying interest. Because calls usually happen when rates are lower, the investor often has to reinvest at a less attractive rate.",
+      "source": {"label": "Investor.gov: Callable or Redeemable Bonds", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/callable-or-redeemable-bonds"}
+    },
+    {
+      "id": "2.2-012", "topic": "2.2", "difficulty": "medium",
+      "question": "When an issuer calls a bond, the investor usually receives:",
+      "choices": ["Shares of the issuer's common stock", "The call price plus accrued interest", "The market price minus accrued interest", "Only the coupons left until maturity"],
+      "answer": 1,
+      "explanation": "When an issuer calls its bonds, it pays the call price (usually face value) together with accrued interest, then stops paying interest.",
+      "source": {"label": "Investor.gov: Callable or Redeemable Bonds", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/callable-or-redeemable-bonds"}
+    },
+    {
+      "id": "2.2-013", "topic": "2.2", "difficulty": "medium",
+      "question": "A puttable bond gives which party a right?",
+      "choices": ["The issuer, who can redeem it at any time before maturity", "The investor, who can sell it back to the issuer early", "The investor, who can swap it for common stock", "The issuer, who can skip interest payments"],
+      "answer": 1,
+      "explanation": "A put feature lets the bondholder sell (put) the bond back to the issuer before maturity, typically at par plus accrued interest. The issuer's right to redeem early is a call.",
+      "source": {"label": "MSRB: Glossary of Municipal Securities Terms", "url": "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf"}
+    },
+    {
+      "id": "2.2-014", "topic": "2.2", "difficulty": "medium",
+      "question": "When a bond trades between coupon dates, accrued interest is:",
+      "choices": ["Paid by the broker to the issuer", "Paid by the buyer to the seller", "Paid by the issuer to the buyer", "Paid by the seller to the buyer"],
+      "answer": 1,
+      "explanation": "The seller earned interest up to the sale, so the buyer pays it. The buyer then collects the full coupon on the next payment date.",
+      "source": {"label": "MSRB: Glossary of Municipal Securities Terms", "url": "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf"}
+    },
+    {
+      "id": "2.2-015", "topic": "2.2", "difficulty": "hard",
+      "question": "Accrued interest on corporate and municipal bonds is calculated using:",
+      "choices": ["A 252-day year", "A 366-day year", "A 365-day year", "A 360-day year"],
+      "answer": 3,
+      "explanation": "Corporate and municipal bonds use a 360-day year for accrued interest. Government bonds use a 365-day year.",
+      "source": {"label": "FINRA: Accrued Interest Calculator", "url": "https://accruedinterest.nga.finra.org/"}
+    },
+    {
+      "id": "2.2-016", "topic": "2.2", "difficulty": "easy",
+      "question": "The lowest rating generally considered investment grade is:",
+      "choices": ["A- (A3 at Moody's)", "BB+ (Ba1 at Moody's)", "BBB- (Baa3 at Moody's)", "B (B2 at Moody's)"],
+      "answer": 2,
+      "explanation": "Agencies draw the line between BBB and BB: BBB- or higher is investment grade, and anything lower is non-investment grade.",
+      "source": {"label": "SEC: The ABCs of Credit Ratings", "url": "https://www.sec.gov/oiea/investor-alerts-and-bulletins/ib_creditratings/"}
+    },
+    {
+      "id": "2.2-017", "topic": "2.2", "difficulty": "easy",
+      "question": "Bonds rated BB or lower are usually called:",
+      "choices": ["High-yield, or speculative, bonds", "Prime-quality bonds", "Investment-grade bonds", "Government-guaranteed agency bonds"],
+      "answer": 0,
+      "explanation": "Ratings below BBB- are non-investment grade, also called speculative or high yield, because they pay more to make up for more risk.",
+      "source": {"label": "SEC: The ABCs of Credit Ratings", "url": "https://www.sec.gov/oiea/investor-alerts-and-bulletins/ib_creditratings/"}
+    },
+    {
+      "id": "2.2-018", "topic": "2.2", "difficulty": "medium",
+      "question": "Who assigns credit ratings to bonds?",
+      "choices": ["The issuer, in its offering document", "Third-party credit rating agencies", "FINRA, after reviewing each issue", "The SEC, before the bonds are sold"],
+      "answer": 1,
+      "explanation": "Credit ratings are issued by third parties. They aren't an assessment by the issuer or the SEC.",
+      "source": {"label": "SEC: The ABCs of Credit Ratings", "url": "https://www.sec.gov/oiea/investor-alerts-and-bulletins/ib_creditratings/"}
+    },
+    {
+      "id": "2.2-019", "topic": "2.2", "difficulty": "easy",
+      "question": "How does an investor earn a return on a Treasury bill?",
+      "choices": ["Receives dividends declared by the Treasury each year", "Receives a principal amount adjusted for inflation", "Receives fixed interest every six months until it matures", "Buys it below face value and gets face value at maturity"],
+      "answer": 3,
+      "explanation": "Bills are sold at a discount or at par. The investor gets the face value at maturity, and the difference is the interest.",
+      "source": {"label": "TreasuryDirect: Treasury Bills", "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/"}
+    },
+    {
+      "id": "2.2-020", "topic": "2.2", "difficulty": "medium",
+      "question": "Treasury bills have maturities of:",
+      "choices": ["5, 10 or 30 years", "2 to 10 years", "52 weeks or less", "20 or 30 years"],
+      "answer": 2,
+      "explanation": "Bills are offered with terms of 4, 6, 8, 13, 17, 26 and 52 weeks. Notes run 2 to 10 years, bonds 20 or 30 years, and TIPS 5, 10 or 30 years.",
+      "source": {"label": "TreasuryDirect: Treasury Bills", "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/"}
+    },
+    {
+      "id": "2.2-021", "topic": "2.2", "difficulty": "medium",
+      "question": "A Treasury security that matures in 7 years and pays interest every six months is a:",
+      "choices": ["Treasury bill", "Treasury bond", "Treasury STRIP", "Treasury note"],
+      "answer": 3,
+      "explanation": "Treasury notes mature in 2, 3, 5, 7 or 10 years and pay a fixed rate of interest every six months.",
+      "source": {"label": "TreasuryDirect: Treasury Notes", "url": "https://treasurydirect.gov/marketable-securities/treasury-notes/"}
+    },
+    {
+      "id": "2.2-022", "topic": "2.2", "difficulty": "medium",
+      "question": "With Treasury Inflation-Protected Securities (TIPS), inflation adjusts the:",
+      "choices": ["Coupon rate, which resets every single month", "Maturity date, which gets extended", "Tax rate charged on the interest", "Principal, which changes the interest paid"],
+      "answer": 3,
+      "explanation": "TIPS principal rises with inflation and falls with deflation. The fixed rate is paid on the adjusted principal, so interest payments change too.",
+      "source": {"label": "TreasuryDirect: TIPS", "url": "https://treasurydirect.gov/marketable-securities/tips/"}
+    },
+    {
+      "id": "2.2-023", "topic": "2.2", "difficulty": "hard",
+      "question": "Deflation leaves a TIPS's adjusted principal below its original amount. At maturity, the investor gets:",
+      "choices": ["The original principal", "The lower adjusted principal", "Only the final interest payment", "A new TIPS with a later maturity"],
+      "answer": 0,
+      "explanation": "At maturity, TIPS pay the greater of the adjusted principal or the original principal.",
+      "source": {"label": "TreasuryDirect: TIPS", "url": "https://treasurydirect.gov/marketable-securities/tips/"}
+    },
+    {
+      "id": "2.2-024", "topic": "2.2", "difficulty": "medium",
+      "question": "Treasury STRIPS are:",
+      "choices": ["Zero-coupon securities made by separating interest and principal", "Floating-rate notes whose interest resets every single week", "Inflation-indexed notes that pay interest every single month", "Savings bonds that can be cashed only by the named registered owner"],
+      "answer": 0,
+      "explanation": "STRIPS separate a Treasury security's interest payments from its principal. Each piece is sold separately and pays nothing until it matures.",
+      "source": {"label": "TreasuryDirect: Glossary", "url": "https://www.treasurydirect.gov/help-center/glossary/glossary-for-marketable-securities/"}
+    },
+    {
+      "id": "2.2-025", "topic": "2.2", "difficulty": "easy",
+      "question": "Interest on Treasury notes and bonds is:",
+      "choices": ["Exempt from federal tax, taxed by state and local", "Taxed federally, but not by states or localities", "Taxed federally and by every state and locality", "Exempt from every federal, state and local tax"],
+      "answer": 1,
+      "explanation": "Earnings on Treasury marketable securities are subject to federal tax but exempt from state and local taxes.",
+      "source": {"label": "TreasuryDirect: Tax Forms and Tax Withholding", "url": "https://www.treasurydirect.gov/marketable-securities/tax-forms-and-withholding/"}
+    },
+    {
+      "id": "2.2-026", "topic": "2.2", "difficulty": "medium",
+      "question": "Unlike Treasury notes, U.S. savings bonds:",
+      "choices": ["Trade on stock exchanges throughout the day", "Aren't backed by the U.S. government in any way at all", "Pay interest that's exempt from federal tax", "Can be paid only to the person they're registered to"],
+      "answer": 3,
+      "explanation": "Savings bonds are backed by the federal government, but only the person in whose name a savings bond is registered can receive payment for it, so they can't be traded.",
+      "source": {"label": "FINRA: Bonds", "url": "https://www.finra.org/investors/investing/investment-products/bonds"}
+    },
+    {
+      "id": "2.2-027", "topic": "2.2", "difficulty": "medium",
+      "question": "Which mortgage-backed securities carry an explicit full faith and credit guarantee of the U.S. government?",
+      "choices": ["Sallie Mae", "Ginnie Mae", "Fannie Mae", "Freddie Mac"],
+      "answer": 1,
+      "explanation": "Ginnie Mae is the only federal agency whose MBS guaranty carries the explicit full faith and credit of the U.S. government.",
+      "source": {"label": "Ginnie Mae: Guaranty Agreement Overview", "url": "https://www.ginniemae.gov/issuers/issuer_training/Documents/overview_ginnie_mae_guaranty_agreement_key_components.pdf"}
+    },
+    {
+      "id": "2.2-028", "topic": "2.2", "difficulty": "medium",
+      "question": "When interest rates fall, holders of mortgage-backed securities face:",
+      "choices": ["Faster prepayments they must reinvest at lower rates", "Automatic conversion of the pool into stock", "Slower prepayments that lock in their higher coupon rates", "Loss of any government guarantee on the pool"],
+      "answer": 0,
+      "explanation": "Prepayment risk: when rates fall, borrowers pay off early, returning principal that has to be reinvested at the new, lower rates.",
+      "source": {"label": "Investor.gov: Bond Funds and Income Funds", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/bond-funds-and-income-funds"}
+    },
+    {
+      "id": "2.2-029", "topic": "2.2", "difficulty": "hard",
+      "question": "A collateralized mortgage obligation (CMO) divides mortgage cash flows into:",
+      "choices": ["Classes that are each insured by the FDIC", "Classes (tranches) that are paid back sooner or later", "Equal slices that are all paid back on the same day", "Separate interest and dividend streams for stockholders"],
+      "answer": 1,
+      "explanation": "CMOs split a pool's payments into classes with different priorities, so some classes get principal back sooner and others later.",
+      "source": {"label": "SEC: Mortgage-Backed Securities Study", "url": "https://www.sec.gov/news/studies/mortgagebacked.htm"}
+    },
+    {
+      "id": "2.2-030", "topic": "2.2", "difficulty": "easy",
+      "question": "A municipal general obligation (GO) bond is backed by:",
+      "choices": ["Deposit insurance from the FDIC", "The issuer's taxing power", "Income from one specific project", "A U.S. government guarantee"],
+      "answer": 1,
+      "explanation": "GO bonds are backed by the issuer's taxing power. Revenue bonds rely on income from a particular project or source.",
+      "source": {"label": "Investor.gov: Municipal Bonds, Understanding Credit Risk", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-66"}
+    },
+    {
+      "id": "2.2-031", "topic": "2.2", "difficulty": "easy",
+      "question": "A city sells bonds to be repaid from tolls on a new bridge. These are:",
+      "choices": ["Revenue bonds", "General obligation bonds", "Corporate debentures", "Treasury bonds"],
+      "answer": 0,
+      "explanation": "Revenue bonds are repaid from the income of the project they finance, such as tolls, rather than from general taxes.",
+      "source": {"label": "Investor.gov: Municipal Bonds, Understanding Credit Risk", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-66"}
+    },
+    {
+      "id": "2.2-032", "topic": "2.2", "difficulty": "medium",
+      "question": "Interest on most municipal bonds is:",
+      "choices": ["Exempt from tax in every state", "Taxed at a flat 15% federal rate", "Exempt from federal income tax", "Taxed federally but not by states"],
+      "answer": 2,
+      "explanation": "Muni interest is generally exempt from federal income tax. It may also be exempt from state and local tax, but usually only for residents of the issuing state.",
+      "source": {"label": "Investor.gov: Municipal Bonds", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/municipal"}
+    },
+    {
+      "id": "2.2-033", "topic": "2.2", "difficulty": "hard",
+      "question": "An investor in the 24% federal tax bracket is offered a municipal bond yielding 3.8%. Its tax-equivalent yield is about:",
+      "choices": ["2.9%", "3.8%", "5.0%", "4.7%"],
+      "answer": 2,
+      "explanation": "Tax-equivalent yield = tax-exempt yield / (1 - tax rate) = 3.8% / 0.76 = 5.0%. A taxable bond would need to pay 5.0% to match it after tax.",
+      "source": {"label": "MSRB: Glossary of Municipal Securities Terms", "url": "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf"}
+    },
+    {
+      "id": "2.2-034", "topic": "2.2", "difficulty": "medium",
+      "question": "The main disclosure document for a new municipal bond issue is the:",
+      "choices": ["Form CRS", "Form 10-K", "Options Disclosure Document", "Official statement"],
+      "answer": 3,
+      "explanation": "Municipal issuers describe a new bond issue, including its risks and repayment sources, in an official statement.",
+      "source": {"label": "Investor.gov: Municipal Bonds, Understanding Credit Risk", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-66"}
+    },
+    {
+      "id": "2.2-035", "topic": "2.2", "difficulty": "easy",
+      "question": "A corporate bond with no collateral pledged to it is called a:",
+      "choices": ["Mortgage bond", "Revenue bond", "Collateral trust bond", "Debenture"],
+      "answer": 3,
+      "explanation": "Bonds that have no collateral pledged to them are unsecured and may be called debentures.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.2-036", "topic": "2.2", "difficulty": "medium",
+      "question": "If a company defaults, holders of its secured bonds can:",
+      "choices": ["Claim the collateral pledged to their bonds", "Elect a new board of directors", "Collect their losses from the FDIC", "Convert their bonds into the company's preferred stock"],
+      "answer": 0,
+      "explanation": "Secured bondholders have collateral behind their bonds and can foreclose on it if the issuer defaults.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.2-037", "topic": "2.2", "difficulty": "medium",
+      "question": "In a bankruptcy, subordinated (junior) debentures are paid:",
+      "choices": ["After both preferred and common stockholders", "Before every other creditor of the company", "After senior debt but before stockholders", "Before secured bonds but after stockholders"],
+      "answer": 2,
+      "explanation": "Senior debt has priority over subordinated debt, and all bondholders come ahead of stockholders.",
+      "source": {"label": "SEC: What Are Corporate Bonds? (PDF)", "url": "https://www.sec.gov/files/ib_corporatebonds.pdf"}
+    },
+    {
+      "id": "2.2-038", "topic": "2.2", "difficulty": "medium",
+      "question": "An investor pays $800 for a five-year, $1,000 zero-coupon bond. The investor receives:",
+      "choices": ["$160 of interest each year for five years", "$200 right away, then $800 at maturity", "$40 of interest each year, plus $1,000 at maturity", "No interest along the way, then $1,000 at maturity"],
+      "answer": 3,
+      "explanation": "Zero-coupon bonds make no coupon payments. The $200 difference between the $800 price and $1,000 face value is the investor's return.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.2-039", "topic": "2.2", "difficulty": "medium",
+      "question": "A convertible bond lets the holder:",
+      "choices": ["Change its fixed coupon to a floating interest rate", "Sell it back to the issuer at par", "Exchange it for the issuer's common stock", "Extend its maturity by five years"],
+      "answer": 2,
+      "explanation": "A convertible security, such as a bond, can be converted into a different security, like shares of the issuing company's common stock.",
+      "source": {"label": "FINRA: Reverse Convertibles", "url": "https://www.finra.org/investors/insights/reverse-convertibles-complex-investments"}
+    },
+    {
+      "id": "2.2-040", "topic": "2.2", "difficulty": "hard",
+      "question": "A $1,000 convertible bond has a conversion price of $40. How many shares does it convert into?",
+      "choices": ["250 shares", "25 shares", "4 shares", "40 shares"],
+      "answer": 1,
+      "explanation": "Shares received = principal / conversion price = $1,000 / $40 = 25 shares.",
+      "source": {"label": "Example convertible debenture (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1632121/000149315216008736/ex4-1.htm"}
+    },
+    {
+      "id": "2.2-041", "topic": "2.2", "difficulty": "medium",
+      "question": "Commercial paper is:",
+      "choices": ["Secured long-term corporate debt, with maturities up to 30 years", "Unsecured short-term corporate debt, up to 270 days", "A municipal note repaid from local taxes", "A bank deposit fully insured by the FDIC"],
+      "answer": 1,
+      "explanation": "Commercial paper consists of short-term promissory notes issued mainly by corporations. Maturities range up to 270 days and average about 30 days.",
+      "source": {"label": "Federal Reserve: About Commercial Paper", "url": "https://www.federalreserve.gov/releases/cp/about.htm"}
+    },
+    {
+      "id": "2.2-042", "topic": "2.2", "difficulty": "medium",
+      "question": "Commercial paper is usually sold:",
+      "choices": ["At a premium, in small amounts such as $100", "Only to retail customers through banks", "At a discount, in large amounts such as $100,000", "At par, with interest paid to holders every month"],
+      "answer": 2,
+      "explanation": "Commercial paper is issued at a discount, with minimum denominations of $100,000, and is bought mostly by institutions.",
+      "source": {"label": "SEC: Primer on Money Market Funds and the Commercial Paper Market", "url": "https://www.sec.gov/files/primer-money-market-funds-commercial-paper-market.pdf"}
+    },
+    {
+      "id": "2.2-043", "topic": "2.2", "difficulty": "medium",
+      "question": "An investor sells a brokered CD before maturity for less than she paid. FDIC insurance:",
+      "choices": ["Covers half of the loss automatically", "Covers the loss if the CD is callable", "Covers the whole loss up to $250,000", "Doesn't cover the loss from the sale"],
+      "answer": 3,
+      "explanation": "FDIC insurance protects deposits if a bank fails. It doesn't cover principal losses from selling a CD in the secondary market before it matures.",
+      "source": {"label": "FINRA: Notice to Members 02-28", "url": "https://www.finra.org/rules-guidance/notices/02-28"}
+    },
+    {
+      "id": "2.2-044", "topic": "2.2", "difficulty": "medium",
+      "question": "Which statement about brokered CDs is accurate?",
+      "choices": ["They can usually be sold before maturity in a secondary market", "They are issued by the brokerage firm instead of by a bank", "They can never be sold before maturity under any circumstances", "They pay interest that is exempt from all federal income tax"],
+      "answer": 0,
+      "explanation": "Brokered CDs can generally be sold any time through a secondary market, though some may not have one, and the price may be below what you paid.",
+      "source": {"label": "Investor.gov: Brokered CDs", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/brokered-cds-investor-bulletin"}
+    },
+    {
+      "id": "2.3-001", "topic": "2.3", "difficulty": "easy",
+      "question": "The buyer of a call option has:",
+      "choices": ["The right to sell the stock at the strike price", "The right to buy the stock at the strike price", "The obligation to buy the stock at the strike price", "The obligation to sell the stock at the strike price"],
+      "answer": 1,
+      "explanation": "A call gives its buyer the right, but not the obligation, to buy the underlying stock at the strike price before the option expires.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-002", "topic": "2.3", "difficulty": "easy",
+      "question": "The buyer of a put option has:",
+      "choices": ["The obligation to sell the stock at the strike price", "The obligation to buy the stock at the strike price", "The right to sell the stock at the strike price", "The right to buy the stock at the strike price"],
+      "answer": 2,
+      "explanation": "A put gives its buyer the right to sell the underlying stock at the strike price.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-003", "topic": "2.3", "difficulty": "easy",
+      "question": "If a call is exercised, the writer (seller) of that call:",
+      "choices": ["Must buy the stock at the strike price", "May choose whether to sell the stock", "Must refund the full premium to the buyer", "Must sell the stock at the strike price"],
+      "answer": 3,
+      "explanation": "The seller of a call is obligated to sell the shares to the call's buyer at the strike price if the option is exercised and assigned.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-004", "topic": "2.3", "difficulty": "medium",
+      "question": "If a put is exercised, the writer (seller) of that put:",
+      "choices": ["Must buy the stock at the strike price", "May choose whether to buy the stock", "Must refund the premium to the buyer", "Must sell the stock at the strike price"],
+      "answer": 0,
+      "explanation": "Option writers are obligated, when assigned, to perform the contract. For a put, that means buying the stock at the strike price.",
+      "source": {"label": "OCC: Key Information Document, Short Put", "url": "https://www.theocc.com/getcontentasset/c13c2795-3532-40f5-ab1b-01dd484befd9/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/eo-short-put.pdf"}
+    },
+    {
+      "id": "2.3-005", "topic": "2.3", "difficulty": "easy",
+      "question": "An option's premium is:",
+      "choices": ["Paid by the seller to the buyer when it's exercised", "Refunded to the buyer if the option expires", "Held by the exchange until expiration day", "Paid up front by the buyer and kept by the seller"],
+      "answer": 3,
+      "explanation": "The premium is paid up front to the seller of the option contract and is non-refundable.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-006", "topic": "2.3", "difficulty": "easy",
+      "question": "An investor buys 3 call contracts at a premium of $2. What's the total cost, before commissions?",
+      "choices": ["$60", "$6", "$6,000", "$600"],
+      "answer": 3,
+      "explanation": "An option contract generally covers 100 shares. 3 contracts x 100 shares x $2 = $600.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-007", "topic": "2.3", "difficulty": "medium",
+      "question": "A call with a 50 strike is in the money when the stock trades at:",
+      "choices": ["$55", "$45", "$48", "$50"],
+      "answer": 0,
+      "explanation": "A call is in the money when the stock price is above the strike price. At $50 it is at the money.",
+      "source": {"label": "SEC opinion describing in-the-money calls", "url": "https://www.sec.gov/files/litigation/opinions/2016/34-78049a.pdf"}
+    },
+    {
+      "id": "2.3-008", "topic": "2.3", "difficulty": "medium",
+      "question": "A put with a 40 strike is in the money when the stock trades at:",
+      "choices": ["$40", "$35", "$45", "$42"],
+      "answer": 1,
+      "explanation": "A put option is in the money if the strike price is above the stock price.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-009", "topic": "2.3", "difficulty": "medium",
+      "question": "A stock trades at $65, and its 60 call costs $7. The call's intrinsic value is:",
+      "choices": ["$2", "$7", "$5", "$12"],
+      "answer": 2,
+      "explanation": "Intrinsic value is the in-the-money amount: $65 - $60 = $5. The other $2 of the premium is time value.",
+      "source": {"label": "OCC: Characteristics and Risks of Standardized Options", "url": "https://www.theocc.com/getcontentasset/a151a9ae-d784-4a15-bdeb-23a029f50b70/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/riskstoc.pdf"}
+    },
+    {
+      "id": "2.3-010", "topic": "2.3", "difficulty": "medium",
+      "question": "An investor buys a 50 call for $3. At expiration, the breakeven stock price is:",
+      "choices": ["$56", "$50", "$53", "$47"],
+      "answer": 2,
+      "explanation": "For a call buyer, breakeven = strike + premium = $50 + $3 = $53. The stock must rise enough to cover what was paid for the option.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-011", "topic": "2.3", "difficulty": "medium",
+      "question": "An investor buys a 40 put for $2. At expiration, the breakeven stock price is:",
+      "choices": ["$38", "$42", "$36", "$40"],
+      "answer": 0,
+      "explanation": "For a put buyer, breakeven = strike - premium = $40 - $2 = $38. The stock must fall enough to cover the premium.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-012", "topic": "2.3", "difficulty": "medium",
+      "question": "An investor buys one 50 call for $3. At expiration the stock is $60. What's the profit?",
+      "choices": ["$700", "$300", "$1,300", "$1,000"],
+      "answer": 0,
+      "explanation": "The call is worth $60 - $50 = $10 a share. Profit = ($10 - $3) x 100 shares = $700.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-013", "topic": "2.3", "difficulty": "easy",
+      "question": "The most the buyer of a put can lose is:",
+      "choices": ["The strike price times 100", "An unlimited amount", "The stock's market value", "The premium paid"],
+      "answer": 3,
+      "explanation": "For option buyers, the risk of loss is limited to the premium paid.",
+      "source": {"label": "Example prospectus: option buyer risk (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1742912/000199937125009669/xvol_485bpos-072425.htm"}
+    },
+    {
+      "id": "2.3-014", "topic": "2.3", "difficulty": "medium",
+      "question": "Which position has unlimited potential loss?",
+      "choices": ["Selling a call without owning the stock", "Buying a put option on the same stock", "Buying a call option on the same stock", "Selling a put option on the very same stock"],
+      "answer": 0,
+      "explanation": "An uncovered call writer must deliver shares at the strike no matter how high the stock goes, so the potential loss is unlimited if the market rises sharply.",
+      "source": {"label": "FINRA: Regulatory Notice 22-08", "url": "https://www.finra.org/rules-guidance/notices/22-08"}
+    },
+    {
+      "id": "2.3-015", "topic": "2.3", "difficulty": "hard",
+      "question": "An investor sells an uncovered 40 put for $3. What's the maximum loss per share?",
+      "choices": ["$43", "$40", "$37", "$3"],
+      "answer": 2,
+      "explanation": "Losses on an uncovered put peak if the stock falls to zero: the writer pays $40 for worthless stock but keeps the $3 premium, a $37 loss.",
+      "source": {"label": "FINRA: Regulatory Notice 22-08", "url": "https://www.finra.org/rules-guidance/notices/22-08"}
+    },
+    {
+      "id": "2.3-016", "topic": "2.3", "difficulty": "medium",
+      "question": "The most the writer of an uncovered call can earn is:",
+      "choices": ["The strike price", "The stock's final price", "The premium received", "An unlimited amount"],
+      "answer": 2,
+      "explanation": "A writer's gain is the premium collected. If the call expires worthless, the writer keeps it all; that's the best case.",
+      "source": {"label": "FINRA: Regulatory Notice 22-08", "url": "https://www.finra.org/rules-guidance/notices/22-08"}
+    },
+    {
+      "id": "2.3-017", "topic": "2.3", "difficulty": "medium",
+      "question": "An investor owns 100 shares and sells a call on them. This strategy:",
+      "choices": ["Fully protects against a drop in the stock", "Doubles the gain if the stock price rises sharply", "Creates unlimited risk if the stock rises", "Earns premium but caps gains above the strike"],
+      "answer": 3,
+      "explanation": "A covered call brings in premium income but limits the profit to the strike price plus the premium. The stock can still fall.",
+      "source": {"label": "Example prospectus: covered call maximum gain (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/897111/000119312525209261/d57359d497.htm"}
+    },
+    {
+      "id": "2.3-018", "topic": "2.3", "difficulty": "hard",
+      "question": "An investor buys 100 shares at $48 and sells a 50 call for $2. What's the maximum gain per share?",
+      "choices": ["$4", "$50", "Unlimited", "$2"],
+      "answer": 0,
+      "explanation": "Covered call max gain = strike - stock cost + premium = $50 - $48 + $2 = $4.",
+      "source": {"label": "Example prospectus: covered call maximum gain (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/897111/000119312525209261/d57359d497.htm"}
+    },
+    {
+      "id": "2.3-019", "topic": "2.3", "difficulty": "medium",
+      "question": "An investor owns a stock and wants to limit losses if it falls, while keeping the upside. Which position fits best?",
+      "choices": ["Sell more of the stock short", "Sell a put on the stock", "Buy a put on the stock", "Buy a call on the stock"],
+      "answer": 2,
+      "explanation": "A protective put gives the right to sell at the strike, putting a floor under losses. The stock's upside stays open, minus the premium paid.",
+      "source": {"label": "Example prospectus: collars and option buyer risk (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1742912/000199937125009669/xvol_485bpos-072425.htm"}
+    },
+    {
+      "id": "2.3-020", "topic": "2.3", "difficulty": "hard",
+      "question": "Owning a stock while buying a put and selling a call on it is called a:",
+      "choices": ["Naked put", "Spread", "Straddle", "Collar"],
+      "answer": 3,
+      "explanation": "In a collar, the put provides downside protection and the call limits the potential upside.",
+      "source": {"label": "Example prospectus: collars and option buyer risk (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1742912/000199937125009669/xvol_485bpos-072425.htm"}
+    },
+    {
+      "id": "2.3-021", "topic": "2.3", "difficulty": "medium",
+      "question": "An investor expects a stock to fall sharply. Which option position profits most from that?",
+      "choices": ["Writing covered calls", "Buying calls", "Buying puts", "Writing puts"],
+      "answer": 2,
+      "explanation": "A put gains value as the stock falls below the strike. Put writers lose when the stock falls, and covered call writers keep the stock's downside.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-022", "topic": "2.3", "difficulty": "medium",
+      "question": "Writing (selling) an uncovered put is best suited to an investor who expects the stock to:",
+      "choices": ["Stay flat or rise", "Go to zero", "Swing wildly either way", "Fall sharply"],
+      "answer": 0,
+      "explanation": "An uncovered put typically loses money if the stock closes below the strike, net of the premium. The writer profits if the stock stays above it.",
+      "source": {"label": "FINRA: Regulatory Notice 22-08", "url": "https://www.finra.org/rules-guidance/notices/22-08"}
+    },
+    {
+      "id": "2.3-023", "topic": "2.3", "difficulty": "easy",
+      "question": "An American-style option can be exercised:",
+      "choices": ["Only after the first 30 days", "Only on the day it expires", "On any business day before it expires", "Only in the final week before expiration"],
+      "answer": 2,
+      "explanation": "American-style options can be exercised on any business day prior to expiration. European-style options can be exercised only at expiration.",
+      "source": {"label": "OCC: Index Options", "url": "https://www.theocc.com/clearance-and-settlement/clearing/index-options"}
+    },
+    {
+      "id": "2.3-024", "topic": "2.3", "difficulty": "medium",
+      "question": "A European-style option can be exercised:",
+      "choices": ["Only after a dividend is paid", "Any business day before expiration", "Only at expiration", "Only during its first month"],
+      "answer": 2,
+      "explanation": "European-style options can be exercised only at expiration.",
+      "source": {"label": "OCC: Index Options", "url": "https://www.theocc.com/clearance-and-settlement/clearing/index-options"}
+    },
+    {
+      "id": "2.3-025", "topic": "2.3", "difficulty": "medium",
+      "question": "Which organization clears listed options and backs the performance of option writers' obligations?",
+      "choices": ["The Federal Deposit Insurance Corporation", "The Securities and Exchange Commission", "The Options Clearing Corporation", "The company that issued the stock"],
+      "answer": 2,
+      "explanation": "The OCC system, including its clearing members' guarantees, collateral and clearing funds, backs the performance of listed options.",
+      "source": {"label": "OCC: Characteristics and Risks of Standardized Options", "url": "https://www.theocc.com/getcontentasset/a151a9ae-d784-4a15-bdeb-23a029f50b70/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/riskstoc.pdf"}
+    },
+    {
+      "id": "2.3-026", "topic": "2.3", "difficulty": "medium",
+      "question": "A firm must give a new options customer the Options Disclosure Document:",
+      "choices": ["Within 15 days after the first options trade", "At or before the time the account is approved", "Within 30 days after the account has been approved", "Only if the customer asks for a copy"],
+      "answer": 1,
+      "explanation": "FINRA Rule 2360 requires delivery of the current options disclosure document at or before the time the account is approved for options trading.",
+      "source": {"label": "FINRA Rule 2360", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2360"}
+    },
+    {
+      "id": "2.3-027", "topic": "2.3", "difficulty": "medium",
+      "question": "After an options account is approved, the customer must return a signed options agreement within:",
+      "choices": ["30 days", "90 days", "5 days", "15 days"],
+      "answer": 3,
+      "explanation": "Under FINRA Rule 2360, the customer's written agreement must be obtained within 15 days after the account is approved.",
+      "source": {"label": "FINRA Rule 2360", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2360"}
+    },
+    {
+      "id": "2.3-028", "topic": "2.3", "difficulty": "medium",
+      "question": "Who must approve a customer's account for options trading?",
+      "choices": ["A FINRA examiner, at the next exam", "The registered rep who opened it, orally", "A qualified principal of the firm, in writing", "The Options Clearing Corporation, in a written notice"],
+      "answer": 2,
+      "explanation": "FINRA Rule 2360 requires options accounts to be approved in writing by a qualified principal, such as a branch office manager or registered options principal.",
+      "source": {"label": "FINRA Rule 2360", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2360"}
+    },
+    {
+      "id": "2.3-029", "topic": "2.3", "difficulty": "medium",
+      "question": "The Options Disclosure Document is titled:",
+      "choices": ["Characteristics and Risks of Standardized Options", "Standard Terms of Exchange-Listed Options", "Understanding Listed Options Trading Risks", "Options Trading: A Basic Guide for Retail Investors"],
+      "answer": 0,
+      "explanation": "The options disclosure document is called Characteristics and Risks of Standardized Options.",
+      "source": {"label": "OCC: Characteristics and Risks of Standardized Options", "url": "https://www.theocc.com/getcontentasset/a151a9ae-d784-4a15-bdeb-23a029f50b70/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/riskstoc.pdf"}
+    },
+    {
+      "id": "2.3-030", "topic": "2.3", "difficulty": "easy",
+      "question": "If an option the investor bought expires out of the money, the investor:",
+      "choices": ["Loses the premium paid", "Owes the writer an extra fee", "Gets the premium back", "Must buy the stock anyway"],
+      "answer": 0,
+      "explanation": "Option buyers may not recoup any of their premium if the stock doesn't move as expected; an out-of-the-money option expires worthless.",
+      "source": {"label": "FINRA: Regulatory Notice 22-08", "url": "https://www.finra.org/rules-guidance/notices/22-08"}
+    },
+    {
+      "id": "2.3-031", "topic": "2.3", "difficulty": "hard",
+      "question": "An investor buys a 30 put for $2. What's the maximum gain per share?",
+      "choices": ["$30", "$28", "Unlimited", "$32"],
+      "answer": 1,
+      "explanation": "A put gains the most if the stock falls to zero: $30 from selling at the strike, minus the $2 premium = $28.",
+      "source": {"label": "Investor.gov: An Introduction to Options", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"}
+    },
+    {
+      "id": "2.3-032", "topic": "2.3", "difficulty": "easy",
+      "question": "Selling an option to open a new position is called:",
+      "choices": ["Holding the option", "Exercising the option", "Writing the option", "Assigning the option"],
+      "answer": 2,
+      "explanation": "The seller of an option is the writer. The writer receives the premium and must perform if assigned.",
+      "source": {"label": "OCC: Key Information Document, Short Put", "url": "https://www.theocc.com/getcontentasset/c13c2795-3532-40f5-ab1b-01dd484befd9/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/eo-short-put.pdf"}
+    },
+    {
+      "id": "2.4-001", "topic": "2.4", "difficulty": "easy",
+      "question": "The Investment Company Act of 1940 sorts investment companies into which three classes?",
+      "choices": ["Face-amount certificate companies, UITs and management companies", "Registered broker-dealers, investment advisers and transfer agents", "Mutual funds, hedge funds and private equity funds", "Open-end funds, ETFs and money market funds"],
+      "answer": 0,
+      "explanation": "The Act defines three classes: face-amount certificate companies, unit investment trusts and management companies.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 80a-4", "url": "https://www.law.cornell.edu/uscode/text/15/80a-4"}
+    },
+    {
+      "id": "2.4-002", "topic": "2.4", "difficulty": "easy",
+      "question": "What makes a management company open-end?",
+      "choices": ["It may invest in any security without any limits at all", "It has a fixed number of shares that trade on exchanges", "It is open only to accredited investors and institutions", "It issues redeemable shares that it buys back on demand"],
+      "answer": 3,
+      "explanation": "An open-end company offers or has outstanding redeemable securities. A closed-end company is any management company that isn't open-end.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 80a-5", "url": "https://www.law.cornell.edu/uscode/text/15/80a-5"}
+    },
+    {
+      "id": "2.4-003", "topic": "2.4", "difficulty": "medium",
+      "question": "A closed-end fund raises its money by:",
+      "choices": ["Borrowing from banks instead of selling shares", "Issuing new shares to every buyer at the next NAV", "Selling units that dissolve on a set date", "Selling a fixed number of shares once, in an IPO"],
+      "answer": 3,
+      "explanation": "Closed-end funds sell a fixed number of shares in an IPO. The shares then trade on a secondary market.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.4-004", "topic": "2.4", "difficulty": "medium",
+      "question": "After its IPO, shares of a listed closed-end fund trade:",
+      "choices": ["Only with the fund itself, at the next computed NAV", "On an exchange, at prices that can differ from NAV", "Once a year, at a price the fund's board sets", "At NAV plus a sales charge set by FINRA"],
+      "answer": 1,
+      "explanation": "Listed closed-end fund shares trade on exchanges at market prices, which may be above (a premium) or below (a discount) the fund's NAV.",
+      "source": {"label": "Investor.gov: Publicly Traded Closed-End Funds", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-bulletin-publicly-traded-closed-end-funds"}
+    },
+    {
+      "id": "2.4-005", "topic": "2.4", "difficulty": "hard",
+      "question": "A diversified fund must keep at least 75% of its assets in holdings where no single issuer is more than:",
+      "choices": ["5% of fund assets or 10% of the issuer's voting stock", "10% of fund assets or 5% of the issuer's voting stock", "25% of fund assets or 50% of the issuer's voting stock", "1% of fund assets or 1% of the issuer's voting stock"],
+      "answer": 0,
+      "explanation": "This is the 75-5-10 test for a diversified management company in Section 5 of the Investment Company Act.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 80a-5", "url": "https://www.law.cornell.edu/uscode/text/15/80a-5"}
+    },
+    {
+      "id": "2.4-006", "topic": "2.4", "difficulty": "easy",
+      "question": "A fund has $52 million of assets, $2 million of liabilities and 5 million shares. Its NAV per share is:",
+      "choices": ["$9.60", "$10.00", "$10.80", "$10.40"],
+      "answer": 1,
+      "explanation": "NAV is the per-share value of assets minus liabilities: ($52M - $2M) / 5M shares = $10.00.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.4-007", "topic": "2.4", "difficulty": "medium",
+      "question": "An investor places an order to buy mutual fund shares at 11 a.m. The order is filled at:",
+      "choices": ["The average of the fund's NAVs over the past week", "The next NAV computed, usually after that day's close", "The price of the fund's most recent trade at exactly 11 a.m.", "The NAV that was computed at the prior day's close"],
+      "answer": 1,
+      "explanation": "Under forward pricing, fund shares are bought and redeemed at the NAV next computed after the order is received.",
+      "source": {"label": "Cornell LII: 17 CFR 270.22c-1", "url": "https://www.law.cornell.edu/cfr/text/17/270.22c-1"}
+    },
+    {
+      "id": "2.4-008", "topic": "2.4", "difficulty": "medium",
+      "question": "A mutual fund must compute its NAV:",
+      "choices": ["Once a month, at month-end", "At least once each business day", "Every minute that the markets are open", "At least once each week"],
+      "answer": 1,
+      "explanation": "Funds must price their shares at least once each business day, usually after the major U.S. exchanges close.",
+      "source": {"label": "Cornell LII: 17 CFR 270.22c-1", "url": "https://www.law.cornell.edu/cfr/text/17/270.22c-1"}
+    },
+    {
+      "id": "2.4-009", "topic": "2.4", "difficulty": "medium",
+      "question": "When a shareholder redeems mutual fund shares, the fund generally must pay within:",
+      "choices": ["15 days", "30 days", "7 days", "1 business day"],
+      "answer": 2,
+      "explanation": "The Investment Company Act bars a fund from postponing payment for redeemed shares more than seven days after they're tendered, except in narrow cases.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 80a-22", "url": "https://www.law.cornell.edu/uscode/text/15/80a-22"}
+    },
+    {
+      "id": "2.4-010", "topic": "2.4", "difficulty": "easy",
+      "question": "An investor puts $1,000 into Class A shares with a 5% front-end sales charge. How much is actually invested?",
+      "choices": ["$1,050", "$995", "$1,000", "$950"],
+      "answer": 3,
+      "explanation": "The front-end charge comes off the top: $50 (5% of $1,000) goes to the sales charge, leaving $950 invested.",
+      "source": {"label": "FINRA: Mutual Funds", "url": "https://www.finra.org/investors/investing/investment-products/mutual-funds"}
+    },
+    {
+      "id": "2.4-011", "topic": "2.4", "difficulty": "medium",
+      "question": "A fund's NAV is $9.50 and its public offering price is $10.00. What's the sales charge as a percentage?",
+      "choices": ["5.0%", "9.5%", "0.5%", "5.3%"],
+      "answer": 0,
+      "explanation": "Sales charges are measured as a percentage of the offering price: ($10.00 - $9.50) / $10.00 = 5.0%. Dividing by NAV instead gives the wrong 5.3%.",
+      "source": {"label": "FINRA Rule 2341", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2341"}
+    },
+    {
+      "id": "2.4-012", "topic": "2.4", "difficulty": "medium",
+      "question": "Under FINRA rules, the maximum sales charge on mutual fund shares is:",
+      "choices": ["8.5% of the offering price", "12.5% of the offering price", "5.75% of the offering price", "3.0% of the offering price"],
+      "answer": 0,
+      "explanation": "FINRA Rule 2341 caps aggregate sales charges at 8.5% of the offering price, with lower caps if the fund doesn't offer certain features such as rights of accumulation.",
+      "source": {"label": "FINRA Rule 2341", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2341"}
+    },
+    {
+      "id": "2.4-013", "topic": "2.4", "difficulty": "medium",
+      "question": "A mutual fund's 12b-1 fee pays for:",
+      "choices": ["The portfolio manager's investment advice", "Commissions on the fund's own portfolio trades", "Distribution, such as marketing and broker pay", "Taxes the fund owes on its capital gains"],
+      "answer": 2,
+      "explanation": "12b-1 fees are paid out of fund assets to cover distribution costs, including marketing and broker compensation, and sometimes shareholder services.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.4-014", "topic": "2.4", "difficulty": "hard",
+      "question": "A fund may call itself no-load only if it has no front-end or deferred load and its 12b-1 and service fees total no more than:",
+      "choices": ["0.25% a year", "1.00% a year", "0.50% a year", "0.75% a year"],
+      "answer": 0,
+      "explanation": "FINRA Rule 2341 lets a fund be described as no-load only if it has no front-end or deferred sales charge and its total asset-based sales and service fees don't exceed 0.25% a year.",
+      "source": {"label": "FINRA Rule 2341", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2341"}
+    },
+    {
+      "id": "2.4-015", "topic": "2.4", "difficulty": "medium",
+      "question": "Which share class typically charges a front-end load but has lower ongoing 12b-1 fees?",
+      "choices": ["Class A", "Class B", "Class I", "Class C"],
+      "answer": 0,
+      "explanation": "Class A shares typically charge a front-end sales load but have a lower 12b-1 fee and lower annual expenses than other load share classes.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.4-016", "topic": "2.4", "difficulty": "medium",
+      "question": "Class B mutual fund shares typically:",
+      "choices": ["Have no front-end load but a deferred charge that declines", "Have no sales charges or 12b-1 fees of any kind at all", "Have a front-end load that rises the longer the shares are held", "Have a front-end load and no ongoing 12b-1 fee at all"],
+      "answer": 0,
+      "explanation": "Class B shares usually skip the front-end load but impose a contingent deferred sales charge if sold within a certain period, often six years, which shrinks over time.",
+      "source": {"label": "FINRA: Mutual Funds", "url": "https://www.finra.org/investors/investing/investment-products/mutual-funds"}
+    },
+    {
+      "id": "2.4-017", "topic": "2.4", "difficulty": "medium",
+      "question": "Why can Class C shares cost a long-term investor more than Class A shares?",
+      "choices": ["They can't be redeemed until ten years pass", "Their front-end load is higher than Class A's", "They pay no dividends to their shareholders", "Their higher yearly 12b-1 fees keep adding up"],
+      "answer": 3,
+      "explanation": "Class C shares avoid a front-end load but usually carry a higher annual asset-based fee, often about 1% a year, which adds up over a long holding period.",
+      "source": {"label": "FINRA: Mutual Funds", "url": "https://www.finra.org/investors/investing/investment-products/mutual-funds"}
+    },
+    {
+      "id": "2.4-018", "topic": "2.4", "difficulty": "medium",
+      "question": "Mutual fund breakpoints are:",
+      "choices": ["Fees charged when shares are sold too early by investors", "Times of day when the fund's NAV is calculated", "Limits on how much one investor may buy", "Discounts on front-end loads for larger purchases"],
+      "answer": 3,
+      "explanation": "Breakpoints are volume discounts on Class A front-end sales charges, available when an investment reaches set dollar levels.",
+      "source": {"label": "FINRA: Breakpoints", "url": "https://www.finra.org/rules-guidance/key-topics/breakpoints"}
+    },
+    {
+      "id": "2.4-019", "topic": "2.4", "difficulty": "medium",
+      "question": "A letter of intent lets an investor get a breakpoint discount now by promising to reach the breakpoint within:",
+      "choices": ["Usually 6 months", "Usually 24 months", "Usually 13 months", "Usually 90 days"],
+      "answer": 2,
+      "explanation": "With a letter of intent, the investor commits to buying enough to reach a breakpoint over a set period, usually 13 months.",
+      "source": {"label": "FINRA: Breakpoints", "url": "https://www.finra.org/rules-guidance/key-topics/breakpoints"}
+    },
+    {
+      "id": "2.4-020", "topic": "2.4", "difficulty": "medium",
+      "question": "Rights of accumulation help an investor reach a breakpoint by:",
+      "choices": ["Promising to make more purchases over the next 13 months", "Counting shares already owned with the new purchase", "Reinvesting dividends at a discount to NAV", "Buying shares only on the last day of the month"],
+      "answer": 1,
+      "explanation": "Rights of accumulation let investors combine their current purchase with the value of shares they already hold to qualify for a breakpoint.",
+      "source": {"label": "FINRA: Breakpoints", "url": "https://www.finra.org/rules-guidance/key-topics/breakpoints"}
+    },
+    {
+      "id": "2.4-021", "topic": "2.4", "difficulty": "medium",
+      "question": "A mutual fund pays a capital gains distribution, and the investor sold no shares. In a taxable account, the investor:",
+      "choices": ["Owes no tax until shares are sold", "Can defer the tax until retirement", "Owes tax only if the fund gained overall", "May still owe tax on the distribution"],
+      "answer": 3,
+      "explanation": "Investors may owe tax on a fund's capital gains distributions even if they didn't sell any shares, and even in a year the fund lost money.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.4-022", "topic": "2.4", "difficulty": "medium",
+      "question": "A fund's expense ratio is:",
+      "choices": ["The fund's return minus the return of its benchmark", "The share of the fund's assets held in cash at year-end", "Annual operating expenses as a percentage of net assets", "The sales charge as a percentage of the offering price"],
+      "answer": 2,
+      "explanation": "The expense ratio is the fund's total annual operating expenses expressed as a percentage of its average net assets.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.4-023", "topic": "2.4", "difficulty": "medium",
+      "question": "Which money market funds may try to keep a stable $1.00 share price?",
+      "choices": ["Only funds insured by the FDIC", "Only institutional prime money market funds", "Government and retail money market funds", "Every money market fund, as a legal duty"],
+      "answer": 2,
+      "explanation": "Government and retail money market funds may use special pricing to try to keep a stable $1.00 NAV. Institutional prime money market funds must let their NAV float.",
+      "source": {"label": "SEC: Focus on Money Market Funds", "url": "https://www.sec.gov/oiea/investor-alerts-bulletins/investor-alerts-mmf-investoralert"}
+    },
+    {
+      "id": "2.4-024", "topic": "2.4", "difficulty": "easy",
+      "question": "A money market fund's $1.00 share price is:",
+      "choices": ["A goal, not a guarantee", "Guaranteed by the sponsor", "Guaranteed by the FDIC", "Guaranteed by the SEC"],
+      "answer": 0,
+      "explanation": "Money market funds aren't insured or guaranteed by the FDIC or any government agency, and the NAV may fall below $1.00.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.4-025", "topic": "2.4", "difficulty": "medium",
+      "question": "A unit investment trust (UIT):",
+      "choices": ["May invest only in U.S. Treasury securities", "Has a fixed portfolio and ends on a set date", "Has a manager who trades the portfolio daily", "Never lets investors redeem their units early"],
+      "answer": 1,
+      "explanation": "A UIT makes a one-time offering of a fixed number of redeemable units, doesn't actively trade its portfolio, and terminates on a date set when it's created.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.4-026", "topic": "2.4", "difficulty": "easy",
+      "question": "Variable annuities are regulated by:",
+      "choices": ["State insurance regulators, the SEC and FINRA", "The SEC only, not the states", "The FDIC and state bank regulators", "State insurance regulators only, not the SEC or FINRA"],
+      "answer": 0,
+      "explanation": "All annuities are regulated by state insurance commissioners. Variable annuities are also securities, so the SEC and FINRA regulate them too.",
+      "source": {"label": "FINRA: Annuities", "url": "https://www.finra.org/investors/investing/investment-products/annuities"}
+    },
+    {
+      "id": "2.4-027", "topic": "2.4", "difficulty": "medium",
+      "question": "In a traditional fixed annuity, who bears the investment risk?",
+      "choices": ["The annuity owner alone", "The FDIC", "The SEC", "The insurance company"],
+      "answer": 3,
+      "explanation": "In a fixed annuity, the insurer promises a minimum rate of interest and fixed payments, so the insurer bears the investment risk. That's a key reason fixed annuities aren't securities.",
+      "source": {"label": "SEC: Indexed Annuities release", "url": "https://www.sec.gov/files/rules/final/2009/33-8996.pdf"}
+    },
+    {
+      "id": "2.4-028", "topic": "2.4", "difficulty": "medium",
+      "question": "The two phases of a variable annuity are:",
+      "choices": ["Purchase and conversion", "Accumulation and redemption", "Deferral and liquidation", "Accumulation and payout"],
+      "answer": 3,
+      "explanation": "During accumulation you make payments and allocate them among investment options. During payout you receive payments, for a set period or for life.",
+      "source": {"label": "SEC: Variable Annuities, What You Should Know", "url": "https://www.sec.gov/investor/pubs/varannty.htm"}
+    },
+    {
+      "id": "2.4-029", "topic": "2.4", "difficulty": "medium",
+      "question": "Earnings withdrawn from a variable annuity are taxed:",
+      "choices": ["As ordinary income", "Not at all after age 59½", "As long-term capital gains", "At a flat 10% federal rate"],
+      "answer": 0,
+      "explanation": "When you take money out, earnings are taxed at ordinary income tax rates rather than lower capital gains rates.",
+      "source": {"label": "SEC: Variable Annuities, What You Should Know", "url": "https://www.sec.gov/investor/pubs/varannty.htm"}
+    },
+    {
+      "id": "2.4-030", "topic": "2.4", "difficulty": "medium",
+      "question": "A 50-year-old withdraws earnings from a variable annuity. Besides ordinary income tax, she may owe:",
+      "choices": ["A 10% federal tax penalty", "A 25% federal tax penalty", "A 50% federal excise tax", "No extra tax or penalty"],
+      "answer": 0,
+      "explanation": "Withdrawals before age 59½ may trigger a 10% federal tax penalty on top of ordinary income tax.",
+      "source": {"label": "SEC: Variable Annuities, What You Should Know", "url": "https://www.sec.gov/investor/pubs/varannty.htm"}
+    },
+    {
+      "id": "2.4-031", "topic": "2.4", "difficulty": "medium",
+      "question": "Variable annuity surrender charges typically:",
+      "choices": ["Apply only after annuity payments have started", "Apply for six to eight years and decline over time", "Apply only during the first 30 days of the contract", "Rise each year that the contract is held longer"],
+      "answer": 1,
+      "explanation": "Surrender charges apply to withdrawals during the early years, typically six to eight years and sometimes ten, and usually decline each year.",
+      "source": {"label": "SEC: Variable Annuities, What You Should Know", "url": "https://www.sec.gov/investor/pubs/varannty.htm"}
+    },
+    {
+      "id": "2.4-032", "topic": "2.4", "difficulty": "medium",
+      "question": "A variable annuity's mortality and expense risk charge is typically about:",
+      "choices": ["0.25% of account value a year", "5% of each purchase payment", "1.25% of account value a year", "8.5% of the first payment only"],
+      "answer": 2,
+      "explanation": "The mortality and expense risk charge is a percentage of account value, typically in the range of 1.25% a year.",
+      "source": {"label": "SEC: Variable Annuities, What You Should Know", "url": "https://www.sec.gov/investor/pubs/varannty.htm"}
+    },
+    {
+      "id": "2.4-033", "topic": "2.4", "difficulty": "medium",
+      "question": "A typical variable annuity death benefit pays the beneficiary:",
+      "choices": ["The greater of the account value or a guaranteed minimum", "Only the total of premiums paid, minus every fee", "Only the account value, however low it has fallen", "A flat $250,000, no matter what the account is actually worth"],
+      "answer": 0,
+      "explanation": "If you die before payments begin, the beneficiary typically gets the greater of the money in the account or some guaranteed minimum.",
+      "source": {"label": "SEC: Variable Annuities, What You Should Know", "url": "https://www.sec.gov/investor/pubs/varannty.htm"}
+    },
+    {
+      "id": "2.4-034", "topic": "2.4", "difficulty": "medium",
+      "question": "Section 1035 of the tax code lets an annuity owner:",
+      "choices": ["Deduct annuity payments from taxable income", "Withdraw all earnings tax-free before reaching age 59½", "Exchange one annuity for another without paying tax", "Skip surrender charges on every exchange"],
+      "answer": 2,
+      "explanation": "A Section 1035 exchange swaps an existing annuity for a new one without tax. A new surrender period and charges may still apply.",
+      "source": {"label": "SEC: Variable Annuities, What You Should Know", "url": "https://www.sec.gov/investor/pubs/varannty.htm"}
+    },
+    {
+      "id": "2.4-035", "topic": "2.4", "difficulty": "hard",
+      "question": "A variable annuity offers a bonus credit of 4% of purchase payments. What should the investor know?",
+      "choices": ["The bonus is paid out as tax-free income", "The FDIC guarantees the bonus amount", "Higher costs in the contract may outweigh the bonus", "A bonus always makes the contract cheaper than others"],
+      "answer": 2,
+      "explanation": "Bonus contracts often carry higher expenses, such as longer or larger surrender charges, that can outweigh the benefit of the bonus credit.",
+      "source": {"label": "SEC: Variable Annuities, What You Should Know", "url": "https://www.sec.gov/investor/pubs/varannty.htm"}
+    },
+    {
+      "id": "2.4-036", "topic": "2.4", "difficulty": "medium",
+      "question": "Under FINRA Rule 2330, a principal must review a deferred variable annuity application within:",
+      "choices": ["1 business day after the customer signs it", "15 days after the first purchase payment", "30 calendar days after the insurer issues the contract", "7 business days after the OSJ gets it complete"],
+      "answer": 3,
+      "explanation": "A registered principal must review the application no later than seven business days after an office of supervisory jurisdiction receives a complete and correct application package.",
+      "source": {"label": "FINRA Rule 2330", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2330"}
+    },
+    {
+      "id": "2.4-037", "topic": "2.4", "difficulty": "hard",
+      "question": "When recommending a deferred variable annuity exchange, the firm must consider whether the customer had another annuity exchange within the past:",
+      "choices": ["60 months", "24 months", "12 months", "36 months"],
+      "answer": 3,
+      "explanation": "FINRA Rule 2330 requires considering whether the customer has had another deferred variable annuity exchange within the preceding 36 months.",
+      "source": {"label": "FINRA Rule 2330", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2330"}
+    },
+    {
+      "id": "2.4-038", "topic": "2.4", "difficulty": "medium",
+      "question": "In a variable life insurance policy, the cash value:",
+      "choices": ["Rises and falls with the investment options chosen", "Can never fall low enough to cause a lapse", "Grows at a rate the insurance company guarantees for life", "Is insured by the FDIC up to $250,000"],
+      "answer": 0,
+      "explanation": "Variable life cash value varies with the investment options you choose. If it falls too low, the policy may lapse unless you pay more.",
+      "source": {"label": "Investor.gov: Variable Life Insurance", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/variable-life"}
+    },
+    {
+      "id": "2.5-001", "topic": "2.5", "difficulty": "medium",
+      "question": "A municipal fund security is a municipal security that:",
+      "choices": ["Pays a fixed rate of interest that is set when it's first issued", "Is a bond backed by a city's full taxing power and revenues", "Is a mutual fund that holds only municipal bonds for investors", "Would be an investment company if a government hadn't issued it"],
+      "answer": 3,
+      "explanation": "Municipal fund securities would be investment companies but for the government exemption in the Investment Company Act. They work like mutual funds, not like fixed income securities.",
+      "source": {"label": "MSRB: Municipal Securities, Financing the Nation's Infrastructure", "url": "https://www.msrb.org/sites/default/files/MSRB-Infrastructure-Primer.pdf"}
+    },
+    {
+      "id": "2.5-002", "topic": "2.5", "difficulty": "easy",
+      "question": "Which of these is a municipal fund security?",
+      "choices": ["A city's general obligation bond", "An interest in a 529 savings plan", "A Treasury inflation-protected note", "Shares of a tax-exempt muni bond mutual fund"],
+      "answer": 1,
+      "explanation": "Interests in 529 savings plans, ABLE programs and local government investment pools are examples of municipal fund securities. A muni bond mutual fund is a regular investment company.",
+      "source": {"label": "MSRB: Glossary", "url": "https://www.msrb.org/Glossary/Definition/LOCAL-GOVERNMENT-INVESTMENT-POOL-_LGIP_.aspx"}
+    },
+    {
+      "id": "2.5-003", "topic": "2.5", "difficulty": "medium",
+      "question": "Who invests in a local government investment pool (LGIP)?",
+      "choices": ["Corporations parking short-term cash for payroll", "People with disabilities saving for daily expenses", "Families saving for a child's college education", "State and local governments investing public funds"],
+      "answer": 3,
+      "explanation": "An LGIP is set up by a state or local government as a vehicle for investing the public funds of participating governmental units.",
+      "source": {"label": "MSRB: Municipal Securities, Financing the Nation's Infrastructure", "url": "https://www.msrb.org/sites/default/files/MSRB-Infrastructure-Primer.pdf"}
+    },
+    {
+      "id": "2.5-004", "topic": "2.5", "difficulty": "medium",
+      "question": "Firms that sell 529 savings plans must follow the rules of the:",
+      "choices": ["MSRB", "FDIC", "OCC", "IRS"],
+      "answer": 0,
+      "explanation": "Interests in 529 savings plans are municipal securities, and the MSRB writes the rules for dealers that underwrite and sell them.",
+      "source": {"label": "MSRB: Investor's Guide to 529 Savings Plans", "url": "https://www.msrb.org/sites/default/files/MSRB-529-Investor-Guide.pdf"}
+    },
+    {
+      "id": "2.5-005", "topic": "2.5", "difficulty": "medium",
+      "question": "A principal who supervises sales of 529 plans, ABLE programs and LGIPs can qualify by passing the:",
+      "choices": ["Series 86", "Series 79", "Series 99", "Series 51"],
+      "answer": 3,
+      "explanation": "The Series 51 qualifies municipal fund securities limited principals, who supervise sales of 529 savings plans, ABLE programs and LGIPs.",
+      "source": {"label": "MSRB: Series 51", "url": "https://www.msrb.org/Regulation-and-Compliance/Series-51-Municipal-Fund-Securities-Limited-Principal-Qualification"}
+    },
+    {
+      "id": "2.5-006", "topic": "2.5", "difficulty": "easy",
+      "question": "529 plans are sponsored by:",
+      "choices": ["States, state agencies or educational institutions", "Mutual fund companies acting on their own", "The U.S. Department of Education, for every state nationwide", "FDIC-insured banks, under federal banking law"],
+      "answer": 0,
+      "explanation": "529 plans, legally qualified tuition plans, are sponsored by states, state agencies or educational institutions and authorized by Section 529 of the tax code.",
+      "source": {"label": "Investor.gov: An Introduction to 529 Plans", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin"}
+    },
+    {
+      "id": "2.5-007", "topic": "2.5", "difficulty": "easy",
+      "question": "The two types of 529 plans are:",
+      "choices": ["Education savings plans and prepaid tuition plans", "Roth plans and traditional plans", "Fixed-rate plans and variable-rate plans", "Coverdell savings plans and custodial UGMA accounts"],
+      "answer": 0,
+      "explanation": "There are two types of 529 plans: prepaid tuition plans and education savings plans.",
+      "source": {"label": "FINRA: 529 Plans", "url": "https://www.finra.org/investors/investing/investment-accounts/college-savings-accounts/529-plans"}
+    },
+    {
+      "id": "2.5-008", "topic": "2.5", "difficulty": "medium",
+      "question": "A 529 prepaid tuition plan mainly protects against:",
+      "choices": ["A falling stock market", "Changes in federal tax law", "Rising tuition costs", "The account owner's death"],
+      "answer": 2,
+      "explanation": "Prepaid tuition plans offer protection against rising tuition costs. Savings plans instead let earnings grow tax-deferred in investments.",
+      "source": {"label": "FINRA: 529 Plans", "url": "https://www.finra.org/investors/investing/investment-accounts/college-savings-accounts/529-plans"}
+    },
+    {
+      "id": "2.5-009", "topic": "2.5", "difficulty": "easy",
+      "question": "Earnings withdrawn from a 529 plan for qualified higher education expenses are:",
+      "choices": ["Taxed as ordinary income", "Taxed at a flat 10% federal rate", "Free of federal income tax", "Taxed as long-term capital gains"],
+      "answer": 2,
+      "explanation": "When withdrawals pay for qualified expenses, the earnings aren't subject to federal income tax, and in many cases not to state income tax either.",
+      "source": {"label": "Investor.gov: An Introduction to 529 Plans", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin"}
+    },
+    {
+      "id": "2.5-010", "topic": "2.5", "difficulty": "medium",
+      "question": "The earnings part of a 529 withdrawal that isn't used for qualified expenses is subject to:",
+      "choices": ["Capital gains tax at 15%, and no penalty", "No tax at all, since deposits were after-tax", "A 25% excise tax, but no income tax", "Income tax plus a 10% federal penalty"],
+      "answer": 3,
+      "explanation": "Withdrawals not used for qualified expenses are subject to state and federal income taxes and an additional 10% federal tax penalty on earnings.",
+      "source": {"label": "Investor.gov: An Introduction to 529 Plans", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin"}
+    },
+    {
+      "id": "2.5-011", "topic": "2.5", "difficulty": "medium",
+      "question": "Starting in 2026, tax-free 529 withdrawals for K-12 expenses are limited to:",
+      "choices": ["$5,000 a year per student", "$10,000 a year per student", "$20,000 a year per student", "$35,000 a year per student"],
+      "answer": 2,
+      "explanation": "The 2025 tax law raised the K-12 limit from $10,000 to $20,000 a year, starting January 1, 2026.",
+      "source": {"label": "my529: Qualified education expenses expand with recent legislation", "url": "https://my529.org/2025/12/qualified-education-expenses-expand-with-recent-legislation-2/"}
+    },
+    {
+      "id": "2.5-012", "topic": "2.5", "difficulty": "medium",
+      "question": "Under the 2025 tax law, which K-12 costs can now be paid tax-free from a 529 plan?",
+      "choices": ["Only public school activity fees", "Room and board at boarding schools only", "Tuition, books, tutoring and testing fees", "Only private school tuition, nothing else"],
+      "answer": 2,
+      "explanation": "Qualified K-12 expenses now include tuition, curriculum materials, books, online materials, tutoring, testing fees, dual enrollment and educational therapies.",
+      "source": {"label": "my529: Qualified education expenses expand with recent legislation", "url": "https://my529.org/2025/12/qualified-education-expenses-expand-with-recent-legislation-2/"}
+    },
+    {
+      "id": "2.5-013", "topic": "2.5", "difficulty": "medium",
+      "question": "Unused 529 money can be rolled into the beneficiary's Roth IRA up to a lifetime limit of:",
+      "choices": ["$20,000", "$100,000", "$10,000", "$35,000"],
+      "answer": 3,
+      "explanation": "529-to-Roth IRA rollovers can't exceed $35,000 over the beneficiary's lifetime, and each year's rollover is capped by the Roth contribution limit.",
+      "source": {"label": "IRS: Publication 590-A", "url": "https://www.irs.gov/publications/p590a"}
+    },
+    {
+      "id": "2.5-014", "topic": "2.5", "difficulty": "hard",
+      "question": "For a 529-to-Roth IRA rollover, the 529 account must have been open for more than:",
+      "choices": ["10 years", "5 years", "20 years", "15 years"],
+      "answer": 3,
+      "explanation": "The rollover must be a direct trustee-to-trustee transfer from a 529 account that has been open for more than 15 years.",
+      "source": {"label": "IRS: Instructions for Forms 1099-R and 5498", "url": "https://www.irs.gov/pub/irs-pdf/i1099r.pdf"}
+    },
+    {
+      "id": "2.5-015", "topic": "2.5", "difficulty": "medium",
+      "question": "Who can be named the beneficiary of a 529 account?",
+      "choices": ["Any U.S. citizen or resident alien with an SSN or tax ID", "Only a student already enrolled in a college", "Only a student who is under age 18 when it opens", "Only the account owner's own child, grandchild or stepchild"],
+      "answer": 0,
+      "explanation": "The beneficiary is often the owner's child, but any U.S. citizen or resident alien with a Social Security or federal tax ID number can be named.",
+      "source": {"label": "FINRA: 529 Plans", "url": "https://www.finra.org/investors/investing/investment-accounts/college-savings-accounts/529-plans"}
+    },
+    {
+      "id": "2.5-016", "topic": "2.5", "difficulty": "medium",
+      "question": "An age-based 529 portfolio typically:",
+      "choices": ["Grows more aggressive as college gets closer", "Holds only cash until the student turns 18", "Holds only stocks until the student turns 18, then cash", "Grows more conservative as college gets closer"],
+      "answer": 3,
+      "explanation": "Age-based portfolios shift their mix over time, becoming more conservative as the beneficiary approaches college age.",
+      "source": {"label": "Investor.gov: Updated Investor Bulletin, An Introduction to 529 Plans", "url": "https://investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-investor-bulletin-introduction-529-plans"}
+    },
+    {
+      "id": "2.5-017", "topic": "2.5", "difficulty": "medium",
+      "question": "State income tax breaks for 529 contributions:",
+      "choices": ["Are given only for out-of-state plan contributions", "Apply only to prepaid tuition plans, never savings", "Are the same in every state under federal law", "Vary by state, and some cap how much qualifies"],
+      "answer": 3,
+      "explanation": "States that offer tax benefits for contributions often limit the size of the annual contribution that qualifies, and the rules differ from state to state.",
+      "source": {"label": "Investor.gov: 10 Questions to Consider Before Opening a 529 Account", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-10"}
+    },
+    {
+      "id": "2.5-018", "topic": "2.5", "difficulty": "medium",
+      "question": "Starting in 2026, to open an ABLE account, a person's disability must have begun before age:",
+      "choices": ["65", "26", "18", "46"],
+      "answer": 3,
+      "explanation": "SECURE 2.0 raised the age limit from 26 to 46 beginning in 2026.",
+      "source": {"label": "IRS: ABLE accounts", "url": "https://www.irs.gov/government-entities/federal-state-local-governments/able-accounts-tax-benefit-for-people-with-disabilities"}
+    },
+    {
+      "id": "2.5-019", "topic": "2.5", "difficulty": "medium",
+      "question": "For 2026, total annual contributions to an ABLE account are generally limited to:",
+      "choices": ["$19,000", "$35,000", "$20,000", "$7,000"],
+      "answer": 2,
+      "explanation": "The IRS says the ABLE contribution limit rose from $19,000 in 2025 to $20,000 in 2026.",
+      "source": {"label": "IRS: ABLE accounts", "url": "https://www.irs.gov/government-entities/federal-state-local-governments/able-accounts-tax-benefit-for-people-with-disabilities"}
+    },
+    {
+      "id": "2.5-020", "topic": "2.5", "difficulty": "easy",
+      "question": "ABLE account distributions are tax-free when used for:",
+      "choices": ["Family members' medical bills", "Higher education expenses only", "Qualified disability expenses", "Any expense after age 59½"],
+      "answer": 2,
+      "explanation": "Distributions from an ABLE account are tax-free if used for qualified disability expenses.",
+      "source": {"label": "IRS: ABLE accounts", "url": "https://www.irs.gov/government-entities/federal-state-local-governments/able-accounts-tax-benefit-for-people-with-disabilities"}
+    },
+    {
+      "id": "2.5-021", "topic": "2.5", "difficulty": "hard",
+      "question": "In an ABLE account, the designated beneficiary is:",
+      "choices": ["The person's court guardian", "The state agency that runs it", "Always the person's parent", "Also the owner of the account"],
+      "answer": 3,
+      "explanation": "For an ABLE account, the designated beneficiary is the account owner: the person for whom qualified disability expenses may be paid.",
+      "source": {"label": "MSRB: Glossary", "url": "https://www.msrb.org/Glossary/Definition/LOCAL-GOVERNMENT-INVESTMENT-POOL-_LGIP_.aspx"}
+    },
+    {
+      "id": "2.5-022", "topic": "2.5", "difficulty": "medium",
+      "question": "Which statement about 529 savings plan investment options is accurate?",
+      "choices": ["Investors can't switch among options freely", "Age-based portfolios never charge any fees", "The state guarantees a minimum annual return", "Investors can trade single stocks in the plan"],
+      "answer": 0,
+      "explanation": "529 savings plans limit how often you can change your investment options, so you can't move money among them whenever you like.",
+      "source": {"label": "Investor.gov: Updated Investor Bulletin, An Introduction to 529 Plans", "url": "https://investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-investor-bulletin-introduction-529-plans"}
+    },
+    {
+      "id": "2.6-001", "topic": "2.6", "difficulty": "easy",
+      "question": "What defines a direct participation program (DPP)?",
+      "choices": ["It is exempt from every kind of federal and state tax", "Investors receive a fixed rate of interest each quarter", "Income and losses flow through to investors for taxes", "Its shares trade on a stock exchange throughout the day"],
+      "answer": 2,
+      "explanation": "A DPP is a program that provides for flow-through tax consequences, regardless of the structure of the legal entity.",
+      "source": {"label": "FINRA: Notice to Members 97-14", "url": "https://www.finra.org/rules-guidance/notices/97-14"}
+    },
+    {
+      "id": "2.6-002", "topic": "2.6", "difficulty": "medium",
+      "question": "FINRA's definition of a DPP covers most limited partnerships but specifically excludes:",
+      "choices": ["Real estate investment trusts", "Oil and gas drilling programs", "Cattle-feeding programs", "Real estate limited partnerships"],
+      "answer": 0,
+      "explanation": "The DPP definition covers most limited partnerships and specifically excludes real estate investment trusts.",
+      "source": {"label": "FINRA: Notice to Members 97-14", "url": "https://www.finra.org/rules-guidance/notices/97-14"}
+    },
+    {
+      "id": "2.6-003", "topic": "2.6", "difficulty": "easy",
+      "question": "Which of these is an example of a direct participation program?",
+      "choices": ["A position in Treasury STRIPS", "A closed-end bond fund", "An oil and gas drilling program", "A government money market mutual fund"],
+      "answer": 2,
+      "explanation": "FINRA Rule 2310 lists oil and gas programs, real estate programs, agricultural programs, cattle programs and condominium securities as DPPs.",
+      "source": {"label": "FINRA Rule 2310", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2310"}
+    },
+    {
+      "id": "2.6-004", "topic": "2.6", "difficulty": "medium",
+      "question": "Which is listed in FINRA's rule as a type of direct participation program?",
+      "choices": ["Bank certificates of deposit", "Municipal revenue bonds", "Exchange-traded funds", "Cattle programs"],
+      "answer": 3,
+      "explanation": "Cattle programs appear in FINRA Rule 2310's list of DPPs, along with oil and gas, real estate, agricultural and condominium programs.",
+      "source": {"label": "FINRA Rule 2310", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2310"}
+    },
+    {
+      "id": "2.6-005", "topic": "2.6", "difficulty": "easy",
+      "question": "In a limited partnership, the general partner:",
+      "choices": ["Manages the business and has unlimited liability", "Invests passively and has only limited liability", "Must hold its own units for at least ten years", "Can be removed only by an order from the SEC"],
+      "answer": 0,
+      "explanation": "The general partner has exclusive power to manage the partnership, owes the limited partners a fiduciary duty, and has unlimited liability.",
+      "source": {"label": "FINRA: Series 22 Content Outline", "url": "https://www.finra.org/sites/default/files/Series_22_Content_Outline.pdf"}
+    },
+    {
+      "id": "2.6-006", "topic": "2.6", "difficulty": "medium",
+      "question": "A limited partner's liability for the partnership's debts is generally limited to:",
+      "choices": ["An equal share of all the partnership's debts", "Twice the amount the partner originally invested", "Nothing at all, not even the amount invested", "The amount the partner invested or committed"],
+      "answer": 3,
+      "explanation": "Limited partners have limited liability, generally capped at their capital contribution and what they've committed to contribute.",
+      "source": {"label": "FINRA: Series 22 Content Outline", "url": "https://www.finra.org/sites/default/files/Series_22_Content_Outline.pdf"}
+    },
+    {
+      "id": "2.6-007", "topic": "2.6", "difficulty": "medium",
+      "question": "Limited partners in a DPP usually:",
+      "choices": ["Can sell their units on an exchange at any time", "Run the partnership's business day to day", "Have limited voting rights and no role in management", "Carry unlimited personal liability for all of its debts"],
+      "answer": 2,
+      "explanation": "Limited partners are passive investors with limited voting rights. Managing the business is the general partner's job.",
+      "source": {"label": "FINRA: Series 22 Content Outline", "url": "https://www.finra.org/sites/default/files/Series_22_Content_Outline.pdf"}
+    },
+    {
+      "id": "2.6-008", "topic": "2.6", "difficulty": "medium",
+      "question": "The general partner of a limited partnership owes the limited partners:",
+      "choices": ["A fiduciary duty", "A seat on its own board", "Repayment of any losses", "A guaranteed annual return"],
+      "answer": 0,
+      "explanation": "The general partner has a fiduciary responsibility to the limited partners.",
+      "source": {"label": "FINRA: Series 22 Content Outline", "url": "https://www.finra.org/sites/default/files/Series_22_Content_Outline.pdf"}
+    },
+    {
+      "id": "2.6-009", "topic": "2.6", "difficulty": "medium",
+      "question": "Partners get their share of a partnership's income, losses and deductions for their tax returns on:",
+      "choices": ["Form 1099-DIV", "Schedule K-1", "Form 1099-B", "Form W-2"],
+      "answer": 1,
+      "explanation": "A partnership reports each partner's share of income, deductions and credits on Schedule K-1 (Form 1065).",
+      "source": {"label": "IRS: Partner's Instructions for Schedule K-1 (Form 1065)", "url": "https://www.irs.gov/instructions/i1065sk1"}
+    },
+    {
+      "id": "2.6-010", "topic": "2.6", "difficulty": "medium",
+      "question": "A DPP allocates a $10,000 loss to an investor. Who reports the loss for income tax?",
+      "choices": ["The investor, on their own tax return", "The partnership, on its own return only", "No one, because DPPs are tax-exempt", "The general partner, since it manages"],
+      "answer": 0,
+      "explanation": "Passive activity limits don't apply to the partnership itself. They apply to each partner's share of the income or loss, which the partner reports.",
+      "source": {"label": "IRS: Instructions for Form 1065", "url": "https://www.irs.gov/instructions/i1065"}
+    },
+    {
+      "id": "2.6-011", "topic": "2.6", "difficulty": "medium",
+      "question": "A limited partner's passive losses can generally be used to offset:",
+      "choices": ["Wages and salaries", "Bank account interest", "Passive income", "Any income, without limit"],
+      "answer": 2,
+      "explanation": "Losses and credits from passive activities can generally be applied only against income and tax from passive activities, not against salaries or wages.",
+      "source": {"label": "IRS: Instructions for Form 1065", "url": "https://www.irs.gov/instructions/i1065"}
+    },
+    {
+      "id": "2.6-012", "topic": "2.6", "difficulty": "medium",
+      "question": "Passive losses that can't be used this year:",
+      "choices": ["Get refunded by the partnership", "Offset next year's wages instead", "Carry forward to later years", "Are lost permanently"],
+      "answer": 2,
+      "explanation": "Passive activity losses not allowed this year carry forward until there's passive income to use them against, or until the whole interest is sold in a taxable transaction.",
+      "source": {"label": "IRS: Instructions for Form 8582", "url": "https://www.irs.gov/pub/irs-pdf/i8582.pdf"}
+    },
+    {
+      "id": "2.6-013", "topic": "2.6", "difficulty": "hard",
+      "question": "A net passive loss from a publicly traded partnership can be used against:",
+      "choices": ["Passive income from that same partnership", "Any capital gains the investor has", "The investor's wages and salary", "Passive income from any other partnership"],
+      "answer": 0,
+      "explanation": "Passive limits apply separately to each publicly traded partnership. A net passive loss is carried forward and used only against passive income from the same partnership.",
+      "source": {"label": "IRS: Partner's Instructions for Schedule K-1 (Form 1065)", "url": "https://www.irs.gov/instructions/i1065sk1"}
+    },
+    {
+      "id": "2.6-014", "topic": "2.6", "difficulty": "easy",
+      "question": "Units of a non-traded DPP are generally:",
+      "choices": ["Illiquid, with no public market to sell them", "Guaranteed to be bought back at the offering price", "Listed on a national securities exchange", "Redeemable each business day at net asset value"],
+      "answer": 0,
+      "explanation": "With no public market for the units, an investment in a non-traded DPP is considered illiquid.",
+      "source": {"label": "Example DPP: illiquid units (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1560046/000114544312001383/d29970.htm"}
+    },
+    {
+      "id": "2.6-015", "topic": "2.6", "difficulty": "medium",
+      "question": "An equipment leasing DPP tells investors to be prepared to hold their units for:",
+      "choices": ["A few weeks, until the offering closes", "Exactly one year, after which all units are redeemed", "The fund's life, about five to seven years", "Until the next quarterly exchange auction"],
+      "answer": 2,
+      "explanation": "The program says units will effectively be illiquid and investors should be prepared to hold them for the life of the fund, expected to be about five to seven years or longer.",
+      "source": {"label": "Example DPP: illiquid units (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1560046/000114544312001383/d29970.htm"}
+    },
+    {
+      "id": "2.6-016", "topic": "2.6", "difficulty": "medium",
+      "question": "Before recommending a DPP, a FINRA member must have reasonable grounds to believe the customer:",
+      "choices": ["Will need all of the money within a year", "Has never owned any other securities before this one", "Holds a Series 22 registration of their own", "Can handle the illiquidity and the risk of loss"],
+      "answer": 3,
+      "explanation": "FINRA Rule 2310 requires reasonable grounds to believe the customer can bear the economic risks, including the lack of liquidity and possible loss of the investment.",
+      "source": {"label": "FINRA Rule 2310", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2310"}
+    },
+    {
+      "id": "2.6-017", "topic": "2.6", "difficulty": "medium",
+      "question": "For DPP and unlisted REIT securities, customer account statements must include:",
+      "choices": ["A per-share estimated value developed reliably", "No value at all, since there's no market", "The original offering price, kept for the life of the DPP", "The price of the most recent exchange trade"],
+      "answer": 0,
+      "explanation": "FINRA Rule 2231 requires general securities members to include a per-share estimated value for DPP and unlisted REIT securities, developed in a manner reasonably designed to make it reliable.",
+      "source": {"label": "FINRA Rule 2231", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2231"}
+    },
+    {
+      "id": "2.6-018", "topic": "2.6", "difficulty": "hard",
+      "question": "FINRA accepts per-share estimated values for DPPs and unlisted REITs that are based on:",
+      "choices": ["The sponsor's own projections of future cash returns", "The highest price any investor ever paid", "A net investment or an appraised value method", "The average price of similar listed stocks"],
+      "answer": 2,
+      "explanation": "Since April 11, 2016, members must use either the net investment methodology or the appraised value methodology for these per-share estimated values.",
+      "source": {"label": "FINRA: Regulatory Notice 15-02", "url": "https://www.finra.org/rules-guidance/notices/15-02"}
+    },
+    {
+      "id": "2.6-019", "topic": "2.6", "difficulty": "hard",
+      "question": "Why did FINRA change how DPP and REIT values appear on account statements?",
+      "choices": ["Statements showed prices that changed every single minute of the day", "Statements included tax refunds expected in future years", "Statements kept showing the offering price after fees cut value", "Statements showed values set each year by the IRS"],
+      "answer": 2,
+      "explanation": "Statements often showed the offering price, typically $10 a share, for as long as seven and a half years, even though costs and fees had reduced investors' principal.",
+      "source": {"label": "FINRA: Regulatory Notice 15-02", "url": "https://www.finra.org/rules-guidance/notices/15-02"}
+    },
+    {
+      "id": "2.6-020", "topic": "2.6", "difficulty": "medium",
+      "question": "Who has the exclusive power to manage a limited partnership?",
+      "choices": ["The broker-dealer that sold the units", "The limited partners, by majority vote", "The state securities regulator", "The general partner"],
+      "answer": 3,
+      "explanation": "Managing the partnership is the general partner's right and obligation. Limited partners stay passive to keep their limited liability.",
+      "source": {"label": "FINRA: Series 22 Content Outline", "url": "https://www.finra.org/sites/default/files/Series_22_Content_Outline.pdf"}
+    },
+    {
+      "id": "2.7-001", "topic": "2.7", "difficulty": "easy",
+      "question": "A real estate investment trust (REIT) is generally a company that:",
+      "choices": ["Manages pooled cash for state and local governments' treasuries", "Owns and typically operates income-producing real estate", "Builds new homes and sells them to individual buyers", "Insures home mortgages against default for banks"],
+      "answer": 1,
+      "explanation": "A REIT, generally, is a company that owns and typically operates income-producing real estate.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "2.7-002", "topic": "2.7", "difficulty": "easy",
+      "question": "A mortgage REIT mainly:",
+      "choices": ["Owns office buildings and collects rent from tenants", "Provides money to real estate owners and operators", "Insures home loans on behalf of the federal government", "Builds and sells new single-family homes in suburbs"],
+      "answer": 1,
+      "explanation": "Mortgage REITs provide money to real estate owners and operators, through loans or by buying mortgage-backed securities. Equity REITs own and operate property.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "2.7-003", "topic": "2.7", "difficulty": "easy",
+      "question": "An equity REIT earns most of its income from:",
+      "choices": ["Sales of homes it has built", "Interest on mortgages it holds", "Rent on properties it owns", "Fees for insuring home loans"],
+      "answer": 2,
+      "explanation": "Equity REITs typically own and operate income-producing real estate, so their income is mainly rent.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "2.7-004", "topic": "2.7", "difficulty": "easy",
+      "question": "To keep its tax treatment, a REIT must distribute at least what share of its taxable income each year?",
+      "choices": ["100%", "90%", "75%", "50%"],
+      "answer": 1,
+      "explanation": "A REIT must distribute at least 90 percent of its taxable income to shareholders annually in the form of dividends.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "2.7-005", "topic": "2.7", "difficulty": "medium",
+      "question": "A REIT's shares must be held by at least:",
+      "choices": ["35 persons", "100 persons", "500 persons", "2,000 persons"],
+      "answer": 1,
+      "explanation": "The tax code requires a REIT's beneficial ownership to be held by 100 or more persons.",
+      "source": {"label": "Cornell LII: 26 U.S.C. 856", "url": "https://www.law.cornell.edu/uscode/text/26/856"}
+    },
+    {
+      "id": "2.7-006", "topic": "2.7", "difficulty": "hard",
+      "question": "At least 75% of the value of a REIT's total assets must be:",
+      "choices": ["Loans made to companies outside of real estate", "Properties located outside of the United States", "Shares of real estate companies listed on exchanges", "Real estate assets, cash or government securities"],
+      "answer": 3,
+      "explanation": "Under the asset test, at least 75% of a REIT's total assets must be real estate assets, cash and cash items, and government securities.",
+      "source": {"label": "Cornell LII: 26 U.S.C. 856", "url": "https://www.law.cornell.edu/uscode/text/26/856"}
+    },
+    {
+      "id": "2.7-007", "topic": "2.7", "difficulty": "hard",
+      "question": "At least 75% of a REIT's gross income must come from:",
+      "choices": ["Short-term trading profits on stocks and bonds", "Dividends from any company it owns shares in", "Management fees charged to businesses that are outside real estate", "Real estate sources, such as rents and mortgage interest"],
+      "answer": 3,
+      "explanation": "The 75% income test requires most gross income to come from real estate sources, such as rents from real property, mortgage interest and gains on real property.",
+      "source": {"label": "Cornell LII: 26 U.S.C. 856", "url": "https://www.law.cornell.edu/uscode/text/26/856"}
+    },
+    {
+      "id": "2.7-008", "topic": "2.7", "difficulty": "medium",
+      "question": "REIT dividends are generally taxed as:",
+      "choices": ["A return of capital", "Long-term capital gains", "Ordinary income", "Qualified dividends"],
+      "answer": 2,
+      "explanation": "Dividends paid by REITs generally are treated as ordinary income and aren't entitled to the reduced tax rates on other types of corporate dividends.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "2.7-009", "topic": "2.7", "difficulty": "easy",
+      "question": "Non-traded REITs are:",
+      "choices": ["Illiquid; there's no exchange to sell them on", "Traded on exchanges throughout the day", "Guaranteed to be repurchased by the sponsor at $10", "Redeemable daily at their net asset value"],
+      "answer": 0,
+      "explanation": "Non-traded REITs are illiquid investments: they cannot be sold readily in the market.",
+      "source": {"label": "Investor.gov: Investor Bulletin, Non-Traded REITs", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89"}
+    },
+    {
+      "id": "2.7-010", "topic": "2.7", "difficulty": "medium",
+      "question": "Up-front fees on a non-traded REIT can represent up to about:",
+      "choices": ["15% of the offering price", "1% of the offering price", "3% of the offering price", "50% of the offering price"],
+      "answer": 0,
+      "explanation": "Non-traded REIT fees can represent up to 15 percent of the offering price, which lowers the value and return of the investment.",
+      "source": {"label": "Investor.gov: Investor Bulletin, Non-Traded REITs", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89"}
+    },
+    {
+      "id": "2.7-011", "topic": "2.7", "difficulty": "medium",
+      "question": "A non-traded REIT pays steady distributions. What should an investor know about them?",
+      "choices": ["They are guaranteed by the SEC for the REIT's first ten years", "They may come partly from offering proceeds or borrowings", "They are tax-free because the REIT is a partnership", "They come only from rent, as the tax code requires"],
+      "answer": 1,
+      "explanation": "Non-traded REITs may use offering proceeds, including the money you invested, and borrowings to pay distributions.",
+      "source": {"label": "Investor.gov: Investor Bulletin, Non-Traded REITs", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89"}
+    },
+    {
+      "id": "2.7-012", "topic": "2.7", "difficulty": "medium",
+      "question": "Share redemption programs at non-traded REITs are:",
+      "choices": ["Required to pay a premium to NAV", "Open every business day, without any limit", "Guaranteed by FINRA at the full price", "Typically subject to significant limits"],
+      "answer": 3,
+      "explanation": "Share redemption programs are typically subject to significant limitations, and the REIT may change or suspend them.",
+      "source": {"label": "Investor.gov: Investor Bulletin, Non-Traded REITs", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89"}
+    },
+    {
+      "id": "2.7-013", "topic": "2.7", "difficulty": "medium",
+      "question": "A liquidity event for a non-traded REIT, such as a listing or sale, might not happen until:",
+      "choices": ["The next quarterly dividend date", "30 days after the initial offering period closes", "More than 10 years after you invest", "The end of the first trading day"],
+      "answer": 2,
+      "explanation": "Non-traded REITs may plan a liquidity event, but it might not occur until more than 10 years after your investment.",
+      "source": {"label": "Investor.gov: Investor Bulletin, Non-Traded REITs", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89"}
+    },
+    {
+      "id": "2.7-014", "topic": "2.7", "difficulty": "medium",
+      "question": "Why is a non-traded REIT's share value hard to know?",
+      "choices": ["The IRS sets its value at the end of each year", "The SEC publishes an official value every day", "Its share price changes every second of the trading day", "There's no market price, so values rely on appraisals"],
+      "answer": 3,
+      "explanation": "No market price is readily available, so any share valuation is based on periodic or annual appraisals of the properties.",
+      "source": {"label": "Investor.gov: Investor Bulletin, Non-Traded REITs", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89"}
+    },
+    {
+      "id": "2.7-015", "topic": "2.7", "difficulty": "medium",
+      "question": "Which REITs file reports with the SEC but don't trade on a national stock exchange?",
+      "choices": ["Non-traded REITs", "Publicly traded REITs", "Every mortgage REIT", "Every private REIT"],
+      "answer": 0,
+      "explanation": "Non-traded REITs file reports with the SEC, but their shares don't trade on national stock exchanges. Private REITs generally don't register with the SEC at all.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "2.7-016", "topic": "2.7", "difficulty": "easy",
+      "question": "One advantage of a publicly traded REIT over owning a building directly is that:",
+      "choices": ["It never borrows money to buy property", "Its share price can never fall below cost", "Its dividends are always free of federal income tax", "Its shares can be sold easily on an exchange"],
+      "answer": 3,
+      "explanation": "Publicly traded REITs trade on national stock exchanges, so investors can sell shares readily. Direct real estate, like non-traded REITs, is hard to sell quickly.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "2.7-017", "topic": "2.7", "difficulty": "hard",
+      "question": "Congress created REITs in:",
+      "choices": ["1974", "1960", "1933", "1940"],
+      "answer": 1,
+      "explanation": "Congress established REITs in 1960 to let individuals invest in large-scale, income-producing real estate.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "2.7-018", "topic": "2.7", "difficulty": "medium",
+      "question": "Unlike a DPP, a REIT:",
+      "choices": ["Pays no dividends to its shareholders at all", "Must be organized as a limited partnership", "Passes all its losses through to investors", "Doesn't pass its losses through to investors"],
+      "answer": 3,
+      "explanation": "FINRA's DPP definition, built on flow-through tax treatment, specifically excludes REITs. REITs pay dividends rather than passing losses through.",
+      "source": {"label": "FINRA: Notice to Members 97-14", "url": "https://www.finra.org/rules-guidance/notices/97-14"}
+    },
+    {
+      "id": "2.7-019", "topic": "2.7", "difficulty": "hard",
+      "question": "One non-traded REIT's prospectus limits Massachusetts residents' investment in it and similar illiquid programs to:",
+      "choices": ["50% of liquid net worth", "25% of total net worth", "10% of liquid net worth", "1% of annual income"],
+      "answer": 2,
+      "explanation": "Some states set concentration limits for illiquid programs. This prospectus caps Massachusetts residents at 10% of their liquid net worth.",
+      "source": {"label": "Example non-traded REIT prospectus (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1662972/000119312517126439/d365466d424b3.htm"}
+    },
+    {
+      "id": "2.7-020", "topic": "2.7", "difficulty": "medium",
+      "question": "Customer account statements holding an unlisted REIT must show:",
+      "choices": ["No value until the REIT lists", "The REIT's highest-ever sale price", "The original offering price for good", "A reliable per-share estimated value"],
+      "answer": 3,
+      "explanation": "FINRA Rule 2231 requires a per-share estimated value for DPP and unlisted REIT securities, developed in a manner reasonably designed to ensure it is reliable.",
+      "source": {"label": "FINRA Rule 2231", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2231"}
+    },
+    {
+      "id": "2.8-001", "topic": "2.8", "difficulty": "easy",
+      "question": "Compared with mutual funds, hedge funds typically:",
+      "choices": ["Give investors far more disclosure than mutual funds do", "Use more flexible strategies under lighter regulation", "Are sold mainly to small retail investors", "Must redeem shares every business day at NAV"],
+      "answer": 1,
+      "explanation": "Hedge funds have more flexible investment strategies than mutual funds and aren't subject to some of the regulations designed to protect investors.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-002", "topic": "2.8", "difficulty": "easy",
+      "question": "Which strategy is common in hedge funds but limited in most mutual funds?",
+      "choices": ["Paying investors a fixed rate of interest", "Selling short and investing borrowed money", "Buying only one stock market index fund", "Holding only Treasury bills until they mature"],
+      "answer": 1,
+      "explanation": "Hedge funds may use leverage (borrowed money), short selling and derivatives.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-003", "topic": "2.8", "difficulty": "easy",
+      "question": "In hedge fund terms, leverage means:",
+      "choices": ["Using borrowed money to invest", "Limiting investor withdrawals", "Charging investors a fee on the profits", "Selling shares to the public"],
+      "answer": 0,
+      "explanation": "Leverage is the use of borrowed money to make an investment. It can magnify both gains and losses.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-004", "topic": "2.8", "difficulty": "easy",
+      "question": "A typical hedge fund fee structure is:",
+      "choices": ["0.25% of assets and no share of profits", "1% to 2% of assets plus 20% of profits", "8.5% up front on every single purchase", "A flat $100 a year for each investor"],
+      "answer": 1,
+      "explanation": "Hedge funds typically charge an annual asset management fee of 1% to 2% of assets, plus a performance fee of 20% of the fund's profit.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-005", "topic": "2.8", "difficulty": "medium",
+      "question": "A hedge fund charges 2% of assets and 20% of profits. An investor's $1 million gains $100,000. Roughly what are the fees, simplified?",
+      "choices": ["$20,000", "$22,000", "$40,000", "$60,000"],
+      "answer": 2,
+      "explanation": "2% of $1,000,000 = $20,000, plus 20% of the $100,000 gain = $20,000. Total about $40,000. (Real funds calculate this in more detail.)",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-006", "topic": "2.8", "difficulty": "easy",
+      "question": "To invest in most hedge funds, an individual generally must be:",
+      "choices": ["A registered representative", "A 401(k) plan participant", "Under age 59½", "An accredited investor"],
+      "answer": 3,
+      "explanation": "You generally must be an accredited investor, which means having a minimum level of income or assets.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-007", "topic": "2.8", "difficulty": "medium",
+      "question": "For the $1 million net worth test for accredited investors, an individual may count:",
+      "choices": ["Only retirement accounts and cash in the bank", "Only assets that have been held for five years", "The primary residence, but not a spouse's assets", "A spouse's assets, but not the primary residence"],
+      "answer": 3,
+      "explanation": "Net worth must exceed $1 million, individually or with a spouse or partner, excluding the primary residence.",
+      "source": {"label": "SEC: Accredited Investors", "url": "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors"}
+    },
+    {
+      "id": "2.8-008", "topic": "2.8", "difficulty": "medium",
+      "question": "Under the income test, an individual is accredited with income in each of the last two years over:",
+      "choices": ["$250,000 alone or $500,000 with a spouse", "$200,000 alone or $300,000 with a spouse", "$100,000 alone or $150,000 with a spouse", "$1 million alone or with a spouse"],
+      "answer": 1,
+      "explanation": "Income must exceed $200,000 individually, or $300,000 with a spouse or partner, in each of the prior two years, with a reasonable expectation of the same this year.",
+      "source": {"label": "SEC: Accredited Investors", "url": "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors"}
+    },
+    {
+      "id": "2.8-009", "topic": "2.8", "difficulty": "medium",
+      "question": "Under current SEC rules, holders in good standing of which licenses count as accredited investors?",
+      "choices": ["Series 79, 86 and 87", "Series 7, 65 and 82", "Series 6, 63 and 99", "Series 24, 51 and 53"],
+      "answer": 1,
+      "explanation": "Investment professionals holding the Series 7, 65 or 82 in good standing qualify. Adding Series 79, 86 and 87 was only proposed in September 2026.",
+      "source": {"label": "Investor.gov: Accredited Investors", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-3"}
+    },
+    {
+      "id": "2.8-010", "topic": "2.8", "difficulty": "hard",
+      "question": "In September 2026, the SEC proposed orders that would also treat which credential holders as accredited investors?",
+      "choices": ["Anyone age 65 or older", "CPAs, CFAs and CFPs", "Anyone who passes the SIE", "Anyone with a college degree"],
+      "answer": 1,
+      "explanation": "The SEC noticed potential orders designating CPA, CFA and CFP holders, plus Series 79, 86 and 87 holders and passers of a new FINRA-developed exam. Comments closed December 4, 2026; these aren't final yet.",
+      "source": {"label": "SEC: Potential Designation of CPA License (Release 33-11446)", "url": "https://www.sec.gov/files/rules/other/2026/33-11446.pdf"}
+    },
+    {
+      "id": "2.8-011", "topic": "2.8", "difficulty": "medium",
+      "question": "A private fund relying on Section 3(c)(1) of the Investment Company Act can have no more than:",
+      "choices": ["2,000 beneficial owners", "35 beneficial owners", "500 beneficial owners", "100 beneficial owners"],
+      "answer": 3,
+      "explanation": "Section 3(c)(1) excludes funds whose securities are beneficially owned by not more than 100 persons and that aren't making a public offering.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 80a-3", "url": "https://www.law.cornell.edu/uscode/text/15/80a-3"}
+    },
+    {
+      "id": "2.8-012", "topic": "2.8", "difficulty": "medium",
+      "question": "A fund relying on Section 3(c)(7) may sell its shares only to:",
+      "choices": ["Investors earning over $200,000", "Qualified purchasers", "Investors in a single state", "Retail investors in 401(k) plans"],
+      "answer": 1,
+      "explanation": "Section 3(c)(7) covers funds whose securities are owned exclusively by qualified purchasers and that aren't making a public offering.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 80a-3", "url": "https://www.law.cornell.edu/uscode/text/15/80a-3"}
+    },
+    {
+      "id": "2.8-013", "topic": "2.8", "difficulty": "hard",
+      "question": "An individual is generally a qualified purchaser if they own at least:",
+      "choices": ["$200,000 in annual income", "$500,000 in investments", "$5 million in investments", "$1 million in total net worth"],
+      "answer": 2,
+      "explanation": "A natural person generally must own at least $5 million in investments to be a qualified purchaser, a higher bar than accredited investor status.",
+      "source": {"label": "SEC: Registration Under the Advisers Act of Certain Hedge Fund Advisers", "url": "https://www.sec.gov/rules-regulations/2004/07/registration-under-advisers-act-certain-hedge-fund-advisers"}
+    },
+    {
+      "id": "2.8-014", "topic": "2.8", "difficulty": "medium",
+      "question": "A hedge fund lock-up period is:",
+      "choices": ["The days just before the fund pays its performance fee", "The period when the fund isn't allowed to trade securities", "A time, often a year or more, when you can't cash out", "The time the SEC spends reviewing the fund's filings"],
+      "answer": 2,
+      "explanation": "Hedge funds often impose a lock-up period of one year or more, during which you cannot cash in your shares.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-015", "topic": "2.8", "difficulty": "medium",
+      "question": "After any lock-up ends, hedge funds typically let investors redeem:",
+      "choices": ["Never, until the fund itself closes down", "Any time, through a stock exchange listing", "Every business day, at the next computed NAV per share", "Only periodically, such as monthly or quarterly"],
+      "answer": 3,
+      "explanation": "Hedge funds typically limit opportunities to redeem shares to set intervals, such as monthly, quarterly or annually.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-016", "topic": "2.8", "difficulty": "medium",
+      "question": "Why can a hedge fund's value be hard to verify?",
+      "choices": ["Its price is set by FINRA once each year in advance", "It must publish its price every second of every trading day", "It isn't allowed to hold any cash in its portfolio", "It may hold illiquid securities that are hard to value"],
+      "answer": 3,
+      "explanation": "Hedge funds may invest in highly illiquid securities that may be difficult to value.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-017", "topic": "2.8", "difficulty": "medium",
+      "question": "An investor buys a fund of hedge funds. The investor pays:",
+      "choices": ["One fee capped at 1%", "Only underlying fund fees", "No underlying fund fees", "Two layers of fees"],
+      "answer": 3,
+      "explanation": "A fund of hedge funds charges its own fees in addition to the fees paid to the underlying hedge funds, so investors pay two layers of fees.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-018", "topic": "2.8", "difficulty": "medium",
+      "question": "Compared with mutual funds, hedge funds generally give investors:",
+      "choices": ["Less disclosure", "A daily holdings list", "More disclosure", "A FINRA-reviewed prospectus"],
+      "answer": 0,
+      "explanation": "Hedge funds are not required to provide the same level of disclosure as mutual funds.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.8-019", "topic": "2.8", "difficulty": "medium",
+      "question": "Which statement about hedge fund managers is accurate?",
+      "choices": ["They may not charge performance fees", "Some may not have to register with the SEC", "They are regulated mainly by the FDIC", "All of them must register as broker-dealers with FINRA"],
+      "answer": 1,
+      "explanation": "Some hedge fund managers may not be required to register or to file public reports with the SEC.",
+      "source": {"label": "SEC: Investor Bulletin, Hedge Funds", "url": "https://www.sec.gov/files/ib_hedgefunds.pdf"}
+    },
+    {
+      "id": "2.9-001", "topic": "2.9", "difficulty": "easy",
+      "question": "Shares of an exchange-traded fund (ETF) trade:",
+      "choices": ["Only with the fund itself, at the next computed NAV", "Only once a day, at the NAV computed at the close", "On exchanges throughout the day at market prices", "Only at month-end, through the fund's own sponsor"],
+      "answer": 2,
+      "explanation": "ETF shares trade on exchanges throughout the trading day at market prices, like shares of stock.",
+      "source": {"label": "Investor.gov: Exchange-Traded Funds (ETFs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24"}
+    },
+    {
+      "id": "2.9-002", "topic": "2.9", "difficulty": "easy",
+      "question": "How do most individual investors buy ETF shares?",
+      "choices": ["Directly from the fund, at its NAV", "From the fund's authorized participant", "Through a broker, on an exchange", "By mailing an application to the fund"],
+      "answer": 2,
+      "explanation": "ETFs don't sell individual shares directly to retail investors. Investors buy and sell ETF shares on the secondary market through a broker.",
+      "source": {"label": "Investor.gov: Exchange-Traded Funds (ETFs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24"}
+    },
+    {
+      "id": "2.9-003", "topic": "2.9", "difficulty": "medium",
+      "question": "Who can create and redeem ETF shares directly with the fund?",
+      "choices": ["The fund's custodian bank, on its own", "Market regulators such as the SEC", "Authorized participants", "Any retail shareholder of the fund"],
+      "answer": 2,
+      "explanation": "Only authorized participants, typically large broker-dealers, create and redeem ETF shares directly with the fund.",
+      "source": {"label": "Investor.gov: Exchange-Traded Funds (ETFs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24"}
+    },
+    {
+      "id": "2.9-004", "topic": "2.9", "difficulty": "medium",
+      "question": "ETF shares are created and redeemed in large blocks called:",
+      "choices": ["Trust units", "Tranches", "Round-lot blocks", "Creation units"],
+      "answer": 3,
+      "explanation": "Authorized participants create and redeem ETF shares in large blocks called creation units.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.9-005", "topic": "2.9", "difficulty": "medium",
+      "question": "An ETF's market price is $50.20 while its NAV is $50.00. The ETF is trading at:",
+      "choices": ["Its creation price", "A discount to NAV", "Exactly its NAV", "A premium to NAV"],
+      "answer": 3,
+      "explanation": "ETF market prices can differ from NAV. A price above NAV is a premium; below NAV is a discount.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.9-006", "topic": "2.9", "difficulty": "medium",
+      "question": "Most ETFs disclose their portfolio holdings:",
+      "choices": ["Only in the prospectus", "Every day", "Once a year", "Never"],
+      "answer": 1,
+      "explanation": "Most ETFs post their holdings daily, so investors can see what the fund owns.",
+      "source": {"label": "Investor.gov: Exchange-Traded Funds (ETFs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24"}
+    },
+    {
+      "id": "2.9-007", "topic": "2.9", "difficulty": "medium",
+      "question": "When trading ETF shares, investors typically pay:",
+      "choices": ["A fee that FINRA sets for each quarter of the year", "A front-end sales load of up to 8.5%", "A deferred sales charge on every sale", "Brokerage costs rather than sales loads"],
+      "answer": 3,
+      "explanation": "Buying and selling ETF shares involves brokerage costs, while mutual funds may charge sales loads.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.9-008", "topic": "2.9", "difficulty": "medium",
+      "question": "Compared with mutual funds, ETFs have historically been:",
+      "choices": ["Fully tax-exempt", "Less tax efficient", "More tax efficient", "Taxed only as income"],
+      "answer": 2,
+      "explanation": "ETFs have historically been more tax efficient than mutual funds, partly because of how shares are created and redeemed.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.9-009", "topic": "2.9", "difficulty": "medium",
+      "question": "Which is true of mutual funds but not of ETFs?",
+      "choices": ["Prices can sit at a premium or discount to NAV", "Shares are bought through a broker at market price", "Shares trade on an exchange all through the day", "Investors buy from and redeem with the fund at NAV"],
+      "answer": 3,
+      "explanation": "Mutual fund shares are bought from and redeemed by the fund at NAV. ETF shares trade on exchanges at market prices that may differ from NAV.",
+      "source": {"label": "SEC/Investor.gov: Mutual Funds and ETFs", "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf"}
+    },
+    {
+      "id": "2.9-010", "topic": "2.9", "difficulty": "easy",
+      "question": "ETFs are registered as:",
+      "choices": ["Insurance contracts", "Limited partnerships", "Unsecured bank notes", "Investment companies"],
+      "answer": 3,
+      "explanation": "ETFs are registered investment companies. ETNs, by contrast, are debt securities.",
+      "source": {"label": "Investor.gov: Exchange-Traded Notes (ETNs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50"}
+    },
+    {
+      "id": "2.9-011", "topic": "2.9", "difficulty": "medium",
+      "question": "Which statement about how ETFs are managed is accurate? ETFs can be:",
+      "choices": ["Only index-based, by SEC rule", "Only actively managed, by SEC rule", "Only bond funds, by SEC rule", "Index-based or actively managed"],
+      "answer": 3,
+      "explanation": "The SEC's ETF rule covers both index-based and actively managed ETFs that meet its conditions.",
+      "source": {"label": "SEC: Exchange-Traded Funds final rule (Release 33-10695)", "url": "https://www.sec.gov/files/rules/final/2019/33-10695.pdf"}
+    },
+    {
+      "id": "2.9-012", "topic": "2.9", "difficulty": "medium",
+      "question": "A 2x leveraged ETF generally seeks:",
+      "choices": ["Twice its index's return for one day", "Twice its index's dividends each quarter", "Half its index's risk over a full year", "Twice its index's return over any period"],
+      "answer": 0,
+      "explanation": "Leveraged ETFs are typically designed to achieve their stated objective, such as 2x the index, on a daily basis.",
+      "source": {"label": "FINRA: Regulatory Notice 09-31", "url": "https://www.finra.org/rules-guidance/notices/09-31"}
+    },
+    {
+      "id": "2.9-013", "topic": "2.9", "difficulty": "medium",
+      "question": "An inverse ETF is designed to:",
+      "choices": ["Hold its index's stocks for the long term", "Pay a fixed rate of interest each month", "Move opposite to its index for a single day", "Track its index closely over many years of holding"],
+      "answer": 2,
+      "explanation": "Inverse ETFs seek the opposite of their benchmark's performance, typically on a daily basis.",
+      "source": {"label": "FINRA: Regulatory Notice 09-31", "url": "https://www.finra.org/rules-guidance/notices/09-31"}
+    },
+    {
+      "id": "2.9-014", "topic": "2.9", "difficulty": "hard",
+      "question": "An index rises 10% one day and falls 10% the next. A 2x daily leveraged ETF on that index ends the two days:",
+      "choices": ["Up about 2%", "Down about 4%", "Flat at 0%", "Down about 1%"],
+      "answer": 1,
+      "explanation": "The index ends at 1.10 x 0.90 = 0.99 (down 1%). The 2x ETF ends at 1.20 x 0.80 = 0.96 (down 4%). Daily compounding makes multi-day results differ from 2x the index.",
+      "source": {"label": "FINRA: Regulatory Notice 09-31", "url": "https://www.finra.org/rules-guidance/notices/09-31"}
+    },
+    {
+      "id": "2.9-015", "topic": "2.9", "difficulty": "medium",
+      "question": "FINRA says leveraged and inverse ETFs that reset daily are typically unsuitable for retail investors who plan to hold them:",
+      "choices": ["Longer than one trading session", "Only during calm, steady markets", "Shorter than one trading session", "Only inside tax-deferred accounts"],
+      "answer": 0,
+      "explanation": "Due to compounding, these ETFs typically are unsuitable for retail investors who plan to hold them longer than one trading session, particularly in volatile markets.",
+      "source": {"label": "FINRA: Regulatory Notice 09-31", "url": "https://www.finra.org/rules-guidance/notices/09-31"}
+    },
+    {
+      "id": "2.9-016", "topic": "2.9", "difficulty": "medium",
+      "question": "Why can a leveraged ETF's return over several months differ sharply from its stated multiple?",
+      "choices": ["It is priced only once, at the end of each trading day", "Its holdings are disclosed only once a year", "It charges a front-end sales load each time", "Daily resetting and the effects of compounding"],
+      "answer": 3,
+      "explanation": "Leveraged and inverse ETFs reset daily, and compounding makes their longer-term performance differ significantly from the stated daily objective.",
+      "source": {"label": "FINRA: Regulatory Notice 09-31", "url": "https://www.finra.org/rules-guidance/notices/09-31"}
+    },
+    {
+      "id": "2.9-017", "topic": "2.9", "difficulty": "easy",
+      "question": "An exchange-traded note (ETN) is:",
+      "choices": ["Unsecured debt of a financial institution", "A share class of a traditional mutual fund", "A Treasury bond listed on a stock exchange", "A fund that owns a basket of index stocks"],
+      "answer": 0,
+      "explanation": "ETNs are unsecured debt obligations of financial institutions that trade on exchanges.",
+      "source": {"label": "Investor.gov: Exchange-Traded Notes (ETNs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50"}
+    },
+    {
+      "id": "2.9-018", "topic": "2.9", "difficulty": "medium",
+      "question": "An ETN holder is exposed to:",
+      "choices": ["Only the price of one underlying mutual fund", "No risk of loss up to $250,000 under the FDIC", "The results of a stock portfolio the ETN owns", "The credit of the institution that issued it"],
+      "answer": 3,
+      "explanation": "When you buy an ETN, you're subject to the creditworthiness of the issuing financial institution. If it fails, you could lose money even if the index rose.",
+      "source": {"label": "Investor.gov: Exchange-Traded Notes (ETNs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50"}
+    },
+    {
+      "id": "2.9-019", "topic": "2.9", "difficulty": "medium",
+      "question": "Unlike an ETF, an ETN:",
+      "choices": ["May be sold only to accredited investors", "Is registered with the SEC as an investment company", "Can be redeemed only by retail investors", "Doesn't own a portfolio of underlying assets"],
+      "answer": 3,
+      "explanation": "Unlike ETFs, ETNs do not own an underlying portfolio of assets. ETFs are registered investment companies; ETNs are debt.",
+      "source": {"label": "Investor.gov: Exchange-Traded Notes (ETNs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50"}
+    },
+    {
+      "id": "2.9-020", "topic": "2.9", "difficulty": "medium",
+      "question": "An ETN's return is based on:",
+      "choices": ["The NAV of the ETN's own holdings", "The issuer's quarterly stock dividend", "The performance of a reference index", "The interest rate on Treasury bills"],
+      "answer": 2,
+      "explanation": "The return on an ETN is based on the performance of a reference index or benchmark.",
+      "source": {"label": "Investor.gov: Exchange-Traded Notes (ETNs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50"}
+    },
+    {
+      "id": "2.9-021", "topic": "2.9", "difficulty": "hard",
+      "question": "An ETN's issuer stops issuing new notes. What can happen to the ETN's market price?",
+      "choices": ["It converts the ETN into an ETF", "It can move far from the ETN's value", "The exchange guarantees the price to every holder", "It starts paying fixed interest"],
+      "answer": 1,
+      "explanation": "ETN prices can differ from the value of the reference index, especially when the issuer has suspended further note issuances.",
+      "source": {"label": "Investor.gov: Exchange-Traded Notes (ETNs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50"}
+    },
+    {
+      "id": "2.9-022", "topic": "2.9", "difficulty": "medium",
+      "question": "An investor needs to cash out an ETN quickly. What's the risk?",
+      "choices": ["She may not be able to sell it right away", "She must wait for the issuer's annual buyback", "She will owe a 10% federal tax penalty on it", "She can sell only to an authorized participant"],
+      "answer": 0,
+      "explanation": "If you need to cash out, you may not be able to sell the ETN immediately.",
+      "source": {"label": "Investor.gov: Exchange-Traded Notes (ETNs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50"}
+    },
+    {
+      "id": "2.9-023", "topic": "2.9", "difficulty": "medium",
+      "question": "Which product exposes the investor to the credit risk of a bank that issued it?",
+      "choices": ["A 13-week Treasury bill", "A government money market fund", "An exchange-traded note", "An S&P 500 index ETF"],
+      "answer": 2,
+      "explanation": "ETNs are unsecured debt of financial institutions, so their holders bear the issuer's credit risk.",
+      "source": {"label": "Investor.gov: Exchange-Traded Notes (ETNs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50"}
+    },
+    {
+      "id": "2.9-024", "topic": "2.9", "difficulty": "medium",
+      "question": "What helps keep an ETF's market price close to its NAV?",
+      "choices": ["The SEC setting the ETF's market price each day", "Authorized participants creating and redeeming shares", "FINRA halting all trading whenever prices move away from NAV", "The fund's board buying shares at the close each day"],
+      "answer": 1,
+      "explanation": "Authorized participants can create or redeem creation units when prices drift from NAV, which tends to pull the market price back toward NAV.",
+      "source": {"label": "Investor.gov: Exchange-Traded Funds (ETFs)", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24"}
+    },
+    {
+      "id": "2.10-001", "topic": "2.10", "difficulty": "easy",
+      "question": "As the risk of an investment rises, investors generally:",
+      "choices": ["Get FDIC insurance against losses", "Seek higher returns to make up for it", "Pay lower taxes on any gains", "Accept lower returns in exchange for safety"],
+      "answer": 1,
+      "explanation": "As investment risks rise, investors seek higher returns to compensate themselves for taking those risks.",
+      "source": {"label": "Investor.gov: What Is Risk?", "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk"}
+    },
+    {
+      "id": "2.10-002", "topic": "2.10", "difficulty": "medium",
+      "question": "Systematic (market) risk:",
+      "choices": ["Disappears once you own 20 or more stocks", "Affects all assets and can't be diversified away", "Affects one company and is removed by diversifying", "Applies only to bonds that have call features"],
+      "answer": 1,
+      "explanation": "Systematic risk comes from broad economic forces that pervade every asset, so diversification can't eliminate it.",
+      "source": {"label": "Example valuation report: systematic vs. unsystematic risk (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/352956/000089161803004149/f92040exv99wb.htm"}
+    },
+    {
+      "id": "2.10-003", "topic": "2.10", "difficulty": "medium",
+      "question": "Which type of risk can diversification reduce?",
+      "choices": ["Interest rate risk on all bonds", "Company-specific (unsystematic) risk", "Inflation risk on every asset", "Market-wide (systematic) risk of all assets"],
+      "answer": 1,
+      "explanation": "Unsystematic risk stems from factors unique to one company, so it can be diversified away. Systematic risk can't.",
+      "source": {"label": "Example valuation report: systematic vs. unsystematic risk (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/352956/000089161803004149/f92040exv99wb.htm"}
+    },
+    {
+      "id": "2.10-004", "topic": "2.10", "difficulty": "easy",
+      "question": "If a company fails, which investors bear the most business risk?",
+      "choices": ["Preferred stockholders", "Senior bondholders", "Secured bondholders", "Common stockholders"],
+      "answer": 3,
+      "explanation": "Returns from both stocks and bonds require the company to stay in business. Common stockholders are paid last, so they're hit hardest.",
+      "source": {"label": "Investor.gov: What Is Risk?", "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk"}
+    },
+    {
+      "id": "2.10-005", "topic": "2.10", "difficulty": "easy",
+      "question": "A healthy company's stock price swings widely from day to day. This is:",
+      "choices": ["Call risk", "Credit risk", "Volatility risk", "Prepayment risk"],
+      "answer": 2,
+      "explanation": "Even when companies aren't in danger of failing, their stock prices may fluctuate up or down. That's volatility risk.",
+      "source": {"label": "Investor.gov: What Is Risk?", "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk"}
+    },
+    {
+      "id": "2.10-006", "topic": "2.10", "difficulty": "medium",
+      "question": "Inflation risk is the biggest concern for investors who:",
+      "choices": ["Hold Treasury Inflation-Protected Securities", "Own stocks of fast-growing firms", "Hold floating-rate notes that reset monthly", "Receive a fixed rate of interest"],
+      "answer": 3,
+      "explanation": "Inflation reduces purchasing power, which is a risk for investors receiving a fixed rate of interest.",
+      "source": {"label": "Investor.gov: What Is Risk?", "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk"}
+    },
+    {
+      "id": "2.10-007", "topic": "2.10", "difficulty": "medium",
+      "question": "The principal concern for money held in cash equivalents is:",
+      "choices": ["Credit risk", "Inflation risk", "Call risk", "Currency exchange risk"],
+      "answer": 1,
+      "explanation": "Cash equivalents are relatively safe from loss, but their returns may not keep up with inflation.",
+      "source": {"label": "SEC: Ten Things to Consider Before You Make Investing Decisions", "url": "https://www.sec.gov/investor/pubs/tenthingstoconsider.htm"}
+    },
+    {
+      "id": "2.10-008", "topic": "2.10", "difficulty": "easy",
+      "question": "Which investment is designed to protect against inflation risk?",
+      "choices": ["Treasury Inflation-Protected Securities", "A regular bank savings account", "Zero-coupon municipal bonds", "Long-term, fixed-rate investment-grade corporate bonds"],
+      "answer": 0,
+      "explanation": "TIPS principal rises with inflation, and interest is paid on the adjusted principal.",
+      "source": {"label": "TreasuryDirect: TIPS", "url": "https://treasurydirect.gov/marketable-securities/tips/"}
+    },
+    {
+      "id": "2.10-009", "topic": "2.10", "difficulty": "easy",
+      "question": "Interest rate risk is the risk that:",
+      "choices": ["The issuer won't make its interest payments", "You won't find a buyer when you want to sell", "Falling rates will lower the value of your bonds", "Rising rates will lower the value of your bonds"],
+      "answer": 3,
+      "explanation": "Interest rate changes affect a bond's value: when rates rise, prices of existing bonds fall.",
+      "source": {"label": "Investor.gov: What Is Risk?", "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk"}
+    },
+    {
+      "id": "2.10-010", "topic": "2.10", "difficulty": "medium",
+      "question": "Which bonds carry interest rate risk?",
+      "choices": ["Only high-yield corporate bonds", "Only bonds with a call feature", "Only tax-exempt municipal bonds", "All bonds, even U.S. Treasuries"],
+      "answer": 3,
+      "explanation": "Interest rate risk is common to all bonds, even U.S. Treasury bonds.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.10-011", "topic": "2.10", "difficulty": "medium",
+      "question": "A bond fund has a duration of 5 years. If interest rates rise one percentage point, its price would be expected to:",
+      "choices": ["Rise about 5%", "Fall about 5%", "Fall about 1%", "Fall about 50%"],
+      "answer": 1,
+      "explanation": "Duration estimates price sensitivity: a 5-year duration means roughly a 5% price drop for a 1-point rise in rates.",
+      "source": {"label": "Example prospectus: duration (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1066602/000119312526017515/f43827d1.htm"}
+    },
+    {
+      "id": "2.10-012", "topic": "2.10", "difficulty": "hard",
+      "question": "Which bond is likely the most sensitive to changes in interest rates?",
+      "choices": ["A long-term bond with a low coupon", "A short-term note with a high coupon", "A short-term bond with a high coupon", "A Treasury bill that matures next week"],
+      "answer": 0,
+      "explanation": "Debt with long maturities and low coupons has the longest durations, so it's the most sensitive to rate changes.",
+      "source": {"label": "Example prospectus: long maturities and low coupons (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/2050541/000093041325001932/c112792_424b3.htm"}
+    },
+    {
+      "id": "2.10-013", "topic": "2.10", "difficulty": "easy",
+      "question": "Credit (default) risk is the risk that:",
+      "choices": ["The issuer will call the bond before maturity", "Inflation will erode the bond's buying power", "The issuer can't pay interest or principal on time", "Rising interest rates will push down the bond's price"],
+      "answer": 2,
+      "explanation": "Credit or default risk is the risk that the issuer fails to make interest or principal payments when due.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.10-014", "topic": "2.10", "difficulty": "medium",
+      "question": "Why do high-yield bonds pay higher interest rates?",
+      "choices": ["To make up for greater credit risk", "Because issuers can never call them", "Because the government backs them", "Because their interest is tax-free"],
+      "answer": 0,
+      "explanation": "Non-investment grade bonds generally offer higher interest rates to compensate investors for greater risk.",
+      "source": {"label": "Investor.gov: What Are Corporate Bonds?", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"}
+    },
+    {
+      "id": "2.10-015", "topic": "2.10", "difficulty": "easy",
+      "question": "Liquidity risk is the risk that:",
+      "choices": ["You won't find a market for your securities", "The issuer can't pay interest or principal", "Rising rates will push bond prices down", "Prices will swing widely up and down in the short term"],
+      "answer": 0,
+      "explanation": "Liquidity risk is the risk that investors won't find a market for their securities, possibly preventing them from buying or selling when they want.",
+      "source": {"label": "Investor.gov: What Is Risk?", "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk"}
+    },
+    {
+      "id": "2.10-016", "topic": "2.10", "difficulty": "medium",
+      "question": "Which of these carries the most liquidity risk?",
+      "choices": ["A non-traded REIT", "A 13-week Treasury bill", "A large company's listed stock", "An S&P 500 index ETF"],
+      "answer": 0,
+      "explanation": "Non-traded REITs are illiquid investments that cannot be sold readily in the market.",
+      "source": {"label": "Investor.gov: Investor Bulletin, Non-Traded REITs", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89"}
+    },
+    {
+      "id": "2.10-017", "topic": "2.10", "difficulty": "medium",
+      "question": "Call risk mainly affects holders of:",
+      "choices": ["Callable bonds when interest rates fall", "Utility common stocks during recessions", "Noncallable Treasury notes and bonds", "Callable bonds when interest rates rise"],
+      "answer": 0,
+      "explanation": "Issuers call bonds when rates drop, so holders lose the higher coupon. Investors can avoid call risk by buying noncallable bonds.",
+      "source": {"label": "FINRA: Bonds", "url": "https://www.finra.org/investors/investing/investment-products/bonds"}
+    },
+    {
+      "id": "2.10-018", "topic": "2.10", "difficulty": "medium",
+      "question": "Reinvestment risk is the risk that:",
+      "choices": ["A bond's price will fall when interest rates rise", "An issuer will miss scheduled interest payments", "A foreign currency will lose value against the dollar", "Money coming back must be reinvested at lower rates"],
+      "answer": 3,
+      "explanation": "Call risk leads to reinvestment risk: when rates fall and bonds are repaid early, the money has to be reinvested at lower rates.",
+      "source": {"label": "FINRA: Bonds", "url": "https://www.finra.org/investors/investing/investment-products/bonds"}
+    },
+    {
+      "id": "2.10-019", "topic": "2.10", "difficulty": "medium",
+      "question": "Prepayment risk is greatest for:",
+      "choices": ["Treasury bills when short-term interest rates rise", "Common stocks when the market falls", "Zero-coupon bonds when rates rise", "Mortgage-backed securities when rates fall"],
+      "answer": 3,
+      "explanation": "Prepayment risk is the risk that a bond is paid off early, as happens when rates fall and homeowners refinance.",
+      "source": {"label": "Investor.gov: Bond Funds and Income Funds", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/bond-funds-and-income-funds"}
+    },
+    {
+      "id": "2.10-020", "topic": "2.10", "difficulty": "medium",
+      "question": "A U.S. investor owns foreign shares, and the foreign currency weakens against the dollar. This is an example of:",
+      "choices": ["Prepayment (early payoff) risk", "Credit (default) risk", "Currency (exchange-rate) risk", "Call (early redemption) risk"],
+      "answer": 2,
+      "explanation": "Changes in exchange rates can increase or reduce your return on international investments.",
+      "source": {"label": "Investor.gov: International Investing", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing"}
+    },
+    {
+      "id": "2.10-021", "topic": "2.10", "difficulty": "easy",
+      "question": "A foreign government changes its policies, and an investment there loses value. This is:",
+      "choices": ["Reinvestment risk", "Interest rate risk", "Political risk", "Call risk"],
+      "answer": 2,
+      "explanation": "Political, economic and social factors abroad can move markets, and they can be hard for investors to understand.",
+      "source": {"label": "Investor.gov: International Investing", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing"}
+    },
+    {
+      "id": "2.10-022", "topic": "2.10", "difficulty": "medium",
+      "question": "Compared with U.S. public companies, many non-U.S. companies:",
+      "choices": ["Carry no currency risk at all for U.S. investors", "Must file exactly the same reports with the SEC as U.S. firms", "Give investors less information, sometimes not in English", "Trade only on U.S. stock exchanges every day"],
+      "answer": 2,
+      "explanation": "Many non-U.S. companies don't provide the same information as U.S. public companies, and it may not be available in English.",
+      "source": {"label": "Investor.gov: International Investing", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing"}
+    },
+    {
+      "id": "2.10-023", "topic": "2.10", "difficulty": "medium",
+      "question": "An employee keeps most of her retirement savings in her employer's stock. The main danger is:",
+      "choices": ["Being unable to vote the shares at the annual meeting", "Having too little interest rate risk in the account", "Losing savings and job together if the company struggles", "Paying higher taxes simply because the stock is employer stock"],
+      "answer": 2,
+      "explanation": "Investing heavily in your employer's stock exposes you to significant risk: if the company struggles, you could lose a lot of money and perhaps your job.",
+      "source": {"label": "SEC: Ten Things to Consider Before You Make Investing Decisions", "url": "https://www.sec.gov/investor/pubs/tenthingstoconsider.htm"}
+    },
+    {
+      "id": "2.10-024", "topic": "2.10", "difficulty": "easy",
+      "question": "Asset allocation means:",
+      "choices": ["Timing exactly when to get into the market", "Moving all savings into cash for safety", "Picking the single best-performing stock in the market", "Dividing a portfolio among asset categories"],
+      "answer": 3,
+      "explanation": "Asset allocation involves dividing an investment portfolio among different asset categories, such as stocks, bonds and cash.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-025", "topic": "2.10", "difficulty": "easy",
+      "question": "An investor's time horizon is:",
+      "choices": ["The hours each day that the stock market is open", "How long the fund manager has run the portfolio", "How long a bond has left until it reaches its maturity date", "How long they expect to invest before needing the money"],
+      "answer": 3,
+      "explanation": "Your time horizon is the expected number of months, years or decades you'll be investing to reach a goal.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-026", "topic": "2.10", "difficulty": "easy",
+      "question": "Risk tolerance is an investor's:",
+      "choices": ["Federal tax bracket for long-term capital gains", "Legal limit on how much they're allowed to borrow on a margin account", "Required minimum distribution from an IRA each year", "Ability and willingness to lose some or all of an investment"],
+      "answer": 3,
+      "explanation": "Risk tolerance is your ability and willingness to lose some or all of your original investment in exchange for greater potential returns.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-027", "topic": "2.10", "difficulty": "easy",
+      "question": "Historically, which asset category has had the greatest risk and the highest returns?",
+      "choices": ["Bonds", "Stocks", "Savings accounts", "Cash"],
+      "answer": 1,
+      "explanation": "Stocks have historically had the greatest risk and highest returns among the three major asset categories.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-028", "topic": "2.10", "difficulty": "easy",
+      "question": "Compared with stocks, bonds are generally:",
+      "choices": ["Risk-free, with guaranteed returns", "Riskier, with lower returns", "Less volatile, with more modest returns", "More volatile than stocks, with higher returns"],
+      "answer": 2,
+      "explanation": "Bonds are generally less volatile than stocks but offer more modest returns.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-029", "topic": "2.10", "difficulty": "easy",
+      "question": "Among the three major asset categories, cash equivalents are:",
+      "choices": ["Higher-earning than stocks over time", "The safest, with the lowest returns", "The riskiest, with the highest returns", "Free of risk, even from inflation"],
+      "answer": 1,
+      "explanation": "Cash equivalents are the safest investments but offer the lowest return of the three major asset categories.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-030", "topic": "2.10", "difficulty": "easy",
+      "question": "Diversification means:",
+      "choices": ["Borrowing money to buy more shares of a single stock", "Putting everything into last year's best-performing fund", "Selling every holding as soon as the market starts falling", "Spreading money among different investments to reduce risk"],
+      "answer": 3,
+      "explanation": "The practice of spreading money among different investments to reduce risk is known as diversification.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-031", "topic": "2.10", "difficulty": "medium",
+      "question": "Good diversification works:",
+      "choices": ["Only among different asset categories, never within", "Both among and within asset categories", "Only within one single stock position", "Only by owning several bond funds"],
+      "answer": 1,
+      "explanation": "Investing in more than one asset category reduces the risk of losing money, and picking the right mix within a category can further limit losses.",
+      "source": {"label": "SEC: Ten Things to Consider Before You Make Investing Decisions", "url": "https://www.sec.gov/investor/pubs/tenthingstoconsider.htm"}
+    },
+    {
+      "id": "2.10-032", "topic": "2.10", "difficulty": "easy",
+      "question": "Rebalancing a portfolio means:",
+      "choices": ["Changing your risk tolerance once a year", "Bringing it back to its original asset mix", "Moving all savings into the best performer", "Selling every stock right after a market drop"],
+      "answer": 1,
+      "explanation": "Rebalancing is bringing your portfolio back to your original asset allocation mix.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-033", "topic": "2.10", "difficulty": "medium",
+      "question": "Many financial experts suggest rebalancing:",
+      "choices": ["Every trading day, just before the market closes for the day", "At a regular interval, such as every 6 or 12 months", "Only after the market reaches a new all-time high", "Never again, once the original mix has been set"],
+      "answer": 1,
+      "explanation": "Many experts recommend rebalancing at a regular time interval, such as every six or twelve months. It tends to work best when done relatively infrequently.",
+      "source": {"label": "SEC: Beginners' Guide to Asset Allocation", "url": "https://www.sec.gov/files/investor/pubs/assetallocation.htm"}
+    },
+    {
+      "id": "2.10-034", "topic": "2.10", "difficulty": "medium",
+      "question": "Dollar-cost averaging means:",
+      "choices": ["Buying more only after prices have just gone up", "Selling a fixed dollar amount of shares every month", "Investing steadily, buying more shares when prices are low", "Investing everything at once, whenever prices look low enough"],
+      "answer": 2,
+      "explanation": "Adding new money consistently over time means you buy more of an investment when its price is low and less when its price is high.",
+      "source": {"label": "SEC: Ten Things to Consider Before You Make Investing Decisions", "url": "https://www.sec.gov/investor/pubs/tenthingstoconsider.htm"}
+    },
+    {
+      "id": "2.10-035", "topic": "2.10", "difficulty": "medium",
+      "question": "Does dollar-cost averaging guarantee a profit?",
+      "choices": ["No, but it avoids investing everything at a bad time", "Only when it's used inside a tax-deferred account", "Yes, as long as you hold for at least five years", "Yes, as long as you invest the same amount every single month"],
+      "answer": 0,
+      "explanation": "There's no guarantee you'll make money, but investing steadily can protect you from putting all your money in at the wrong time.",
+      "source": {"label": "SEC: Ten Things to Consider Before You Make Investing Decisions", "url": "https://www.sec.gov/investor/pubs/tenthingstoconsider.htm"}
+    },
+    {
+      "id": "2.10-036", "topic": "2.10", "difficulty": "medium",
+      "question": "Before investing, many investors keep an emergency fund in savings that covers up to:",
+      "choices": ["Two full years of income", "Six months of income", "Ten years of income", "One week of income"],
+      "answer": 1,
+      "explanation": "Many investors keep enough in savings to cover an emergency like sudden unemployment, some up to six months of their income.",
+      "source": {"label": "SEC: Ten Things to Consider Before You Make Investing Decisions", "url": "https://www.sec.gov/investor/pubs/tenthingstoconsider.htm"}
+    }
+  ]
+}

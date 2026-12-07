@@ -12,6 +12,17 @@ Every lesson of the SIE Study Kit in one document, in the order of FINRA's conte
   - [1.2 Market structure](#12-market-structure)
   - [1.3 Economic factors](#13-economic-factors)
   - [1.4 Offerings](#14-offerings)
+- [Section 2: Understanding Products and Their Risks](#section-2-understanding-products-and-their-risks)
+  - [2.1 Equity securities](#21-equity-securities)
+  - [2.2 Debt instruments](#22-debt-instruments)
+  - [2.3 Options](#23-options)
+  - [2.4 Investment companies and variable contracts](#24-investment-companies-and-variable-contracts)
+  - [2.5 Municipal fund securities](#25-municipal-fund-securities)
+  - [2.6 Direct participation programs](#26-direct-participation-programs)
+  - [2.7 REITs](#27-reits)
+  - [2.8 Hedge funds](#28-hedge-funds)
+  - [2.9 Exchange-traded products](#29-exchange-traded-products)
+  - [2.10 Investment risks](#210-investment-risks)
 
 ---
 
@@ -367,3 +378,717 @@ Every state has its own securities laws, called blue-sky laws, meant to protect 
 - [Investor.gov: Blue sky laws](https://www.investor.gov/additional-resources/general-resources/glossary/blue-sky-laws)
 - [Cornell LII: Blue sky law](https://www.law.cornell.edu/wex/blue_sky_law)
 - [15 U.S.C. § 78o-4: Municipal advisors](https://www.law.cornell.edu/uscode/text/15/78o-4)
+
+
+---
+
+# Section 2: Understanding Products and Their Risks
+
+33 of the 75 scored exam questions.
+
+## 2.1 Equity securities
+
+> Section 2, Understanding Products and Their Risks, is 33 of the 75 scored questions, the biggest section. Equity means ownership: a stockholder owns a slice of the company.
+
+### Common stock
+
+- Common stockholders can **vote** at shareholder meetings and receive **dividends**.
+- They're **last in line**. If a company fails, bondholders and then preferred holders come first, and common holders get whatever is left, which may be nothing.
+- Some companies give shareholders a **preemptive right**: the right to buy newly issued shares before outsiders, in proportion to what they own, so their stake isn't diluted.
+
+### Preferred stock
+
+- Holders usually **don't vote**, but they're paid dividends **before** common holders and come ahead of common holders in a liquidation.
+- Preferred offers steadier income than common stock, but less say in the company.
+
+| Feature | What it means |
+| --- | --- |
+| Cumulative | Missed dividends keep piling up and must be paid before common holders get any dividend |
+| Callable | The company can buy the shares back at a set price |
+| Convertible | The holder can exchange the shares for common stock |
+
+### Rights and warrants
+
+| | Rights (subscription rights) | Warrants |
+| --- | --- | --- |
+| Who gets them | Existing shareholders, in proportion to what they own | Often packaged with other securities, such as shares sold in units |
+| Price to buy | Usually below the current market price | Often above the price when issued |
+| How long they last | Short | Long, often years |
+
+Example: a company sells units for $10, each with one share and one warrant to buy another share at $11.50. The warrant only pays off if the stock rises above $11.50.
+
+### American Depositary Receipts (ADRs)
+
+- An ADR represents shares of a **non-U.S. company** held by a U.S. **depositary bank**. One ADR can stand for one share, several shares or a fraction of a share.
+- ADRs trade in **U.S. dollars** and clear through U.S. settlement systems, so holders don't have to deal in a foreign currency.
+- An ADR's price follows the share price in the company's home market, adjusted for the ADR ratio.
+- **Sponsored** ADRs are set up under an agreement between the foreign company and the depositary bank. **Unsponsored** ADRs are set up without the company's cooperation, sometimes by a broker-dealer.
+- Depositary banks charge fees per ADR, often taken out of dividends.
+
+### Splits, dividends and treasury stock
+
+- A **stock split** increases the number of shares without changing shareholders' equity. In a 2-for-1 split, 100 shares at $60 become 200 shares at about $30. A **reverse split** does the opposite.
+- When a company declares a dividend, it sets a **record date**: you must be on its books that day to get the dividend.
+- The **ex-dividend date** is usually the record date itself (or the business day before, if the record date isn't a business day). Buy on or after the ex-date and the **seller** gets the dividend.
+- **Treasury stock** is stock the company has bought back. It counts as issued but not outstanding.
+
+### Exam traps
+
+- Common votes; preferred usually doesn't.
+- In a liquidation: bondholders, then preferred, then common.
+- Cumulative preferred: missed dividends must be made up before common gets anything.
+- Rights: existing holders, short life, usually below market. Warrants: long life, often above market when issued.
+- A split changes the share count, not the value of your stake.
+- Buying on the ex-dividend date means no dividend.
+
+### Sources
+
+- [Investor.gov: Stocks FAQs](https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks)
+- [Investor.gov: What Is Risk?](https://www.investor.gov/introduction-investing/investing-basics/what-risk)
+- [SEC: What Are Corporate Bonds? (PDF)](https://www.sec.gov/files/ib_corporatebonds.pdf)
+- [Cornell LII: Preemptive right](https://www.law.cornell.edu/wex/preemptive_right)
+- [Cornell LII: Preferred stock](https://www.law.cornell.edu/wex/preferred_stock)
+- [Example prospectus: cumulative preferred dividends (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1224133/000119312505024843/d424b4.htm)
+- [Example offering: convertible preferred stock (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1770501/000164117225010005/partii.htm)
+- [Example rights offering at a discount to market (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1276533/000183988225001332/jfr-497ad_010825.htm)
+- [Example rights offering: one right per share at $6.90 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/61004/000143774926019661/lglg20260521_424b3.htm)
+- [Example units with warrants at $11.50 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/2131303/000118518526005030/spac424b4102626.htm)
+- [Example warrants exercisable for five years (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/946644/000149315226006944/form424b4.htm)
+- [SEC Investor Bulletin: American Depositary Receipts (PDF)](https://www.sec.gov/files/adr-bulletin.pdf)
+- [Investor.gov: International Investing](https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing)
+- [Investor.gov: Glossary (stock split)](https://www.investor.gov/introduction-investing/investing-basics/glossary/all)
+- [Investor.gov: Ex-Dividend Dates](https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and)
+- [Cornell LII: Treasury stock](https://www.law.cornell.edu/wex/treasury_stock)
+
+## 2.2 Debt instruments
+
+> A bond is a loan. The investor lends money to the issuer, which pays interest (the coupon) and repays the face amount (par) at maturity. Bondholders are creditors, not owners, so they're paid before stockholders.
+
+### Bond basics
+
+- **Par (face) value** is usually $1,000. Prices can be quoted in dollars or as a percentage of face value: a quote of 98 means $980 per $1,000 bond.
+- **Coupon** is the yearly interest rate on par. A $1,000 bond with a 5% coupon pays $50 a year, usually in two $25 payments.
+- **Accrued interest** builds up each day between coupon payments. When a bond trades between payment dates, the **buyer pays the seller** the accrued interest. Corporate and municipal bonds count it on a 360-day year; government bonds use a 365-day year.
+- **Prices and interest rates move in opposite directions.** When rates rise, existing bonds lose value; when rates fall, they gain.
+
+### Yields
+
+| Measure | What it is |
+| --- | --- |
+| Coupon (nominal) yield | The rate set when the bond was issued |
+| Current yield | Annual coupon ÷ current market price |
+| Yield to maturity (YTM) | Return if held to maturity, counting any gain or loss on the price |
+| Yield to call (YTC) | Return if the bond is redeemed at its first call date |
+| Yield to worst | The lower of yield to call and yield to maturity |
+
+Example: a 4% coupon, 10-year bond.
+
+| Price | Current yield | YTM |
+| --- | --- | --- |
+| 100 ($1,000, par) | 4.00% | 4.00% |
+| 90 ($900, discount) | 4.44% | 5.31% |
+| 110 ($1,100, premium) | 3.64% | 2.84% |
+
+Memory hook: at a **discount**, YTM > current yield > coupon. At a **premium**, it's the reverse.
+
+### Credit ratings
+
+- Ratings are estimates of credit risk made by third-party agencies, not by the issuer or the SEC.
+- **BBB-** (S&P, Fitch) or **Baa3** (Moody's) and above is **investment grade**. Anything lower is non-investment grade, also called **high-yield** or speculative ("junk").
+
+### U.S. Treasury securities
+
+Treasuries are backed by the full faith and credit of the U.S. government. Their interest is taxed federally but **exempt from state and local income tax**.
+
+| Type | Maturities | How it pays |
+| --- | --- | --- |
+| Bills | 4, 6, 8, 13, 17, 26 and 52 weeks | Bought at a discount (or par); you get face value at maturity |
+| Notes | 2, 3, 5, 7 and 10 years | Fixed interest every six months |
+| Bonds | 20 or 30 years | Fixed interest every six months |
+| TIPS | 5, 10 and 30 years | Principal rises and falls with inflation; interest is paid on the adjusted principal; at maturity you get the greater of adjusted or original principal |
+| STRIPS | Varies | Interest and principal are separated and sold as zero-coupon securities |
+
+- **Savings bonds** (Series EE and I) can be paid only to the person they're registered to, so they don't trade.
+
+### Agency and mortgage-backed securities
+
+- A **mortgage-backed security (MBS)** passes mortgage payments through to investors.
+- **Ginnie Mae** is the only federal agency whose MBS carry an explicit full faith and credit guarantee.
+- **Prepayment risk:** when rates fall, homeowners refinance and pay early, so investors get principal back and must reinvest it at lower rates.
+- A **collateralized mortgage obligation (CMO)** splits the cash flows into classes (tranches) that are paid back sooner or later.
+
+### Municipal bonds
+
+- **General obligation (GO)** bonds are backed by the issuer's taxing power. **Revenue** bonds are repaid from a specific project's income, such as tolls or water fees.
+- Interest is generally **exempt from federal income tax**, and may be exempt from state and local tax for residents of the issuing state.
+- The main disclosure document is the **official statement**.
+- **Tax-equivalent yield** = muni yield ÷ (1 − tax rate). A 3.8% muni for someone in the 24% bracket equals a 5.0% taxable bond.
+
+### Corporate bonds
+
+- **Secured** bonds have collateral the bondholders can claim if the company defaults. **Unsecured** bonds are called **debentures**; senior debentures are paid before subordinated (junior) ones.
+- **Zero-coupon** bonds pay no interest along the way. You might pay $800 for a five-year $1,000 bond; the $200 difference is your return.
+- **Callable** bonds can be redeemed early, usually at face value plus accrued interest. Issuers call when rates fall, leaving investors to reinvest at lower rates (**reinvestment risk**).
+- **Puttable** bonds let the investor sell the bond back to the issuer early.
+- **Convertible** bonds can be exchanged for the issuer's common stock. Shares received = face amount ÷ conversion price, so a $1,000 bond with a $40 conversion price converts into 25 shares.
+
+### Money market instruments
+
+- **Commercial paper:** unsecured, short-term corporate debt with maturities up to 270 days (about 30 on average), usually sold at a discount in large amounts.
+- **Brokered CDs:** bank CDs sold through a brokerage. They can usually be sold before maturity in a secondary market, but FDIC insurance doesn't cover a loss from selling below what you paid.
+- **Treasury bills** are also money market instruments.
+
+### Exam traps
+
+- Bond prices and rates move in opposite directions.
+- Discount: YTM > current yield > coupon. Premium: the reverse.
+- Treasury interest: federal tax yes, state and local no. Muni interest: usually no federal tax.
+- Debenture means unsecured. Ginnie Mae is the one with the explicit government guarantee.
+- Calls happen when rates fall, which creates reinvestment risk.
+- The buyer pays the seller accrued interest.
+
+### Sources
+
+- [MSRB: Interest Payments](https://www.msrb.org/Interest-Payments)
+- [Investor.gov: What Are Corporate Bonds?](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are)
+- [SEC: What Are Corporate Bonds? (PDF)](https://www.sec.gov/files/ib_corporatebonds.pdf)
+- [FINRA: Bonds](https://www.finra.org/investors/investing/investment-products/bonds)
+- [FINRA: Bond Yield and Return](https://www.finra.org/investors/insights/bond-yield-return)
+- [FINRA: Bond key terms](https://www.finra.org/investors/investing/investment-products/bonds/key-terms)
+- [FINRA: Accrued Interest Calculator](https://accruedinterest.nga.finra.org/)
+- [MSRB: Glossary of Municipal Securities Terms (PDF)](https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf)
+- [SEC: The ABCs of Credit Ratings](https://www.sec.gov/oiea/investor-alerts-and-bulletins/ib_creditratings/)
+- [TreasuryDirect: Treasury Bills](https://www.treasurydirect.gov/marketable-securities/treasury-bills/)
+- [TreasuryDirect: Treasury Notes](https://treasurydirect.gov/marketable-securities/treasury-notes/)
+- [TreasuryDirect: Understanding Pricing (bonds)](https://www.treasurydirect.gov/marketable-securities/understanding-pricing/)
+- [TreasuryDirect: TIPS](https://treasurydirect.gov/marketable-securities/tips/)
+- [TreasuryDirect: Glossary (STRIPS)](https://www.treasurydirect.gov/help-center/glossary/glossary-for-marketable-securities/)
+- [TreasuryDirect: Tax Forms and Tax Withholding](https://www.treasurydirect.gov/marketable-securities/tax-forms-and-withholding/)
+- [Ginnie Mae: Guaranty Agreement Overview (PDF)](https://www.ginniemae.gov/issuers/issuer_training/Documents/overview_ginnie_mae_guaranty_agreement_key_components.pdf)
+- [SEC: Mortgage-Backed Securities Study](https://www.sec.gov/news/studies/mortgagebacked.htm)
+- [Investor.gov: Bond Funds and Income Funds (prepayment risk)](https://www.investor.gov/introduction-investing/investing-basics/glossary/bond-funds-and-income-funds)
+- [Investor.gov: Municipal Bonds](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/municipal)
+- [Investor.gov: Municipal Bonds, Understanding Credit Risk](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-66)
+- [Investor.gov: Callable or Redeemable Bonds](https://www.investor.gov/introduction-investing/investing-basics/glossary/callable-or-redeemable-bonds)
+- [FINRA: Notice to Members 05-21 (yield to call)](https://www.finra.org/rules-guidance/notices/05-21)
+- [FINRA: Reverse Convertibles (convertible securities)](https://www.finra.org/investors/insights/reverse-convertibles-complex-investments)
+- [Example convertible debenture: shares = principal ÷ conversion price (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1632121/000149315216008736/ex4-1.htm)
+- [Federal Reserve: About Commercial Paper](https://www.federalreserve.gov/releases/cp/about.htm)
+- [SEC: Primer on Money Market Funds and the Commercial Paper Market (PDF)](https://www.sec.gov/files/primer-money-market-funds-commercial-paper-market.pdf)
+- [Investor.gov: Brokered CDs](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/brokered-cds-investor-bulletin)
+- [FINRA: Notice to Members 02-28 (brokered CDs)](https://www.finra.org/rules-guidance/notices/02-28)
+
+## 2.3 Options
+
+> An option is a contract for a set period. The **buyer** (holder, long) pays a premium and gets a **right**. The **seller** (writer, short) keeps the premium and takes on an **obligation**.
+
+### Calls and puts
+
+| | Buyer (long) | Seller (short) |
+| --- | --- | --- |
+| Call | Right to **buy** the stock at the strike price | Must **sell** at the strike if assigned |
+| Put | Right to **sell** the stock at the strike price | Must **buy** at the strike if assigned |
+
+- **Premium:** paid up front by the buyer to the seller. It isn't refunded, even if the option is never used.
+- **Strike (exercise) price:** the price at which the stock changes hands if the option is exercised.
+- **Contract size:** one contract generally covers **100 shares**, so a $2 premium costs $200 per contract.
+- **Exercise style:** an **American-style** option can be exercised on any business day up to expiration. A **European-style** option can be exercised only at expiration.
+- Listed options are cleared by the **Options Clearing Corporation (OCC)**, which backs the performance of option writers' obligations.
+
+### In, at or out of the money
+
+| | In the money | Out of the money |
+| --- | --- | --- |
+| Call | Stock price above the strike | Stock price below the strike |
+| Put | Stock price below the strike | Stock price above the strike |
+
+- **At the money:** stock price equals the strike.
+- **Intrinsic value** is the in-the-money amount. Anything else in the premium is **time value**. Example: stock at $65, 60 call trading at $7. Intrinsic value $5, time value $2.
+
+### Max gain, max loss and breakeven (per share)
+
+| Position | Max gain | Max loss | Breakeven |
+| --- | --- | --- | --- |
+| Long call | Unlimited | Premium | Strike + premium |
+| Short call (uncovered) | Premium | **Unlimited** | Strike + premium |
+| Long put | Strike − premium | Premium | Strike − premium |
+| Short put (uncovered) | Premium | Strike − premium | Strike − premium |
+
+Example: buy one 50 call at $3 (cost $300). Breakeven is $53. If the stock is $60 at expiration, the call is worth $10, so the profit is ($10 − $3) × 100 = **$700**. If the stock ends below $50, the buyer loses the $300 premium.
+
+Who profits when:
+
+- **Bullish:** buy calls, or sell puts.
+- **Bearish:** buy puts, or sell calls.
+
+### Strategies with stock
+
+- **Covered call:** own the shares, sell a call. You collect premium but give up gains above the strike. Max gain = strike − stock cost + premium. Buy at $48, sell a 50 call for $2: max gain $4 a share.
+- **Protective put:** own the shares, buy a put. It works like insurance and sets a floor under losses.
+- **Collar:** own the shares, buy a put and sell a call. The put limits the downside; the call limits the upside and helps pay for the put.
+
+### Opening an options account (FINRA Rule 2360)
+
+1. The firm must deliver the **Options Disclosure Document** (*Characteristics and Risks of Standardized Options*) at or before the time the account is approved.
+2. A **qualified principal** must approve the account in writing.
+3. The customer must sign and return a **written options agreement within 15 days** after approval.
+
+### Exam traps
+
+- Buyers have rights; sellers have obligations.
+- A buyer can lose only the premium. An uncovered call writer faces unlimited loss.
+- Calls: breakeven = strike + premium. Puts: strike − premium.
+- A put is in the money when the stock is below the strike.
+- Multiply by 100 for contract dollars.
+- Options Disclosure Document: at or before approval. Signed agreement: within 15 days after approval.
+
+### Sources
+
+- [Investor.gov: Investor Bulletin, An Introduction to Options](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63)
+- [Investor.gov: Investor Bulletin, Opening an Options Account](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-77)
+- [Investor.gov: Leveraged Investing Strategies](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/leveraged-investing-strategies-know-risks-using-these-advanced-investment-tools)
+- [OCC: Characteristics and Risks of Standardized Options (PDF)](https://www.theocc.com/getcontentasset/a151a9ae-d784-4a15-bdeb-23a029f50b70/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/riskstoc.pdf)
+- [OCC: Index Options (exercise style)](https://www.theocc.com/clearance-and-settlement/clearing/index-options)
+- [OCC: Key Information Document, Short Put (PDF)](https://www.theocc.com/getcontentasset/c13c2795-3532-40f5-ab1b-01dd484befd9/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/eo-short-put.pdf)
+- [FINRA: Regulatory Notice 22-08 (options risks)](https://www.finra.org/rules-guidance/notices/22-08)
+- [FINRA Rule 2360: Options](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2360)
+- [SEC opinion describing in-the-money calls (PDF)](https://www.sec.gov/files/litigation/opinions/2016/34-78049a.pdf)
+- [Example prospectus: covered call maximum gain (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/897111/000119312525209261/d57359d497.htm)
+- [Example prospectus: collars and option buyer risk (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1742912/000199937125009669/xvol_485bpos-072425.htm)
+
+## 2.4 Investment companies and variable contracts
+
+> An investment company pools money from many investors and invests it. Variable annuities and variable life insurance wrap similar investments inside an insurance contract.
+
+### Types of investment companies (Investment Company Act of 1940)
+
+1. **Face-amount certificate companies** (rare today).
+2. **Unit investment trusts (UITs):** a one-time offering of a fixed number of redeemable units. The portfolio isn't actively traded, and the trust ends on a date set when it's created.
+3. **Management companies**, which come in two kinds:
+   - **Open-end (mutual funds):** issue new shares continuously and redeem (buy back) shares on demand.
+   - **Closed-end:** sell a fixed number of shares once, in an IPO. After that the shares trade on an exchange at market prices, which can be above (premium) or below (discount) NAV.
+
+A **diversified** management company keeps at least 75% of its assets in holdings where no single issuer is more than 5% of the fund's assets or more than 10% of that issuer's voting stock (the **75-5-10** test).
+
+### How mutual fund shares are priced
+
+- **NAV** (net asset value) per share = (assets − liabilities) ÷ shares outstanding.
+- Funds compute NAV at least once each business day, usually after the markets close.
+- **Forward pricing:** orders are filled at the next NAV calculated after the order is received, so you don't know the exact price when you place the order.
+- Buyers pay NAV plus any sales charge, which is the **public offering price (POP)**. Sellers get NAV minus any redemption charges, and the fund generally must pay within **7 days**.
+
+### Sales charges and fees
+
+- **Front-end load:** comes off the top. Invest $1,000 with a 5% load, and $950 goes to work.
+- **Sales charge %** = (POP − NAV) ÷ POP. NAV $9.50 and POP $10.00 means a 5% sales charge.
+- FINRA caps sales charges at **8.5% of the offering price**.
+- **12b-1 fees** come out of fund assets to pay for distribution: marketing and broker pay. FINRA caps the asset-based sales charge at 0.75% a year and the service fee at 0.25%. A fund may call itself **no-load** only if it has no front-end or deferred load and those fees total 0.25% a year or less.
+- **Expense ratio:** total annual operating expenses as a percentage of net assets.
+
+| Class | Typical sales charge | Ongoing 12b-1 fee |
+| --- | --- | --- |
+| A | Front-end load; discounts (breakpoints) for bigger purchases | Lowest |
+| B | No front-end load; a contingent deferred sales charge (CDSC) that shrinks over several years, often six | Higher; may convert to A |
+| C | No front-end load; maybe a small CDSC for a short time | Higher, often about 1% a year (a "level load") |
+
+### Breakpoints
+
+- **Breakpoints** are volume discounts on Class A front-end loads.
+- A **letter of intent (LOI)** lets you get the discount now by promising to reach the breakpoint, usually within **13 months**.
+- **Rights of accumulation (ROA)** count shares you already own toward the next breakpoint.
+
+### Taxes and money market funds
+
+- Shareholders owe tax each year on the fund's dividends and capital gains distributions, even if they sold no shares.
+- **Money market funds** buy high-quality, short-term debt. Government and retail money market funds may try to keep a stable **$1.00** NAV; institutional prime funds must let it float. Either way, the $1.00 isn't guaranteed, and the funds aren't FDIC insured.
+
+### Variable annuities
+
+- A contract with an insurance company that is also a **security**. Regulated by state insurance regulators and by the SEC and FINRA. (**Fixed annuities**, where the insurer guarantees a minimum rate and bears the investment risk, are regulated by the states.)
+- Money goes into investment options (subaccounts), often mutual funds. The value moves with their performance.
+- **Two phases:** accumulation (you pay in; earnings grow tax-deferred; transfers among options are tax-free) and payout (payments for a set period, such as 20 years, or for life).
+- **Taxes:** earnings are taxed as **ordinary income** when withdrawn, plus a possible **10% penalty** before age 59½.
+- **Costs:** surrender charges, typically for six to eight years (sometimes ten) and declining; a mortality and expense risk charge of about **1.25%** a year; fund expenses.
+- **Death benefit:** typically the greater of the account value or a guaranteed minimum.
+- **Section 1035 exchange:** swap one annuity for another without paying tax (a new surrender period may start).
+- **Bonus credits** (often 1% to 5% of payments) can come with higher costs that outweigh them.
+
+**FINRA Rule 2330** (deferred variable annuities): the rep must tell the customer about surrender charges, mortality and expense fees and the tax penalty; exchanges must consider whether the customer had another annuity exchange in the past **36 months**; and a principal must review the application within **7 business days** after the office of supervisory jurisdiction gets it complete.
+
+### Variable life insurance
+
+- Pays a death benefit, and its **cash value** rises and falls with the investment options you choose.
+- If the cash value falls too low, the policy can **lapse** unless you pay more.
+
+### Exam traps
+
+- Open-end funds redeem shares; closed-end shares trade on exchanges, often at a discount or premium to NAV.
+- Mutual fund orders get the next NAV (forward pricing).
+- Sales charge % uses the offering price, not NAV. Max 8.5%.
+- LOI = 13 months. ROA = count what you already own.
+- Variable annuity earnings = ordinary income + 10% penalty before 59½.
+- A variable annuity is a security; a fixed annuity is not.
+
+### Sources
+
+- [Cornell LII: 15 U.S.C. 80a-4 (classes of investment companies)](https://www.law.cornell.edu/uscode/text/15/80a-4)
+- [Cornell LII: 15 U.S.C. 80a-5 (open-end, closed-end, diversified)](https://www.law.cornell.edu/uscode/text/15/80a-5)
+- [Cornell LII: 15 U.S.C. 80a-22 (redemption within 7 days)](https://www.law.cornell.edu/uscode/text/15/80a-22)
+- [Cornell LII: 17 CFR 270.22c-1 (forward pricing)](https://www.law.cornell.edu/cfr/text/17/270.22c-1)
+- [SEC/Investor.gov: Mutual Funds and ETFs, A Guide for Investors (PDF)](https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf)
+- [Investor.gov: Publicly Traded Closed-End Funds](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-bulletin-publicly-traded-closed-end-funds)
+- [Investor.gov: Mutual Fund Classes](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-61)
+- [FINRA: Mutual Funds](https://www.finra.org/investors/investing/investment-products/mutual-funds)
+- [FINRA Rule 2341: Investment Company Securities](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2341)
+- [FINRA: Breakpoints](https://www.finra.org/rules-guidance/key-topics/breakpoints)
+- [SEC: Updated Investor Bulletin, Focus on Money Market Funds](https://www.sec.gov/oiea/investor-alerts-bulletins/investor-alerts-mmf-investoralert)
+- [FINRA: Annuities](https://www.finra.org/investors/investing/investment-products/annuities)
+- [Investor.gov: Guide for Teachers (fixed annuities) (PDF)](https://www.investor.gov/sites/investorgov/files/2024-01/A%20Guide%20for%20Teachers.pdf)
+- [SEC: Indexed Annuities release (insurer bears the risk in a fixed annuity) (PDF)](https://www.sec.gov/files/rules/final/2009/33-8996.pdf)
+- [SEC: Variable Annuities, What You Should Know](https://www.sec.gov/investor/pubs/varannty.htm)
+- [FINRA Rule 2330: Deferred Variable Annuities](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2330)
+- [Investor.gov: Variable Life Insurance](https://www.investor.gov/introduction-investing/investing-basics/investment-products/variable-life)
+
+## 2.5 Municipal fund securities
+
+> A **municipal fund security** is a municipal security that would count as an investment company if a government hadn't issued it. These products work much like mutual funds, not like bonds. The three to know are **529 savings plans**, **ABLE programs** and **local government investment pools (LGIPs)**.
+
+### Who regulates them
+
+- Interests in 529 savings plans are municipal securities, so firms that sell them follow **MSRB** rules.
+- A principal who supervises these products can qualify with the **Series 51** (municipal fund securities limited principal).
+
+### 529 plans
+
+- Tax-advantaged plans for education costs, sponsored by **states, state agencies or educational institutions** under Section 529 of the tax code.
+- **Two types:** education **savings** plans (you choose investments, often mutual funds, including age-based portfolios that grow more conservative as college nears) and **prepaid tuition** plans (lock in tuition, protecting against rising costs).
+- Any U.S. citizen or resident alien with a Social Security or tax ID number can be the beneficiary.
+- Savings plan investors can't switch investment options freely.
+
+**Taxes**
+
+| Withdrawal | Federal tax on earnings |
+| --- | --- |
+| Qualified education expenses | None |
+| Anything else | Income tax plus a 10% penalty |
+
+- State tax breaks for contributions vary, and states often limit how much qualifies.
+
+**What changed recently**
+
+- **K-12:** starting in 2026, up to **$20,000 a year** per student can come out tax-free for K-12 costs (it was $10,000). Qualified K-12 costs now include tuition, curriculum materials, books, online materials, tutoring, testing fees, dual enrollment and educational therapies.
+- **Roth IRA rollover:** leftover money can move to the beneficiary's Roth IRA, up to **$35,000 over a lifetime**. The 529 account must have been open more than **15 years**, the move must be a direct trustee-to-trustee transfer, and each year's rollover counts against the Roth contribution limit.
+
+### ABLE accounts
+
+- Tax-advantaged accounts (Section 529A) for people with disabilities. The beneficiary is also the account owner.
+- Starting in 2026, the disability must have begun **before age 46** (raised from 26).
+- Contributions are generally limited to **$20,000 for 2026** (up from $19,000 in 2025).
+- Distributions are tax-free when used for **qualified disability expenses**.
+
+### Local government investment pools (LGIPs)
+
+- Set up by a state or local government so that **governments** can invest public funds together. Individuals don't buy them.
+
+### Exam traps
+
+- Municipal fund securities act like funds, not bonds.
+- 529 non-qualified withdrawals: earnings taxed plus a 10% penalty.
+- K-12 limit is now $20,000 a year; 529-to-Roth lifetime limit is $35,000 after 15 years.
+- ABLE: disability before 46 (from 2026); $20,000 contribution limit for 2026.
+- LGIPs are for governments, not individuals.
+
+### Sources
+
+- [MSRB: Municipal Securities, Financing the Nation's Infrastructure (PDF)](https://www.msrb.org/sites/default/files/MSRB-Infrastructure-Primer.pdf)
+- [MSRB: Glossary, local government investment pool and ABLE program](https://www.msrb.org/Glossary/Definition/LOCAL-GOVERNMENT-INVESTMENT-POOL-_LGIP_.aspx)
+- [MSRB: Investor's Guide to 529 Savings Plans (PDF)](https://www.msrb.org/sites/default/files/MSRB-529-Investor-Guide.pdf)
+- [MSRB: Series 51](https://www.msrb.org/Regulation-and-Compliance/Series-51-Municipal-Fund-Securities-Limited-Principal-Qualification)
+- [Investor.gov: An Introduction to 529 Plans](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin)
+- [Investor.gov: Updated Investor Bulletin, An Introduction to 529 Plans](https://investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-investor-bulletin-introduction-529-plans)
+- [Investor.gov: 10 Questions to Consider Before Opening a 529 Account](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-10)
+- [FINRA: 529 Plans](https://www.finra.org/investors/investing/investment-accounts/college-savings-accounts/529-plans)
+- [my529 (Utah's official plan): Qualified education expenses expand with recent legislation](https://my529.org/2025/12/qualified-education-expenses-expand-with-recent-legislation-2/)
+- [IRS: Publication 590-A (529 to Roth IRA rollover)](https://www.irs.gov/publications/p590a)
+- [IRS: Instructions for Forms 1099-R and 5498 (PDF)](https://www.irs.gov/pub/irs-pdf/i1099r.pdf)
+- [IRS: ABLE accounts](https://www.irs.gov/government-entities/federal-state-local-governments/able-accounts-tax-benefit-for-people-with-disabilities)
+
+## 2.6 Direct participation programs
+
+> A **direct participation program (DPP)** passes its income, gains, losses and deductions straight through to investors for tax purposes, whatever its legal form. Most DPPs are **limited partnerships**. REITs are specifically excluded from FINRA's definition.
+
+### Examples
+
+FINRA's DPP rule lists programs such as **oil and gas**, **real estate**, **agricultural**, **cattle** and **condominium** programs. Equipment leasing funds are another common type.
+
+### How a limited partnership works
+
+| | General partner (GP) | Limited partners (LPs) |
+| --- | --- | --- |
+| Role | Runs the business; has exclusive power to manage it | Passive investors with limited voting rights |
+| Liability | **Unlimited** | Limited to what they invested or committed |
+| Duty | Owes the limited partners a **fiduciary duty** | None to manage |
+
+### Taxes
+
+- The partnership itself doesn't pay income tax. Each partner reports a share of income and losses, shown on **Schedule K-1**.
+- **Passive activity rules:** losses from passive activities can generally offset only **passive income**, not wages or salaries. Unused losses carry forward to later years.
+- For a **publicly traded partnership**, a net passive loss can be used only against passive income from that same partnership.
+
+### Liquidity and value
+
+- Non-traded DPP units have **no public market**. Investors should expect to hold them for years; one equipment leasing program told investors to plan on about five to seven.
+- **Suitability (FINRA Rule 2310):** before recommending a DPP, a firm must have reasonable grounds to believe the customer can afford the lack of liquidity and the risk of losing the investment, and must tell the customer about the lack of liquidity and marketability.
+- **Account statements (FINRA Rule 2231):** statements for DPP and unlisted REIT securities must show a reliable **per-share estimated value**, based on a **net investment** or **appraised value** method, with disclosure that the securities are generally illiquid. FINRA made this change in 2016 because statements had often kept showing the offering price, typically $10 a share, for years after fees had shrunk the money actually invested.
+
+### Exam traps
+
+- DPP = flow-through of income and losses. REITs aren't DPPs.
+- The GP manages and has unlimited liability; LPs are passive with limited liability.
+- Passive losses offset passive income only; extra losses carry forward.
+- Non-traded DPPs are illiquid, so suitability looks at whether the customer can tie up the money and survive a loss.
+
+### Sources
+
+- [FINRA Rule 2310: Direct Participation Programs](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2310)
+- [FINRA: Notice to Members 97-14 (DPP definition excludes REITs)](https://www.finra.org/rules-guidance/notices/97-14)
+- [FINRA: Series 22 Content Outline (PDF)](https://www.finra.org/sites/default/files/Series_22_Content_Outline.pdf)
+- [IRS: Partner's Instructions for Schedule K-1 (Form 1065)](https://www.irs.gov/instructions/i1065sk1)
+- [IRS: Instructions for Form 1065](https://www.irs.gov/instructions/i1065)
+- [IRS: Instructions for Form 8582 (PDF)](https://www.irs.gov/pub/irs-pdf/i8582.pdf)
+- [Example DPP: illiquid units held five to seven years (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1560046/000114544312001383/d29970.htm)
+- [FINRA Rule 2231: Customer Account Statements](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2231)
+- [FINRA: Regulatory Notice 15-02 (DPP and REIT values)](https://www.finra.org/rules-guidance/notices/15-02)
+
+## 2.7 REITs
+
+> A **real estate investment trust (REIT)** is a company that owns, and typically operates, income-producing real estate. REITs let investors own a slice of large properties, such as office buildings, apartments or malls, without buying the property. Congress created them in 1960.
+
+### Types
+
+| Type | What it does | Main income |
+| --- | --- | --- |
+| Equity REIT | Owns and operates property | Rent |
+| Mortgage REIT | Provides money to real estate owners and operators | Interest |
+
+### How a company qualifies as a REIT
+
+- Distributes at least **90% of its taxable income** to shareholders each year as dividends.
+- Has at least **100 shareholders**.
+- At least **75% of its assets** are real estate assets, cash or government securities.
+- At least **75% of its gross income** comes from real estate sources such as rents, mortgage interest and gains on real property, and at least 95% from those and other passive sources such as dividends and interest.
+
+### Taxes
+
+- REIT dividends are generally taxed as **ordinary income**, not at the lower rates for qualified dividends.
+- A REIT is not a direct participation program: it doesn't pass losses through to investors.
+
+### Listed vs. non-traded REITs
+
+| | Publicly traded (listed) | Non-traded (public, non-listed) |
+| --- | --- | --- |
+| Registered with SEC | Yes | Yes |
+| Trades on an exchange | Yes | No |
+| Liquidity | Sell any trading day | **Illiquid**; redemption programs are limited; a sale or listing may not come for 10+ years |
+| Price | Market price | No market price; values come from periodic appraisals |
+| Up-front fees | Brokerage commission | Can reach **15%** of the offering price |
+
+Non-traded REITs may pay **distributions from offering proceeds or borrowings**, which means part of what looks like income can be your own money coming back. Some states also cap how much of an investor's liquid net worth can go into non-traded REITs; one prospectus sets 10% for Massachusetts residents.
+
+On account statements, unlisted REITs, like DPPs, must show a reliable per-share estimated value (FINRA Rule 2231).
+
+### Exam traps
+
+- 90% of taxable income paid out as dividends.
+- REIT dividends: ordinary income.
+- Equity REITs collect rent; mortgage REITs collect interest.
+- Non-traded REITs: illiquid, high fees (up to 15%), distributions may come from your own money.
+- REITs aren't DPPs: no loss pass-through.
+
+### Sources
+
+- [SEC: Investor Bulletin, Real Estate Investment Trusts (PDF)](https://www.sec.gov/files/reits.pdf)
+- [Investor.gov: Real Estate Investment Trusts](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/real)
+- [Investor.gov: Investor Bulletin, Non-Traded REITs](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89)
+- [Cornell LII: 26 U.S.C. 856 (REIT definition and tests)](https://www.law.cornell.edu/uscode/text/26/856)
+- [Cornell LII: 26 U.S.C. 857 (90% distribution)](https://www.law.cornell.edu/uscode/text/26/857)
+- [FINRA: Notice to Members 97-14 (DPP definition excludes REITs)](https://www.finra.org/rules-guidance/notices/97-14)
+- [Example non-traded REIT prospectus: state limits on liquid net worth (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1662972/000119312517126439/d365466d424b3.htm)
+- [FINRA Rule 2231: Customer Account Statements](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2231)
+
+## 2.8 Hedge funds
+
+> A **hedge fund** pools investors' money and invests it with far more flexible strategies than a mutual fund, and with less regulation and disclosure. It's sold privately, mostly to wealthy individuals and institutions.
+
+### Strategies
+
+- **Leverage:** using borrowed money to invest, which magnifies gains and losses.
+- **Short selling:** selling securities the fund doesn't own, betting they'll fall.
+- **Derivatives**, such as options and futures.
+
+### Regulation and disclosure
+
+- Hedge funds aren't subject to some of the rules that protect mutual fund investors, and they don't have to give the same level of disclosure.
+- Some hedge fund managers may not have to register or file public reports with the SEC.
+- To avoid registering as investment companies, private funds usually rely on one of two exclusions:
+  - **Section 3(c)(1):** no more than **100** beneficial owners.
+  - **Section 3(c)(7):** sold only to **qualified purchasers**; for an individual, generally at least **$5 million in investments**.
+
+### Who can invest: accredited investors
+
+An individual is an **accredited investor** with any of these:
+
+- **Net worth over $1 million**, alone or with a spouse or spousal equivalent, **not counting the primary residence**.
+- **Income over $200,000** ($300,000 with a spouse or spousal equivalent) in each of the last two years, with the same expected this year.
+- A **Series 7, 65 or 82** license in good standing.
+
+**What's changing:** on September 30, 2026, the SEC published notices proposing to add holders of the **CPA, CFA and CFP** credentials, holders of **Series 79, 86 and 87** licenses, and people who pass a new FINRA-developed **accredited investor exam**. The comment period closed December 4, 2026. These are proposals, not adopted rules: until the SEC issues final orders, only the Series 7, 65 and 82 count as license-based paths.
+
+### Fees: "2 and 20"
+
+- An annual management fee of **1% to 2% of assets**, plus a **performance fee of 20% of profits**.
+- Example (simplified): $1 million that gains $100,000 pays about $20,000 (2% of assets) + $20,000 (20% of the gain) = **$40,000**.
+- A **fund of hedge funds** charges its own fees on top of the underlying funds' fees, so investors pay **two layers**.
+
+### Liquidity and valuation
+
+- Redemptions are usually allowed only periodically, such as monthly, quarterly or annually.
+- Many funds impose a **lock-up** of one year or more, when you can't cash out at all.
+- Hedge funds may hold illiquid securities that are hard to value.
+
+### Exam traps
+
+- Hedge funds: private, lightly regulated, less disclosure, mostly accredited investors.
+- Accredited net worth excludes the primary residence; income test is $200,000 / $300,000 for two years.
+- Fees: 1-2% of assets plus 20% of profits; funds of funds add a second layer.
+- Lock-ups often last a year or more.
+
+### Sources
+
+- [SEC: Investor Bulletin, Hedge Funds (PDF)](https://www.sec.gov/files/ib_hedgefunds.pdf)
+- [Investor.gov: Hedge Funds](https://www.investor.gov/introduction-investing/investing-basics/investment-products/private-investment-funds/hedge-funds)
+- [Cornell LII: 15 U.S.C. 80a-3 (Sections 3(c)(1) and 3(c)(7))](https://www.law.cornell.edu/uscode/text/15/80a-3)
+- [SEC: Registration Under the Advisers Act of Certain Hedge Fund Advisers (qualified purchasers)](https://www.sec.gov/rules-regulations/2004/07/registration-under-advisers-act-certain-hedge-fund-advisers)
+- [SEC: Accredited Investors](https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors)
+- [Investor.gov: Accredited Investors, Updated Investor Bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-3)
+- [SEC: Potential Designation of CPA License for Accredited Investor Status (Release 33-11446) (PDF)](https://www.sec.gov/files/rules/other/2026/33-11446.pdf)
+- [SEC: Commissioner Peirce on the accredited investor notices (Sept. 30, 2026)](https://www.sec.gov/newsroom/speeches-statements/peirce-the-other-ai-remarks-ocm-on-accredited-investor-notices-under-rule-501a10-of-regd-093026)
+
+## 2.9 Exchange-traded products
+
+> Exchange-traded products (ETPs) trade on stock exchanges like shares of stock. The two to know are **exchange-traded funds (ETFs)**, which are registered investment companies holding a portfolio, and **exchange-traded notes (ETNs)**, which are unsecured debt.
+
+### Exchange-traded funds (ETFs)
+
+- ETF shares trade on exchanges **throughout the day at market prices**. Individual investors buy and sell them through a broker, not from the fund.
+- Only **authorized participants** (large financial firms) create and redeem shares directly with the fund, in big blocks called **creation units**. This process helps keep the market price close to NAV.
+- The market price can still differ from NAV: above NAV is a **premium**, below is a **discount**.
+- Most ETFs post their **holdings every day**.
+- ETFs can track an index or be actively managed.
+- Costs: investors pay brokerage costs rather than sales loads, plus the fund's expenses. ETFs have historically been **more tax efficient** than mutual funds.
+
+| | Mutual fund | ETF |
+| --- | --- | --- |
+| Where you buy | From the fund, at the next NAV | On an exchange, at the market price |
+| When | Once a day | Any time the market is open |
+| Price vs. NAV | Always NAV (plus any load) | Can be a premium or discount |
+
+### Leveraged and inverse ETFs
+
+- A **leveraged** ETF seeks a multiple (such as 2x) of its index's return; an **inverse** ETF seeks the opposite. Most do this **for one day only** and **reset daily**.
+- Because of **compounding**, returns over longer periods can be very different from the multiple. Example: an index rises 10% and then falls 10%, ending down 1%. A 2x daily ETF rises 20% and then falls 20%, ending down **4%**.
+- FINRA says leveraged and inverse ETFs that reset daily are typically **unsuitable for retail investors who plan to hold them longer than one trading session**, especially in volatile markets.
+
+### Exchange-traded notes (ETNs)
+
+- An ETN is **unsecured debt** of a financial institution. Its return is based on a reference index or benchmark.
+- An ETN **doesn't own a portfolio** of the underlying assets, and unlike an ETF it isn't a registered investment company.
+- Holders face the issuer's **credit risk**: if the issuer fails, they can lose money even if the index went up.
+- You may not be able to sell an ETN right away, and prices can drift far from the ETN's value, especially if the issuer stops issuing new notes.
+
+### Exam traps
+
+- ETFs trade all day at market prices; mutual funds price once a day at NAV.
+- Only authorized participants deal with the fund, in creation units.
+- Leveraged and inverse ETFs: daily goals, compounding, generally not for buy-and-hold retail investors.
+- ETN = unsecured debt + issuer credit risk + no portfolio.
+
+### Sources
+
+- [Investor.gov: Exchange-Traded Funds (ETFs), Updated Investor Bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24)
+- [SEC/Investor.gov: Mutual Funds and ETFs, A Guide for Investors (PDF)](https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf)
+- [SEC: Exchange-Traded Funds final rule, Release 33-10695 (PDF)](https://www.sec.gov/files/rules/final/2019/33-10695.pdf)
+- [FINRA: Regulatory Notice 09-31 (leveraged and inverse ETFs)](https://www.finra.org/rules-guidance/notices/09-31)
+- [SEC: Testimony on market structure and ETFs (daily reset)](https://www.sec.gov/newsroom/speeches-statements/ts101911er-testimony-market-micro-structure-examination-etfs)
+- [Investor.gov: Exchange-Traded Notes (ETNs), Investor Bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-50)
+- [FINRA: Volatility-linked exchange-traded products](https://syndication.finra.org/content/know-you-invest-volatility-linked-exchange-traded-products)
+
+## 2.10 Investment risks
+
+> All investments carry some risk, and you could lose the money you put in. In general, the more risk investors take, the higher the return they expect to make up for it.
+
+### Systematic vs. unsystematic risk
+
+| | Systematic (market) risk | Unsystematic (company-specific) risk |
+| --- | --- | --- |
+| What it is | Broad forces that affect all assets | Problems unique to one company or industry |
+| Diversification helps? | **No** | **Yes** |
+
+### Risks to know
+
+| Risk | What it means | Hits hardest |
+| --- | --- | --- |
+| Business risk | The company does badly or fails | Common stockholders, who are paid last |
+| Volatility risk | Prices swing even when the company is fine | Stocks |
+| Inflation (purchasing power) risk | Rising prices shrink what your money buys | Fixed-rate bonds and cash |
+| Interest rate risk | Rising rates push bond prices down | All bonds, even Treasuries; long-term bonds most |
+| Credit (default) risk | The issuer can't pay interest or principal | Lower-rated bonds |
+| Liquidity risk | No market to sell at a fair price | DPPs, non-traded REITs, hedge funds |
+| Call risk | Issuer redeems the bond early when rates fall | Callable bonds |
+| Reinvestment risk | Money coming back must be reinvested at lower rates | Called bonds, mortgage-backed securities |
+| Prepayment risk | Borrowers repay early when rates fall | Mortgage-backed securities |
+| Currency risk | Exchange-rate moves change your return | Foreign investments |
+| Political and economic risk | A country's politics or economy hurts investments there | Foreign investments |
+| Concentration risk | Too much money in one holding | Undiversified portfolios, such as heavy employer stock |
+
+**Duration** measures a bond's sensitivity to interest rates. A duration of 5 years means the price should fall about 5% if rates rise one percentage point. Long maturities and low coupons mean the longest durations.
+
+High-yield bonds pay more interest to make up for more credit risk. Treasury Inflation-Protected Securities (TIPS) are designed to protect against inflation.
+
+### Managing risk
+
+- **Asset allocation:** dividing a portfolio among asset categories, mainly stocks, bonds and cash, based on your **time horizon** (how long until you need the money) and **risk tolerance** (your ability and willingness to lose some or all of your investment).
+
+| Asset category | Risk | Return |
+| --- | --- | --- |
+| Stocks | Historically the greatest | Historically the highest |
+| Bonds | Less volatile than stocks | More modest |
+| Cash equivalents | Safest (main worry: inflation) | Lowest |
+
+- **Diversification:** spreading money among different investments, both **among** asset categories and **within** them.
+- **Rebalancing:** bringing the portfolio back to its original mix, for example every 6 or 12 months. It tends to work best when not done too often.
+- **Dollar-cost averaging:** adding money steadily over time, so you buy more shares when prices are low and fewer when they're high. It doesn't guarantee a profit, but it avoids putting everything in at the wrong time.
+- Many investors first keep an **emergency fund**, sometimes up to six months of income.
+
+### Exam traps
+
+- Diversification cuts unsystematic risk, not systematic risk.
+- Inflation risk is the big one for fixed income and cash.
+- All bonds have interest rate risk; longer duration means more of it.
+- Call, reinvestment and prepayment risk all bite when rates fall.
+- Dollar-cost averaging doesn't guarantee a profit.
+
+### Sources
+
+- [Investor.gov: What Is Risk?](https://www.investor.gov/introduction-investing/investing-basics/what-risk)
+- [Example valuation report: systematic vs. unsystematic risk (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/352956/000089161803004149/f92040exv99wb.htm)
+- [Investor.gov: What Are Corporate Bonds?](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are)
+- [FINRA: Bonds (call and reinvestment risk)](https://www.finra.org/investors/investing/investment-products/bonds)
+- [Investor.gov: Bond Funds and Income Funds (prepayment risk)](https://www.investor.gov/introduction-investing/investing-basics/glossary/bond-funds-and-income-funds)
+- [Example prospectus: duration of 5 years means about a 5% price change (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1066602/000119312526017515/f43827d1.htm)
+- [Example prospectus: long maturities and low coupons have the longest durations (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/2050541/000093041325001932/c112792_424b3.htm)
+- [Investor.gov: International Investing](https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing)
+- [Investor.gov: Investor Bulletin, Non-Traded REITs](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89)
+- [TreasuryDirect: TIPS](https://treasurydirect.gov/marketable-securities/tips/)
+- [SEC: Beginners' Guide to Asset Allocation, Diversification, and Rebalancing](https://www.sec.gov/files/investor/pubs/assetallocation.htm)
+- [SEC: Ten Things to Consider Before You Make Investing Decisions](https://www.sec.gov/investor/pubs/tenthingstoconsider.htm)

@@ -13,10 +13,10 @@ Free, open study material for FINRA's Securities Industry Essentials (SIE) exam:
 | Section | On the exam | Lessons | Practice questions | Flashcards |
 | --- | --- | --- | --- | --- |
 | 1. Knowledge of Capital Markets | 12 questions | 4 of 4 | 96 | 70 |
-| 2. Understanding Products and Their Risks | 33 questions | 0 of 10 | 0 | 0 |
+| 2. Understanding Products and Their Risks | 33 questions | 10 of 10 | 285 | 98 |
 | 3. Understanding Trading, Customer Accounts and Prohibited Activities | 23 questions | 0 of 11 | 0 | 0 |
 | 4. Overview of the Regulatory Framework | 7 questions | 0 of 3 | 0 | 0 |
-| **Total** | **75 questions** | **4 of 28** | **96** | **70** |
+| **Total** | **75 questions** | **14 of 28** | **381** | **168** |
 <!-- stats:end -->
 
 The practice bank is weighted like the real exam (12 / 33 / 23 / 7 questions per section), so a full mock draws from every section in the right proportions.

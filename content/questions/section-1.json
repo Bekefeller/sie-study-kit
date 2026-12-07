@@ -1,0 +1,774 @@
+{
+  "section": 1,
+  "title": "Knowledge of Capital Markets",
+  "questions": [
+    {
+      "id": "1.1-001", "topic": "1.1", "difficulty": "easy",
+      "question": "Which federal law created the Securities and Exchange Commission?",
+      "choices": ["Securities Act of 1933", "Investment Company Act of 1940", "Securities Investor Protection Act of 1970", "Securities Exchange Act of 1934"],
+      "answer": 3,
+      "explanation": "Congress created the SEC with the Securities Exchange Act of 1934 and gave it broad authority over the securities industry. The 1933 Act came first, but it covers new offerings.",
+      "source": {"label": "Investor.gov: The Laws That Govern the Securities Industry", "url": "https://www.investor.gov/introduction-investing/investing-basics/role-sec/laws-govern-securities-industry"}
+    },
+    {
+      "id": "1.1-002", "topic": "1.1", "difficulty": "easy",
+      "question": "Which statement best describes FINRA?",
+      "choices": ["A private self-regulatory organization for broker-dealers", "A government insurer of customer brokerage accounts", "A state agency that registers investment advisers", "A federal agency that enforces the securities laws"],
+      "answer": 0,
+      "explanation": "FINRA is a self-regulatory organization (SRO) that supervises member broker-dealers under SEC oversight. It is not part of the government.",
+      "source": {"label": "FINRA: About FINRA", "url": "https://www.finra.org/about"}
+    },
+    {
+      "id": "1.1-003", "topic": "1.1", "difficulty": "medium",
+      "question": "The Municipal Securities Rulemaking Board (MSRB) writes rules for firms in the municipal securities market. Who enforces those rules?",
+      "choices": ["State attorneys general only", "The cities and states that issue the bonds", "The MSRB itself", "FINRA, the SEC and bank regulators"],
+      "answer": 3,
+      "explanation": "The MSRB makes rules but has no enforcement power. FINRA, the SEC and federal bank regulators enforce them.",
+      "source": {"label": "15 U.S.C. § 78o-4 (municipal securities, MSRB, municipal advisors)", "url": "https://www.law.cornell.edu/uscode/text/15/78o-4"}
+    },
+    {
+      "id": "1.1-004", "topic": "1.1", "difficulty": "medium",
+      "question": "A customer's broker-dealer fails. The customer is owed $400,000 in securities and $300,000 in cash. What is the most SIPC will cover?",
+      "choices": ["$700,000", "$250,000", "$500,000", "$650,000"],
+      "answer": 2,
+      "explanation": "SIPC protects up to $500,000 per customer, and no more than $250,000 of that can be cash. This claim is larger than the overall limit, so coverage tops out at $500,000.",
+      "source": {"label": "SIPC: What SIPC Protects", "url": "https://www.sipc.org/for-investors/what-sipc-protects"}
+    },
+    {
+      "id": "1.1-005", "topic": "1.1", "difficulty": "easy",
+      "question": "SIPC protection does NOT cover which of the following?",
+      "choices": ["Securities missing from a failed member firm", "Customer accounts at a member firm that goes out of business", "Cash held at a failed member firm, within limits", "A drop in the market value of a customer's stocks"],
+      "answer": 3,
+      "explanation": "SIPC restores missing customer assets when a member firm fails. It does not protect against losses from falling prices.",
+      "source": {"label": "SIPC: What SIPC Protects", "url": "https://www.sipc.org/for-investors/what-sipc-protects"}
+    },
+    {
+      "id": "1.1-006", "topic": "1.1", "difficulty": "easy",
+      "question": "Which of these is covered by FDIC deposit insurance?",
+      "choices": ["A checking account at an FDIC-insured bank", "Mutual fund shares bought through a bank", "Corporate bonds held through a bank's brokerage arm", "An annuity sold at a bank branch"],
+      "answer": 0,
+      "explanation": "The FDIC insures deposits such as checking and savings accounts. It does not cover investment products like mutual funds, annuities, stocks or bonds, even when a bank sells them.",
+      "source": {"label": "FDIC: Understanding Deposit Insurance", "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"}
+    },
+    {
+      "id": "1.1-007", "topic": "1.1", "difficulty": "easy",
+      "question": "What is the standard FDIC insurance amount?",
+      "choices": ["$250,000 per depositor, per insured bank, per ownership category", "$500,000 per customer, including up to $250,000 in cash", "$1 million per household, per insured bank, per ownership category", "$100,000 per depositor, per insured bank, for all accounts combined"],
+      "answer": 0,
+      "explanation": "The FDIC insures $250,000 per depositor, per insured bank, for each account ownership category. The $500,000 and $250,000 pair is SIPC's limit, a common mix-up.",
+      "source": {"label": "FDIC: Understanding Deposit Insurance", "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"}
+    },
+    {
+      "id": "1.1-008", "topic": "1.1", "difficulty": "medium",
+      "question": "Which statement best describes NASAA?",
+      "choices": ["A self-regulatory organization for options exchanges", "The federal agency that enforces state blue-sky laws", "A trade group of investment advisers registered with states", "An association of state and provincial securities regulators"],
+      "answer": 3,
+      "explanation": "NASAA is the association of state and provincial securities administrators. The state administrators themselves are the regulators.",
+      "source": {"label": "NASAA: About Us", "url": "https://www.nasaa.org/about-us/"}
+    },
+    {
+      "id": "1.1-009", "topic": "1.1", "difficulty": "medium",
+      "question": "Who sets Regulation T, which limits how much credit broker-dealers can extend to customers to buy securities?",
+      "choices": ["The Federal Reserve Board", "The SEC", "FINRA", "The Treasury Department"],
+      "answer": 0,
+      "explanation": "Regulation T is a Federal Reserve Board rule (12 CFR Part 220) on credit extended by brokers and dealers.",
+      "source": {"label": "12 CFR Part 220 (Regulation T)", "url": "https://www.law.cornell.edu/cfr/text/12/part-220"}
+    },
+    {
+      "id": "1.1-010", "topic": "1.1", "difficulty": "easy",
+      "question": "A firm executes a trade for a customer as an agent and charges a commission. In that trade, the firm is acting as a:",
+      "choices": ["Market maker", "Dealer", "Underwriter", "Broker"],
+      "answer": 3,
+      "explanation": "A broker handles transactions for the account of others and earns a commission. A dealer trades for its own account.",
+      "source": {"label": "15 U.S.C. § 78c (definitions: broker, dealer, transfer agent)", "url": "https://www.law.cornell.edu/uscode/text/15/78c"}
+    },
+    {
+      "id": "1.1-011", "topic": "1.1", "difficulty": "easy",
+      "question": "A firm sells a customer bonds from its own inventory and adds a markup. In that trade, the firm is acting as a:",
+      "choices": ["Transfer agent", "Custodian", "Broker", "Dealer"],
+      "answer": 3,
+      "explanation": "Selling from its own account makes the firm a dealer (a principal). Dealers earn a markup when they sell to a customer and a markdown when they buy from one.",
+      "source": {"label": "15 U.S.C. § 78c (definitions: broker, dealer, transfer agent)", "url": "https://www.law.cornell.edu/uscode/text/15/78c"}
+    },
+    {
+      "id": "1.1-012", "topic": "1.1", "difficulty": "easy",
+      "question": "What does a market maker do?",
+      "choices": ["Holds customers' cash and securities for safekeeping", "Records changes in ownership of a company's shares", "Reviews new securities offerings before they can be sold", "Quotes a bid and an ask and trades from its own account"],
+      "answer": 3,
+      "explanation": "A market maker quotes a bid (what it will pay) and an ask (what it will sell for) and trades from its own account. It makes money on the spread between them.",
+      "source": {"label": "SEC: Spread", "url": "https://www.sec.gov/answers/spread.htm"}
+    },
+    {
+      "id": "1.1-013", "topic": "1.1", "difficulty": "medium",
+      "question": "Which entity keeps the records of who owns an issuer's securities and handles transfers of ownership?",
+      "choices": ["Market maker", "Custodian", "Underwriter", "Transfer agent"],
+      "answer": 3,
+      "explanation": "A transfer agent registers transfers of ownership and keeps the issuer's securityholder records. A custodian holds assets for safekeeping.",
+      "source": {"label": "15 U.S.C. § 78c (definitions: broker, dealer, transfer agent)", "url": "https://www.law.cornell.edu/uscode/text/15/78c"}
+    },
+    {
+      "id": "1.1-014", "topic": "1.1", "difficulty": "medium",
+      "question": "Which organization clears and settles listed options trades as the central counterparty?",
+      "choices": ["SIPC", "The Options Clearing Corporation (OCC)", "The MSRB", "The Depository Trust Company (DTC)"],
+      "answer": 1,
+      "explanation": "The OCC provides central counterparty clearing and settlement for listed options. SIPC protects customers of failed firms, and the MSRB writes municipal securities rules.",
+      "source": {"label": "OCC: What Is OCC", "url": "https://www.theocc.com/company-information/what-is-occ"}
+    },
+    {
+      "id": "1.1-015", "topic": "1.1", "difficulty": "easy",
+      "question": "What does DTCC mainly provide?",
+      "choices": ["Post-trade clearing and settlement services", "Investment advice to retail and institutional customers", "Deposit insurance for bank accounts", "Rulemaking for municipal securities"],
+      "answer": 0,
+      "explanation": "DTCC is post-trade market infrastructure: it clears and settles securities transactions after they're executed.",
+      "source": {"label": "DTCC: About", "url": "https://www.dtcc.com/about"}
+    },
+    {
+      "id": "1.1-016", "topic": "1.1", "difficulty": "medium",
+      "question": "An investment adviser manages $40 million for clients and doesn't advise any registered funds. Where does it generally register?",
+      "choices": ["With the Federal Reserve Board of Governors", "With its state securities regulator", "With FINRA as a member firm", "With both the SEC and FINRA"],
+      "answer": 1,
+      "explanation": "Generally, advisers with $100 million or more under management register with the SEC, and smaller advisers register with their state securities regulator.",
+      "source": {"label": "Investor.gov: The Laws That Govern the Securities Industry", "url": "https://www.investor.gov/introduction-investing/investing-basics/role-sec/laws-govern-securities-industry"}
+    },
+    {
+      "id": "1.1-017", "topic": "1.1", "difficulty": "medium",
+      "question": "Which of the following is NOT a self-regulatory organization?",
+      "choices": ["FINRA", "The MSRB", "The New York Stock Exchange", "The SEC"],
+      "answer": 3,
+      "explanation": "The SEC is a federal agency that oversees the self-regulatory organizations. FINRA, the MSRB and exchanges such as the NYSE are SROs.",
+      "source": {"label": "Investor.gov: The Laws That Govern the Securities Industry", "url": "https://www.investor.gov/introduction-investing/investing-basics/role-sec/laws-govern-securities-industry"}
+    },
+    {
+      "id": "1.1-018", "topic": "1.1", "difficulty": "hard",
+      "question": "The SEC uncovers evidence of criminal securities fraud. What can it do?",
+      "choices": ["Send the case to FINRA, which handles criminal fraud", "Ask the state securities regulator to try the case", "Refer the evidence to the Justice Department for possible charges", "Prosecute the criminal case itself in federal court before a jury"],
+      "answer": 2,
+      "explanation": "The SEC enforces the securities laws through civil actions. For crimes, it can send evidence to the Attorney General, and the Justice Department decides whether to prosecute.",
+      "source": {"label": "15 U.S.C. § 78u (SEC investigations and actions)", "url": "https://www.law.cornell.edu/uscode/text/15/78u"}
+    },
+    {
+      "id": "1.1-019", "topic": "1.1", "difficulty": "easy",
+      "question": "Which of these is an institutional investor?",
+      "choices": ["A teacher buying index funds in her IRA", "An insurance company investing its reserves", "A retiree buying municipal bonds", "A student with a brokerage account"],
+      "answer": 1,
+      "explanation": "FINRA's rules treat banks, insurance companies, registered funds, registered investment advisers and any entity with at least $50 million in total assets as institutional. Individuals investing their own money are retail investors.",
+      "source": {"label": "FINRA Rule 4512(c): institutional account", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512"}
+    },
+    {
+      "id": "1.1-020", "topic": "1.1", "difficulty": "medium",
+      "question": "A mutual fund keeps its portfolio securities with a bank for safekeeping. The bank's role is:",
+      "choices": ["Custodian", "Transfer agent", "Market maker", "Underwriter"],
+      "answer": 0,
+      "explanation": "A custodian holds assets for safekeeping. Under the Investment Company Act, a fund's securities generally must be held by a custodian, such as a bank.",
+      "source": {"label": "15 U.S.C. § 80a-17 (fund custody)", "url": "https://www.law.cornell.edu/uscode/text/15/80a-17"}
+    },
+    {
+      "id": "1.1-021", "topic": "1.1", "difficulty": "easy",
+      "question": "A city sells bonds to pay for a new school. The city is the:",
+      "choices": ["Underwriter", "Transfer agent", "Issuer", "Municipal advisor"],
+      "answer": 2,
+      "explanation": "The issuer is whoever issues the securities to raise money, here the city. Underwriters and municipal advisors help it do that.",
+      "source": {"label": "15 U.S.C. § 77b (definition of issuer)", "url": "https://www.law.cornell.edu/uscode/text/15/77b"}
+    },
+    {
+      "id": "1.1-022", "topic": "1.1", "difficulty": "medium",
+      "question": "Who advises a state or local government on issuing municipal bonds and must register with the SEC to do so?",
+      "choices": ["A custodian", "A transfer agent", "A market maker", "A municipal advisor"],
+      "answer": 3,
+      "explanation": "Municipal advisors advise municipal entities on issuing municipal securities, and federal law requires them to register with the SEC.",
+      "source": {"label": "15 U.S.C. § 78o-4 (municipal securities, MSRB, municipal advisors)", "url": "https://www.law.cornell.edu/uscode/text/15/78o-4"}
+    },
+    {
+      "id": "1.1-023", "topic": "1.1", "difficulty": "medium",
+      "question": "What is the most SIPC will cover for cash in a customer's account at a failed member firm?",
+      "choices": ["$100,000", "There is no limit", "$250,000", "$500,000"],
+      "answer": 2,
+      "explanation": "SIPC covers up to $500,000 per customer, and no more than $250,000 of that can be cash.",
+      "source": {"label": "SIPC: What SIPC Protects", "url": "https://www.sipc.org/for-investors/what-sipc-protects"}
+    },
+    {
+      "id": "1.1-024", "topic": "1.1", "difficulty": "medium",
+      "question": "What is the SEC's mission?",
+      "choices": ["Write state securities laws; register agents; enforce blue-sky laws in all 50 states", "Protect investors; maintain fair, orderly and efficient markets; facilitate capital formation", "Set interest rates; supervise and regulate banks; keep the financial system stable", "Insure bank deposits; examine state banks; resolve failed banks and protect depositors"],
+      "answer": 1,
+      "explanation": "The SEC's three-part mission is to protect investors, maintain fair, orderly and efficient markets, and facilitate capital formation. The other choices describe the Fed, the FDIC and state regulators.",
+      "source": {"label": "SEC: Mission", "url": "https://www.sec.gov/about/mission"}
+    },
+    {
+      "id": "1.2-001", "topic": "1.2", "difficulty": "easy",
+      "question": "In which market does the issuer receive the money from the sale of its securities?",
+      "choices": ["Third market", "Fourth market", "Secondary market", "Primary market"],
+      "answer": 3,
+      "explanation": "In the primary market, such as an IPO, an issuer sells new securities and receives the proceeds. In the secondary market, investors trade existing securities with each other.",
+      "source": {"label": "SEC Investor Bulletin: Investing in an IPO", "url": "https://www.sec.gov/files/ipo-investorbulletin.pdf"}
+    },
+    {
+      "id": "1.2-002", "topic": "1.2", "difficulty": "easy",
+      "question": "An investor buys shares of a listed company on the NYSE from another investor. In which market did this trade happen?",
+      "choices": ["Primary market", "Fourth market", "Private placement market", "Secondary market"],
+      "answer": 3,
+      "explanation": "Investors trading existing shares with each other is secondary market activity. The company gets nothing from the trade.",
+      "source": {"label": "SEC Investor Bulletin: Investing in an IPO", "url": "https://www.sec.gov/files/ipo-investorbulletin.pdf"}
+    },
+    {
+      "id": "1.2-003", "topic": "1.2", "difficulty": "medium",
+      "question": "Which federal law mainly governs the offer and sale of new securities to the public?",
+      "choices": ["Securities Investor Protection Act of 1970", "Securities Act of 1933", "Securities Exchange Act of 1934", "Investment Advisers Act of 1940"],
+      "answer": 1,
+      "explanation": "The Securities Act of 1933, often called the truth in securities law, requires securities offered for public sale to be registered and their key facts disclosed, unless an exemption applies.",
+      "source": {"label": "Investor.gov: The Laws That Govern the Securities Industry", "url": "https://www.investor.gov/introduction-investing/investing-basics/role-sec/laws-govern-securities-industry"}
+    },
+    {
+      "id": "1.2-004", "topic": "1.2", "difficulty": "medium",
+      "question": "The Securities Exchange Act of 1934 mainly regulates:",
+      "choices": ["Trading in existing securities, exchanges and broker-dealers", "The registration and sale of new securities issues", "Federal income taxes on investment gains", "Insurance products such as annuities and life insurance"],
+      "answer": 0,
+      "explanation": "The 1934 Act created the SEC and gave it broad authority over the securities industry, including exchanges, SROs, broker-dealers and trading in existing securities.",
+      "source": {"label": "Investor.gov: The Laws That Govern the Securities Industry", "url": "https://www.investor.gov/introduction-investing/investing-basics/role-sec/laws-govern-securities-industry"}
+    },
+    {
+      "id": "1.2-005", "topic": "1.2", "difficulty": "medium",
+      "question": "Shares of a stock listed on the NYSE are traded over the counter, off the exchange. This trading takes place in the:",
+      "choices": ["Fourth market", "Third market", "Primary market", "Municipal market"],
+      "answer": 1,
+      "explanation": "The third market is the over-the-counter trading of exchange-listed securities.",
+      "source": {"label": "Wikipedia: Third market", "url": "https://en.wikipedia.org/wiki/Third_market"}
+    },
+    {
+      "id": "1.2-006", "topic": "1.2", "difficulty": "medium",
+      "question": "Two pension funds trade a large block of stock directly with each other, with no broker-dealer involved. This is the:",
+      "choices": ["Third market", "Fourth market", "Primary market", "Second market"],
+      "answer": 1,
+      "explanation": "The fourth market is direct trading of large blocks between institutions, without a broker-dealer in the middle.",
+      "source": {"label": "Wikipedia: Fourth market", "url": "https://en.wikipedia.org/wiki/Fourth_market"}
+    },
+    {
+      "id": "1.2-007", "topic": "1.2", "difficulty": "easy",
+      "question": "A market maker quotes a stock at $20.10 bid and $20.15 ask. What does a customer pay to buy from the market maker?",
+      "choices": ["$20.125", "$20.10", "$20.15", "$0.05"],
+      "answer": 2,
+      "explanation": "Customers buy at the ask, the market maker's selling price, and sell at the bid. The $0.05 difference is the spread.",
+      "source": {"label": "SEC: Spread", "url": "https://www.sec.gov/answers/spread.htm"}
+    },
+    {
+      "id": "1.2-008", "topic": "1.2", "difficulty": "easy",
+      "question": "A market maker quotes a stock at $35.40 bid and $35.50 ask. What does a customer receive when selling to the market maker?",
+      "choices": ["$35.40", "$35.50", "$35.45", "$0.10"],
+      "answer": 0,
+      "explanation": "Customers sell at the bid, the highest price the market maker will pay. They buy at the ask.",
+      "source": {"label": "SEC: Spread", "url": "https://www.sec.gov/answers/spread.htm"}
+    },
+    {
+      "id": "1.2-009", "topic": "1.2", "difficulty": "easy",
+      "question": "What is the spread?",
+      "choices": ["The difference between a stock's daily high and low", "The commission a broker charges", "The difference between the bid and the ask", "The fee an exchange charges to list a stock"],
+      "answer": 2,
+      "explanation": "The spread is the gap between the bid and the ask. Market makers make their money on it.",
+      "source": {"label": "SEC: Spread", "url": "https://www.sec.gov/answers/spread.htm"}
+    },
+    {
+      "id": "1.2-010", "topic": "1.2", "difficulty": "medium",
+      "question": "The over-the-counter (OTC) market is best described as:",
+      "choices": ["A market for new issues sold by companies to the public", "A dealer market where prices are negotiated between the parties", "An auction market where all orders meet on one trading floor", "A market run by the Federal Reserve for Treasury securities"],
+      "answer": 1,
+      "explanation": "In OTC markets, dealers post quotes and negotiate prices directly with the other party instead of trading through an exchange.",
+      "source": {"label": "IMF: Over-the-Counter Markets, What Are They?", "url": "https://www.imf.org/external/pubs/ft/fandd/2008/06/basics.htm"}
+    },
+    {
+      "id": "1.2-011", "topic": "1.2", "difficulty": "medium",
+      "question": "In the over-the-counter market, prices are usually set by:",
+      "choices": ["Dealers' quotes and negotiation between the parties", "The issuer, which sets a fixed price for its securities", "The SEC, which publishes official prices each morning", "A specialist running an auction on an exchange floor"],
+      "answer": 0,
+      "explanation": "OTC dealers convey bid and ask quotes and negotiate execution prices directly with the other side of the trade.",
+      "source": {"label": "IMF: Over-the-Counter Markets, What Are They?", "url": "https://www.imf.org/external/pubs/ft/fandd/2008/06/basics.htm"}
+    },
+    {
+      "id": "1.2-012", "topic": "1.2", "difficulty": "easy",
+      "question": "A company sells its shares to the public for the first time. This is:",
+      "choices": ["An initial public offering, in the primary market", "A follow-on offering, in the third market", "A private placement, in the fourth market", "A secondary offering, in the secondary market"],
+      "answer": 0,
+      "explanation": "An IPO is when a company first sells its shares to the public. The company sells new shares and gets the money, so it's a primary market transaction.",
+      "source": {"label": "Investor.gov: Initial Public Offering (IPO)", "url": "https://www.investor.gov/additional-resources/general-resources/glossary/initial-public-offering-ipo"}
+    },
+    {
+      "id": "1.2-013", "topic": "1.2", "difficulty": "medium",
+      "question": "All of these are secondary market transactions EXCEPT:",
+      "choices": ["A pension fund sells a block of stock directly to another institution", "A mutual fund buys listed shares on an exchange", "An investor sells Treasury notes she bought last year to a dealer", "A company sells newly issued shares in a follow-on offering"],
+      "answer": 3,
+      "explanation": "A company selling newly issued shares raises money in the primary market. The other trades move existing securities between investors.",
+      "source": {"label": "SEC Investor Bulletin: Investing in an IPO", "url": "https://www.sec.gov/files/ipo-investorbulletin.pdf"}
+    },
+    {
+      "id": "1.2-014", "topic": "1.2", "difficulty": "medium",
+      "question": "An alternative trading system (ATS), such as an electronic communication network, is best described as:",
+      "choices": ["A venue that matches orders but isn't registered as an exchange", "A self-regulatory organization that writes rules for dealers", "A clearing agency that settles trades after they're executed", "A government agency that sets trading hours for exchanges"],
+      "answer": 0,
+      "explanation": "An ATS brings buyers and sellers together much like an exchange, but it registers as a broker-dealer and follows Regulation ATS instead of registering as an exchange. ECNs, which automatically match orders, are one kind.",
+      "source": {"label": "SEC: ECNs and Alternative Trading Systems", "url": "https://www.sec.gov/divisions/marketreg/mrecn.shtml"}
+    },
+    {
+      "id": "1.2-015", "topic": "1.2", "difficulty": "easy",
+      "question": "After buying shares in an IPO, how can an investor usually turn them back into cash?",
+      "choices": ["Ask the company to buy them back at the IPO price", "Redeem them with the underwriter at any time", "Wait for the SEC to repurchase them", "Sell them to other investors in the secondary market"],
+      "answer": 3,
+      "explanation": "Once an IPO is done, the shares are resold among investors in the public market. That ability to sell is what gives investors liquidity.",
+      "source": {"label": "SEC Investor Bulletin: Investing in an IPO", "url": "https://www.sec.gov/files/ipo-investorbulletin.pdf"}
+    },
+    {
+      "id": "1.2-016", "topic": "1.2", "difficulty": "medium",
+      "question": "When a market maker sells a stock to a customer from its own inventory, it is acting in which capacity?",
+      "choices": ["Custodian", "Transfer agent", "Agent", "Principal"],
+      "answer": 3,
+      "explanation": "Trading for its own account makes the firm a principal (a dealer). A firm arranging a trade for a customer's account acts as an agent (a broker).",
+      "source": {"label": "15 U.S.C. § 78c (definitions: broker, dealer, transfer agent)", "url": "https://www.law.cornell.edu/uscode/text/15/78c"}
+    },
+    {
+      "id": "1.2-017", "topic": "1.2", "difficulty": "medium",
+      "question": "A broker-dealer acting as agent on a customer's trade is paid with a:",
+      "choices": ["Markup", "Markdown", "Sales load", "Commission"],
+      "answer": 3,
+      "explanation": "An agent earns a commission for handling the trade. Markups and markdowns are what a firm charges when it trades as principal.",
+      "source": {"label": "FINRA Rule 2121: Fair Prices and Commissions", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2121"}
+    },
+    {
+      "id": "1.2-018", "topic": "1.2", "difficulty": "medium",
+      "question": "A dealer buys bonds from a customer for its own account at a price below the prevailing market price. The difference is a:",
+      "choices": ["Spread fee", "Commission", "Markup", "Markdown"],
+      "answer": 3,
+      "explanation": "When a dealer buys from a customer, the amount below the prevailing market price is a markdown. When it sells to a customer, the amount above it is a markup.",
+      "source": {"label": "FINRA Rule 2121: Fair Prices and Commissions", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2121"}
+    },
+    {
+      "id": "1.2-019", "topic": "1.2", "difficulty": "easy",
+      "question": "What is a key feature of an exchange?",
+      "choices": ["Only government securities can be listed and traded", "Quotes are centralized so everyone sees the same prices", "The exchange guarantees investors against trading losses", "Every trade is negotiated privately between two dealers"],
+      "answer": 1,
+      "explanation": "An exchange centralizes the communication of bid and offer prices to all participants. OTC trading is negotiated directly between parties.",
+      "source": {"label": "IMF: Over-the-Counter Markets, What Are They?", "url": "https://www.imf.org/external/pubs/ft/fandd/2008/06/basics.htm"}
+    },
+    {
+      "id": "1.2-020", "topic": "1.2", "difficulty": "medium",
+      "question": "Investors keep trading a company's stock on an exchange after its IPO. How does this trading affect the company's cash?",
+      "choices": ["The company collects the spread between the bid and the ask", "Nothing directly; the money goes to the selling investors", "The company gets a small share of the proceeds of every trade", "The company must buy back any shares that investors sell"],
+      "answer": 1,
+      "explanation": "After the IPO, trading happens between investors in the secondary market, so the proceeds go to the sellers. The company raises money only when it sells new securities.",
+      "source": {"label": "Investor.gov: Updated Investor Bulletin: Regulation A", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-1"}
+    },
+    {
+      "id": "1.2-021", "topic": "1.2", "difficulty": "easy",
+      "question": "Which statement about the bid and the ask is TRUE?",
+      "choices": ["They are always equal", "The SEC sets the bid each day", "The bid is normally higher than the ask", "The ask is normally higher than the bid"],
+      "answer": 3,
+      "explanation": "The ask (offer) is almost always higher than the bid. The gap is the spread market makers earn.",
+      "source": {"label": "SEC: Spread", "url": "https://www.sec.gov/answers/spread.htm"}
+    },
+    {
+      "id": "1.2-022", "topic": "1.2", "difficulty": "hard",
+      "question": "Which trade is an example of the fourth market?",
+      "choices": ["A company sells newly issued shares to the public in an IPO", "A dealer buys NYSE-listed shares off the exchange for a customer", "An insurer buys a block directly from a pension fund, no broker-dealer", "A retail investor buys Nasdaq shares through an online broker"],
+      "answer": 2,
+      "explanation": "Fourth market trades are direct, institution-to-institution trades without a broker-dealer. A dealer trading listed shares off the exchange is the third market.",
+      "source": {"label": "Wikipedia: Fourth market", "url": "https://en.wikipedia.org/wiki/Fourth_market"}
+    },
+    {
+      "id": "1.2-023", "topic": "1.2", "difficulty": "medium",
+      "question": "A market maker quotes 50.00 bid and 50.25 ask. What is the spread?",
+      "choices": ["50.00", "100.25", "0.25", "50.25"],
+      "answer": 2,
+      "explanation": "The spread is the ask minus the bid: 50.25 minus 50.00 equals 0.25.",
+      "source": {"label": "SEC: Spread", "url": "https://www.sec.gov/answers/spread.htm"}
+    },
+    {
+      "id": "1.2-024", "topic": "1.2", "difficulty": "medium",
+      "question": "Which statement about exchanges and over-the-counter markets is accurate?",
+      "choices": ["OTC trades go through a central auction run by the SEC", "Exchanges trade only bonds, while OTC markets trade only listed stocks", "Exchanges negotiate prices privately; OTC quotes are public", "Exchanges centralize quotes; OTC trades are negotiated between parties"],
+      "answer": 3,
+      "explanation": "An exchange brings quotes together in one place. Over the counter, dealers quote and negotiate prices directly with the other party.",
+      "source": {"label": "IMF: Over-the-Counter Markets, What Are They?", "url": "https://www.imf.org/external/pubs/ft/fandd/2008/06/basics.htm"}
+    },
+    {
+      "id": "1.3-001", "topic": "1.3", "difficulty": "easy",
+      "question": "When the Fed buys Treasury securities in the open market, what usually happens?",
+      "choices": ["Federal tax rates go down", "Bank deposits lose FDIC insurance", "Money is drained from the banking system and rates tend to rise", "Money is added to the banking system and short-term rates tend to fall"],
+      "answer": 3,
+      "explanation": "Fed purchases add reserves to the banking system, which eases money and pushes short-term rates down. Fed sales do the opposite.",
+      "source": {"label": "Federal Reserve: Open Market Operations", "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"}
+    },
+    {
+      "id": "1.3-002", "topic": "1.3", "difficulty": "easy",
+      "question": "Which body sets the target range for the federal funds rate?",
+      "choices": ["The Federal Open Market Committee (FOMC)", "The Federal Deposit Insurance Corporation (FDIC)", "The Senate Banking Committee", "The Treasury Department"],
+      "answer": 0,
+      "explanation": "The FOMC, the Fed's monetary policy committee, sets the fed funds target range and directs open market operations.",
+      "source": {"label": "Federal Reserve: Open Market Operations", "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"}
+    },
+    {
+      "id": "1.3-003", "topic": "1.3", "difficulty": "easy",
+      "question": "The federal funds rate is the rate:",
+      "choices": ["Banks charge each other for overnight loans of reserve balances", "Banks pay customers on savings and money market accounts", "A Federal Reserve Bank charges banks borrowing at its discount window", "The Treasury pays investors on newly issued 10-year notes"],
+      "answer": 0,
+      "explanation": "Federal funds are balances held at Federal Reserve Banks that banks lend to each other overnight. The rate on those loans is the federal funds rate.",
+      "source": {"label": "FRED: Federal Funds Effective Rate", "url": "https://fred.stlouisfed.org/series/FEDFUNDS"}
+    },
+    {
+      "id": "1.3-004", "topic": "1.3", "difficulty": "medium",
+      "question": "The discount rate is:",
+      "choices": ["The rate banks charge each other on overnight loans of reserves", "The rate banks charge their most creditworthy business customers", "The rate a Federal Reserve Bank charges banks that borrow from it", "The discount investors receive on newly issued Treasury bills"],
+      "answer": 2,
+      "explanation": "The discount window lets banks borrow directly from a Federal Reserve Bank, and the discount rate is what it charges.",
+      "source": {"label": "Federal Reserve: The Discount Window", "url": "https://www.federalreserve.gov/monetarypolicy/discountrate.htm"}
+    },
+    {
+      "id": "1.3-005", "topic": "1.3", "difficulty": "medium",
+      "question": "If the Fed raised reserve requirements, what would be the likely effect?",
+      "choices": ["Banks would have less money to lend, tightening credit", "Banks would have more money to lend, easing credit", "Deposit insurance limits would rise to protect savers", "Interest rates would fall as money becomes more plentiful"],
+      "answer": 0,
+      "explanation": "Higher reserve requirements make banks hold back more of their deposits, so they lend less. The Fed cut the ratios to zero in March 2020, but the exam can still test how the tool works.",
+      "source": {"label": "Federal Reserve: Reserve Requirements", "url": "https://www.federalreserve.gov/monetarypolicy/reservereq.htm"}
+    },
+    {
+      "id": "1.3-006", "topic": "1.3", "difficulty": "easy",
+      "question": "In the United States, fiscal policy is set by:",
+      "choices": ["The SEC, through its rules on disclosure and trading", "The Federal Reserve, through interest rates and the money supply", "Congress and the President, through taxes and government spending", "The FOMC, through open market purchases and sales"],
+      "answer": 2,
+      "explanation": "Fiscal policy is government spending and taxation, which Congress and the President control. Monetary policy is the Fed's job.",
+      "source": {"label": "IMF: What Is Fiscal Policy?", "url": "https://www.imf.org/external/pubs/ft/fandd/2009/06/basics.htm"}
+    },
+    {
+      "id": "1.3-007", "topic": "1.3", "difficulty": "medium",
+      "question": "Which is an example of expansionary fiscal policy?",
+      "choices": ["Cutting taxes and increasing government spending", "The Fed lowering its target for the federal funds rate", "The Fed buying Treasury securities in the open market", "Raising income taxes and cutting government spending"],
+      "answer": 0,
+      "explanation": "Expansionary fiscal policy boosts demand through more government spending or lower taxes. Rate hikes and Fed sales are tight monetary policy.",
+      "source": {"label": "IMF: What Is Fiscal Policy?", "url": "https://www.imf.org/external/pubs/ft/fandd/2009/06/basics.htm"}
+    },
+    {
+      "id": "1.3-008", "topic": "1.3", "difficulty": "easy",
+      "question": "What is the order of the phases of the business cycle?",
+      "choices": ["Expansion, peak, contraction, trough", "Peak, expansion, trough, contraction", "Trough, peak, expansion, contraction", "Contraction, expansion, trough, peak"],
+      "answer": 0,
+      "explanation": "The economy expands to a peak, contracts to a trough, then expands again.",
+      "source": {"label": "NBER: Business Cycle Dating", "url": "https://www.nber.org/research/business-cycle-dating"}
+    },
+    {
+      "id": "1.3-009", "topic": "1.3", "difficulty": "medium",
+      "question": "Which of these is a leading economic indicator?",
+      "choices": ["Average duration of unemployment", "Change in the CPI for services", "Industrial production", "Building permits for new homes"],
+      "answer": 3,
+      "explanation": "Building permits are one of The Conference Board's leading indicators. Duration of unemployment and CPI for services lag, and industrial production is coincident.",
+      "source": {"label": "The Conference Board: US Leading Indicators", "url": "https://www.conference-board.org/topics/us-leading-indicators"}
+    },
+    {
+      "id": "1.3-010", "topic": "1.3", "difficulty": "medium",
+      "question": "Which of these is a lagging economic indicator?",
+      "choices": ["Stock prices (S&P 500)", "Average weekly hours in manufacturing", "Building permits", "Average duration of unemployment"],
+      "answer": 3,
+      "explanation": "Average duration of unemployment is in The Conference Board's lagging index. Stock prices, weekly manufacturing hours and building permits are leading indicators.",
+      "source": {"label": "The Conference Board: Lagging Economic Index components", "url": "https://www.conference-board.org/pdf_free/press/US%20LEI%20-%20Tech%20Notes%20AUGUST%202020.pdf"}
+    },
+    {
+      "id": "1.3-011", "topic": "1.3", "difficulty": "medium",
+      "question": "Which of these is a coincident economic indicator?",
+      "choices": ["Industrial production", "Building permits", "The average prime rate", "Consumer expectations for business conditions"],
+      "answer": 0,
+      "explanation": "Industrial production moves with the economy, so it's coincident. Building permits and consumer expectations lead, and the average prime rate lags.",
+      "source": {"label": "The Conference Board: US Leading Indicators", "url": "https://www.conference-board.org/topics/us-leading-indicators"}
+    },
+    {
+      "id": "1.3-012", "topic": "1.3", "difficulty": "easy",
+      "question": "The Consumer Price Index (CPI) measures:",
+      "choices": ["Changes in the prices consumers pay for a basket of goods and services", "The share of the labor force that is looking for work", "The total value of goods and services an economy produces", "The prices domestic producers receive for their goods at the wholesale level"],
+      "answer": 0,
+      "explanation": "The CPI, published by the Bureau of Labor Statistics, tracks consumer prices and is the most widely used inflation gauge.",
+      "source": {"label": "BLS: Consumer Price Index", "url": "https://www.bls.gov/cpi/"}
+    },
+    {
+      "id": "1.3-013", "topic": "1.3", "difficulty": "easy",
+      "question": "If market interest rates rise, what generally happens to the prices of existing fixed-rate bonds?",
+      "choices": ["They rise for short-term bonds only", "They rise", "They fall", "They stay the same"],
+      "answer": 2,
+      "explanation": "Interest rates and bond prices generally move in opposite directions. New bonds pay more, so older bonds with lower rates lose value.",
+      "source": {"label": "SEC Investor Bulletin: Interest Rate Risk", "url": "https://www.sec.gov/files/ib_interestraterisk.pdf"}
+    },
+    {
+      "id": "1.3-014", "topic": "1.3", "difficulty": "medium",
+      "question": "Which group of sectors is usually considered defensive?",
+      "choices": ["Autos, airlines, home building and steel", "Luxury goods, travel, restaurants and hotels", "Consumer staples, utilities and health care", "Casinos, hotels and entertainment"],
+      "answer": 2,
+      "explanation": "Defensive sectors sell things people need in any economy, so they tend to hold up better in slowdowns. The other groups are cyclical.",
+      "source": {"label": "Fidelity: The business cycle and its investing implications", "url": "https://www.fidelity.com/learning-center/trading-investing/markets-sectors"}
+    },
+    {
+      "id": "1.3-015", "topic": "1.3", "difficulty": "easy",
+      "question": "A cyclical company is one whose results:",
+      "choices": ["Are guaranteed by the government", "Depend only on interest rates", "Stay steady in any economy", "Rise and fall with the economy"],
+      "answer": 3,
+      "explanation": "Cyclical businesses, such as autos and travel, do well in expansions and suffer in downturns. Defensive businesses are steadier.",
+      "source": {"label": "Britannica Money: Defensive and cyclical stocks", "url": "https://www.britannica.com/money/cyclical-stocks-defensive-investing"}
+    },
+    {
+      "id": "1.3-016", "topic": "1.3", "difficulty": "hard",
+      "question": "When short-term Treasury yields rise above long-term yields, the yield curve is:",
+      "choices": ["Inverted, which has historically signaled higher recession risk", "Flat, which means short and long rates are both zero", "Steep, which has historically signaled falling inflation", "Normal, which has historically signaled strong growth ahead"],
+      "answer": 0,
+      "explanation": "A normal yield curve slopes upward. An inverted curve, with short rates above long rates, has been used to estimate the chance of a recession about a year ahead.",
+      "source": {"label": "New York Fed: The Yield Curve as a Leading Indicator", "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq"}
+    },
+    {
+      "id": "1.3-017", "topic": "1.3", "difficulty": "medium",
+      "question": "How does a weaker U.S. dollar generally affect U.S. exporters?",
+      "choices": ["It helps them, because U.S. goods become cheaper for foreign buyers", "It has no effect on them", "It affects only importers of oil", "It hurts them, because U.S. goods become more expensive abroad"],
+      "answer": 0,
+      "explanation": "A weaker dollar makes U.S. goods relatively cheaper abroad, which helps exporters, and makes imports more expensive at home.",
+      "source": {"label": "St. Louis Fed: Is a Strong Dollar Better than a Weak Dollar?", "url": "https://www.stlouisfed.org/publications/page-one-economics/2015/03/01/is-a-strong-dollar-better-than-a-weak-dollar"}
+    },
+    {
+      "id": "1.3-018", "topic": "1.3", "difficulty": "medium",
+      "question": "Gross domestic product (GDP) measures:",
+      "choices": ["The value of output produced by a country's residents anywhere in the world", "The average change in prices consumers pay for goods and services", "The total amount of money circulating in the economy", "The value of final goods and services produced within a country's borders"],
+      "answer": 3,
+      "explanation": "GDP counts output produced inside a country's borders. GNP counts the output of a country's residents wherever they produce it.",
+      "source": {"label": "IMF: Gross Domestic Product, An Economy's All", "url": "https://www.imf.org/external/pubs/ft/fandd/basics/14_gdp.htm"}
+    },
+    {
+      "id": "1.3-019", "topic": "1.3", "difficulty": "hard",
+      "question": "A German-owned factory in the United States makes cars. Its output counts toward:",
+      "choices": ["German GDP and U.S. GNP", "German GDP only", "U.S. GDP and German GNP", "Neither country's GDP or GNP"],
+      "answer": 2,
+      "explanation": "GDP depends on where output is produced, here the U.S. GNP depends on whose residents produce it, here Germany's.",
+      "source": {"label": "IMF: Gross Domestic Product, An Economy's All", "url": "https://www.imf.org/external/pubs/ft/fandd/basics/14_gdp.htm"}
+    },
+    {
+      "id": "1.3-020", "topic": "1.3", "difficulty": "medium",
+      "question": "A U.S. trade deficit means:",
+      "choices": ["The U.S. exports more than it imports", "The U.S. imports more goods and services than it exports", "The federal government spends more than it collects in taxes", "U.S. interest rates are below foreign rates"],
+      "answer": 1,
+      "explanation": "A trade deficit means imports exceed exports. It's part of the current account in the balance of payments. A government spending more than it collects runs a budget deficit.",
+      "source": {"label": "BEA: International Transactions", "url": "https://www.bea.gov/data/intl-trade-investment/international-transactions"}
+    },
+    {
+      "id": "1.3-021", "topic": "1.3", "difficulty": "medium",
+      "question": "Monetarists believe economic activity is driven mainly by:",
+      "choices": ["Exchange rates", "Government spending", "The money supply", "Tax policy"],
+      "answer": 2,
+      "explanation": "Monetarism, associated with Milton Friedman, holds that the money supply is the chief driver of economic activity. Keynesians focus on demand and government spending.",
+      "source": {"label": "IMF: What Is Monetarism?", "url": "https://www.imf.org/external/pubs/ft/fandd/2014/03/basics.htm"}
+    },
+    {
+      "id": "1.3-022", "topic": "1.3", "difficulty": "medium",
+      "question": "Keynesian economics holds that:",
+      "choices": ["Government budgets should be balanced every single year", "Markets return to full employment quickly without government help", "Changes in the money supply are the main driver of the economy", "Government spending and taxes can be used to steady the economy"],
+      "answer": 3,
+      "explanation": "Keynesians argue that government spending and taxes should be used to moderate the booms and busts of the business cycle.",
+      "source": {"label": "IMF: What Is Keynesian Economics?", "url": "https://www.imf.org/external/pubs/ft/fandd/2014/09/basics.htm"}
+    },
+    {
+      "id": "1.3-023", "topic": "1.3", "difficulty": "medium",
+      "question": "Stagflation is:",
+      "choices": ["Rising inflation combined with slow growth and higher unemployment", "Fast growth combined with low unemployment and low inflation", "Rising inflation combined with fast growth and full employment", "Falling prices combined with slow growth and rising unemployment"],
+      "answer": 0,
+      "explanation": "Stagflation pairs inflation with economic stagnation. It's hard to fight, because raising rates to curb inflation can push unemployment higher.",
+      "source": {"label": "Cleveland Fed: What Is Stagflation?", "url": "https://www.clevelandfed.org/collections/articles-and-insights/2026/20260501-what-is-stagflation"}
+    },
+    {
+      "id": "1.3-024", "topic": "1.3", "difficulty": "easy",
+      "question": "A company's balance sheet shows its:",
+      "choices": ["Cash coming in and going out over a period", "Assets, liabilities and shareholders' equity", "Revenue, expenses and net income for a period", "Stock price history and dividend payment dates"],
+      "answer": 1,
+      "explanation": "The balance sheet lists assets, liabilities and shareholders' equity. Revenue and expenses over a period are on the income statement.",
+      "source": {"label": "SEC: Beginners' Guide to Financial Statements", "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"}
+    },
+    {
+      "id": "1.4-001", "topic": "1.4", "difficulty": "easy",
+      "question": "In a firm commitment underwriting, who bears the risk of unsold securities?",
+      "choices": ["The underwriter", "The issuer", "The first investors to buy", "The SEC"],
+      "answer": 0,
+      "explanation": "In a firm commitment, the underwriter buys the whole issue outright from the issuer and resells it, so anything it can't sell is its problem.",
+      "source": {"label": "Fidelity: IPO Glossary", "url": "https://www.fidelity.com/glossary/ipos"}
+    },
+    {
+      "id": "1.4-002", "topic": "1.4", "difficulty": "easy",
+      "question": "In a best efforts underwriting, the underwriter:",
+      "choices": ["Buys the entire issue from the issuer and resells it to investors", "Guarantees the issuer a minimum amount of money raised", "Acts as agent and sells what it can, without buying the issue", "Buys whatever shares are left unsold at the end of the offering"],
+      "answer": 2,
+      "explanation": "Best efforts underwriters act as agents and do their best to sell the issue. Whatever they can't sell stays with the issuer.",
+      "source": {"label": "Fidelity: IPO Glossary", "url": "https://www.fidelity.com/glossary/ipos"}
+    },
+    {
+      "id": "1.4-003", "topic": "1.4", "difficulty": "medium",
+      "question": "In an all-or-none offering, what happens if the entire issue isn't sold?",
+      "choices": ["The offering stays open until every share is sold", "The offering is cancelled and investors' money is returned", "The issuer keeps the money raised so far and ends the sale", "The underwriter must buy the unsold shares itself"],
+      "answer": 1,
+      "explanation": "An all-or-none offering depends on selling the whole issue. Investors' payments are held, for example in escrow, and returned if that doesn't happen.",
+      "source": {"label": "17 CFR § 240.15c2-4 (all-or-none and contingent offerings)", "url": "https://www.law.cornell.edu/cfr/text/17/240.15c2-4"}
+    },
+    {
+      "id": "1.4-004", "topic": "1.4", "difficulty": "medium",
+      "question": "A mini-max offering:",
+      "choices": ["Must sell the entire issue or the offering is cancelled", "Lets the underwriter buy any unsold shares at a minimum price", "Must sell a set minimum to close, and can sell up to a set maximum", "Is a firm commitment with a minimum price per share"],
+      "answer": 2,
+      "explanation": "A mini-max is a best efforts offering that closes only if a minimum amount sells, with sales capped at a maximum. Investor money is held until the minimum is reached.",
+      "source": {"label": "17 CFR § 240.15c2-4 (all-or-none and contingent offerings)", "url": "https://www.law.cornell.edu/cfr/text/17/240.15c2-4"}
+    },
+    {
+      "id": "1.4-005", "topic": "1.4", "difficulty": "medium",
+      "question": "After a registration statement is filed, when does it generally become effective?",
+      "choices": ["20 days after filing", "When the SEC approves the securities", "10 days after filing", "30 days after filing"],
+      "answer": 0,
+      "explanation": "Under the Securities Act of 1933, a registration statement generally becomes effective on the 20th day after filing. The SEC can accelerate it, and amendments restart the clock.",
+      "source": {"label": "15 U.S.C. § 77h (when registration takes effect)", "url": "https://www.law.cornell.edu/uscode/text/15/77h"}
+    },
+    {
+      "id": "1.4-006", "topic": "1.4", "difficulty": "medium",
+      "question": "During the cooling-off period, a registered representative may:",
+      "choices": ["Sell the securities at the expected price", "Guarantee a customer an allocation", "Take indications of interest from customers", "Accept binding orders"],
+      "answer": 2,
+      "explanation": "Before the effective date, no sales or binding orders are allowed. Reps can gather indications of interest, which involve no obligation or commitment.",
+      "source": {"label": "17 CFR § 230.134 (indications of interest)", "url": "https://www.law.cornell.edu/cfr/text/17/230.134"}
+    },
+    {
+      "id": "1.4-007", "topic": "1.4", "difficulty": "easy",
+      "question": "What is a red herring?",
+      "choices": ["The final prospectus delivered with the confirmation", "A preliminary prospectus without the final price", "A misleading ad that the SEC has ordered withdrawn", "A notice that an offering has been cancelled"],
+      "answer": 1,
+      "explanation": "The preliminary prospectus, nicknamed the red herring, goes out during the waiting period with an estimated price range but not the final price.",
+      "source": {"label": "Cornell LII: Preliminary prospectus", "url": "https://www.law.cornell.edu/wex/preliminary_prospectus"}
+    },
+    {
+      "id": "1.4-008", "topic": "1.4", "difficulty": "medium",
+      "question": "Which statement about the SEC's role in a registered offering is TRUE?",
+      "choices": ["The SEC guarantees that the prospectus is complete and accurate", "The SEC approves only securities it judges to be sound investments", "The SEC doesn't approve the securities or vouch for the prospectus", "The SEC sets the offering price with the lead underwriter"],
+      "answer": 2,
+      "explanation": "Every prospectus must state that neither the SEC nor any state regulator has approved or disapproved the securities or passed on the accuracy of the prospectus.",
+      "source": {"label": "17 CFR § 229.501 (prospectus cover legend)", "url": "https://www.law.cornell.edu/cfr/text/17/229.501"}
+    },
+    {
+      "id": "1.4-009", "topic": "1.4", "difficulty": "medium",
+      "question": "Shelf registration lets an issuer:",
+      "choices": ["Sell its securities only to qualified institutional buyers", "Register now and sell portions over time, generally within three years", "Skip SEC registration for three years if it has sold securities before", "Sell without giving investors any prospectus for three years"],
+      "answer": 1,
+      "explanation": "Under Rule 415, an issuer can register securities and sell them off the shelf over time, generally within three years.",
+      "source": {"label": "17 CFR § 230.415 (shelf registration)", "url": "https://www.law.cornell.edu/cfr/text/17/230.415"}
+    },
+    {
+      "id": "1.4-010", "topic": "1.4", "difficulty": "easy",
+      "question": "Which of these is an exempt security under the Securities Act of 1933?",
+      "choices": ["A municipal bond", "Corporate bonds offered to the public", "Shares in a follow-on stock offering", "Shares in a corporate IPO"],
+      "answer": 0,
+      "explanation": "Securities issued by states and their political subdivisions, such as municipal bonds, are exempt from 1933 Act registration.",
+      "source": {"label": "15 U.S.C. § 77c (exempted securities)", "url": "https://www.law.cornell.edu/uscode/text/15/77c"}
+    },
+    {
+      "id": "1.4-011", "topic": "1.4", "difficulty": "medium",
+      "question": "Commercial paper is exempt from SEC registration if its maturity is no longer than:",
+      "choices": ["90 days (three months)", "270 days (nine months)", "365 days (one year)", "180 days (six months)"],
+      "answer": 1,
+      "explanation": "The 1933 Act exempts short-term notes from current transactions with a maturity at issuance of no more than nine months, usually stated as 270 days.",
+      "source": {"label": "15 U.S.C. § 77c (exempted securities)", "url": "https://www.law.cornell.edu/uscode/text/15/77c"}
+    },
+    {
+      "id": "1.4-012", "topic": "1.4", "difficulty": "medium",
+      "question": "Instead of a prospectus, a municipal bond offering uses a disclosure document called:",
+      "choices": ["A registration statement", "An official statement", "A red herring", "A trust indenture"],
+      "answer": 1,
+      "explanation": "Municipal offerings are disclosed in an official statement. SEC Rule 15c2-12 requires underwriters to obtain and review it.",
+      "source": {"label": "17 CFR § 240.15c2-12 (municipal official statements)", "url": "https://www.law.cornell.edu/cfr/text/17/240.15c2-12"}
+    },
+    {
+      "id": "1.4-013", "topic": "1.4", "difficulty": "medium",
+      "question": "A Regulation D private placement is sold mainly to:",
+      "choices": ["Accredited investors", "Only the issuer's employees", "Only foreign investors", "Anyone who sees a newspaper ad, accredited or not"],
+      "answer": 0,
+      "explanation": "Reg D lets issuers raise money without SEC registration, selling mainly to accredited investors.",
+      "source": {"label": "17 CFR § 230.501 (accredited investor)", "url": "https://www.law.cornell.edu/cfr/text/17/230.501"}
+    },
+    {
+      "id": "1.4-014", "topic": "1.4", "difficulty": "medium",
+      "question": "Under Regulation D, an individual qualifies as an accredited investor on net worth if it is over what amount, not counting their primary residence?",
+      "choices": ["$500,000", "$2 million", "$250,000", "$1 million"],
+      "answer": 3,
+      "explanation": "An individual with net worth over $1 million, alone or with a spouse or spousal equivalent and excluding the primary residence, is an accredited investor.",
+      "source": {"label": "17 CFR § 230.501 (accredited investor)", "url": "https://www.law.cornell.edu/cfr/text/17/230.501"}
+    },
+    {
+      "id": "1.4-015", "topic": "1.4", "difficulty": "medium",
+      "question": "Which income level qualifies an individual as an accredited investor?",
+      "choices": ["Over $200,000 in the most recent year only ($300,000 with a spouse)", "Over $100,000 in each of the last two years ($200,000 with a spouse), expecting the same this year", "Over $500,000 in each of the last three years ($750,000 with a spouse), expecting the same this year", "Over $200,000 in each of the last two years ($300,000 with a spouse), expecting the same this year"],
+      "answer": 3,
+      "explanation": "The income test is over $200,000 individually, or $300,000 jointly with a spouse or spousal equivalent, in each of the last two years, with a reasonable expectation of the same this year.",
+      "source": {"label": "17 CFR § 230.501 (accredited investor)", "url": "https://www.law.cornell.edu/cfr/text/17/230.501"}
+    },
+    {
+      "id": "1.4-016", "topic": "1.4", "difficulty": "hard",
+      "question": "Rule 144A allows resales of restricted securities to:",
+      "choices": ["Any retail investor after 30 days", "Company officers and directors", "Qualified institutional buyers (QIBs)", "Accredited individual investors"],
+      "answer": 2,
+      "explanation": "Rule 144A creates a resale market among qualified institutional buyers, generally institutions that own and invest at least $100 million in securities.",
+      "source": {"label": "17 CFR § 230.144A (qualified institutional buyers)", "url": "https://www.law.cornell.edu/cfr/text/17/230.144A"}
+    },
+    {
+      "id": "1.4-017", "topic": "1.4", "difficulty": "hard",
+      "question": "Under Regulation A, how much can an issuer raise in 12 months in a Tier 2 offering?",
+      "choices": ["There is no limit", "Up to $20 million", "Up to $75 million", "Up to $5 million"],
+      "answer": 2,
+      "explanation": "Regulation A caps Tier 1 offerings at $20 million and Tier 2 offerings at $75 million in a 12-month period.",
+      "source": {"label": "17 CFR § 230.251 (Regulation A)", "url": "https://www.law.cornell.edu/cfr/text/17/230.251"}
+    },
+    {
+      "id": "1.4-018", "topic": "1.4", "difficulty": "medium",
+      "question": "In a secondary offering, who receives the money from the sale?",
+      "choices": ["The company that originally issued the shares", "The underwriters, as payment for their services", "The company's employee stock plan", "The existing holders selling their shares"],
+      "answer": 3,
+      "explanation": "A secondary offering sells previously issued shares held by large investors, so the proceeds go to them, not to the company.",
+      "source": {"label": "Fidelity: IPO Glossary", "url": "https://www.fidelity.com/glossary/ipos"}
+    },
+    {
+      "id": "1.4-019", "topic": "1.4", "difficulty": "easy",
+      "question": "An initial public offering (IPO) is:",
+      "choices": ["A company buying back its own shares from the public", "A private sale of new shares to a few institutions", "A company's first sale of its shares to the public", "Any sale of a company's stock between two investors"],
+      "answer": 2,
+      "explanation": "An IPO generally refers to when a company first sells its shares to the public.",
+      "source": {"label": "Investor.gov: Initial Public Offering (IPO)", "url": "https://www.investor.gov/additional-resources/general-resources/glossary/initial-public-offering-ipo"}
+    },
+    {
+      "id": "1.4-020", "topic": "1.4", "difficulty": "medium",
+      "question": "An underwriting syndicate is:",
+      "choices": ["A group of issuers that share the costs of an offering", "An SEC committee that reviews registration statements", "A group of underwriters that distributes a new issue", "A group of investors that buys the whole issue for itself"],
+      "answer": 2,
+      "explanation": "Large deals are sold by a syndicate of underwriters led by a syndicate manager. A selling group of other broker-dealers may also help distribute the securities.",
+      "source": {"label": "Fidelity: IPO Glossary", "url": "https://www.fidelity.com/glossary/ipos"}
+    },
+    {
+      "id": "1.4-021", "topic": "1.4", "difficulty": "easy",
+      "question": "Blue-sky laws are:",
+      "choices": ["FINRA rules that limit how firms can advertise", "SEC rules that cap the fees underwriters may charge", "Federal rules that govern trading on stock exchanges", "State securities laws that protect investors"],
+      "answer": 3,
+      "explanation": "In addition to the federal securities laws, every state has its own securities laws, known as blue-sky laws.",
+      "source": {"label": "Investor.gov: Blue sky laws", "url": "https://www.investor.gov/additional-resources/general-resources/glossary/blue-sky-laws"}
+    },
+    {
+      "id": "1.4-022", "topic": "1.4", "difficulty": "medium",
+      "question": "In an offering, due diligence refers to:",
+      "choices": ["The underwriter's final allocation of shares to investors", "The issuer's promise to file reports after the offering", "The SEC's review and approval of the offering's merits", "A reasonable investigation of the issuer and its disclosures"],
+      "answer": 3,
+      "explanation": "Underwriters and others preparing the disclosure document conduct due diligence, a reasonable investigation, to support its accuracy.",
+      "source": {"label": "Fidelity: IPO Glossary", "url": "https://www.fidelity.com/glossary/ipos"}
+    },
+    {
+      "id": "1.4-023", "topic": "1.4", "difficulty": "medium",
+      "question": "A tombstone announcement for a securities offering:",
+      "choices": ["Announces that the issuer has gone bankrupt", "Contains the full prospectus and the final price", "Guarantees investors an allocation of the shares", "Gives limited basic facts and isn't a prospectus"],
+      "answer": 3,
+      "explanation": "Tombstones are brief notices of an offering. SEC Rule 134 lets them carry limited information without being treated as a prospectus.",
+      "source": {"label": "17 CFR § 230.134 (tombstone and other limited notices)", "url": "https://www.law.cornell.edu/cfr/text/17/230.134"}
+    },
+    {
+      "id": "1.4-024", "topic": "1.4", "difficulty": "hard",
+      "question": "Which of these offerings generally does NOT need to be registered with the SEC under the 1933 Act?",
+      "choices": ["A Regulation D private placement", "A company's IPO on Nasdaq", "A follow-on stock offering by a listed company", "A public offering of corporate bonds"],
+      "answer": 0,
+      "explanation": "Private offerings such as Reg D placements are exempt transactions, so they don't need SEC registration. Public offerings of corporate stock and bonds must register.",
+      "source": {"label": "Investor.gov: The Laws That Govern the Securities Industry", "url": "https://www.investor.gov/introduction-investing/investing-basics/role-sec/laws-govern-securities-industry"}
+    }
+  ]
+}

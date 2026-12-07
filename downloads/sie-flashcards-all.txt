@@ -1,0 +1,73 @@
+#separator:tab
+#html:false
+#tags column:3
+Which law created the SEC?	The Securities Exchange Act of 1934.	SIE::S1::1.1
+What is the SEC's three-part mission?	Protect investors; maintain fair, orderly and efficient markets; facilitate capital formation.	SIE::S1::1.1
+Is FINRA part of the government?	No. It's a private, not-for-profit self-regulatory organization (SRO) for broker-dealers, overseen by the SEC.	SIE::S1::1.1
+MSRB: what does it do, and what doesn't it do?	Writes rules for firms in the municipal securities market and for municipal advisors. It doesn't enforce them; FINRA, the SEC and bank regulators do.	SIE::S1::1.1
+SIPC coverage limit	Up to $500,000 per customer, including up to $250,000 in cash, when a member broker-dealer fails.	SIE::S1::1.1
+What doesn't SIPC cover?	Market losses (a drop in value) and bad investment advice. It only replaces missing customer assets at a failed member firm.	SIE::S1::1.1
+FDIC coverage limit	$250,000 per depositor, per insured bank, per ownership category. Deposits only: not stocks, bonds, mutual funds or annuities.	SIE::S1::1.1
+What is NASAA?	The association of state and provincial securities regulators. It isn't itself a regulator.	SIE::S1::1.1
+Who writes Regulation T?	The Federal Reserve Board. Reg T limits the credit broker-dealers can extend to customers to buy securities.	SIE::S1::1.1
+Broker vs. dealer	Broker: acts as agent for a customer and earns a commission. Dealer: trades from its own account as principal and earns a markup or markdown.	SIE::S1::1.1
+Transfer agent	Keeps the record of who owns an issuer's securities and handles transfers of ownership.	SIE::S1::1.1
+Custodian	Holds assets for safekeeping, such as the bank that holds a mutual fund's securities.	SIE::S1::1.1
+OCC (Options Clearing Corporation)	Clears and settles listed options as the central counterparty.	SIE::S1::1.1
+DTCC	Post-trade infrastructure: clears and settles securities trades after they're executed.	SIE::S1::1.1
+Where does an investment adviser register?	Generally with the SEC if it manages $100 million or more; with its state if it's smaller.	SIE::S1::1.1
+Who prosecutes criminal securities fraud?	The Justice Department. The SEC brings civil cases and can send evidence to the Attorney General.	SIE::S1::1.1
+Institutional vs. retail investor	Institutional: organizations such as banks, insurance companies, registered funds and large employer retirement plans. Retail: individuals investing their own money.	SIE::S1::1.1
+Primary vs. secondary market	Primary: an issuer sells new securities and gets the money (for example, an IPO). Secondary: investors trade existing securities with each other; the issuer gets nothing.	SIE::S1::1.2
+1933 Act vs. 1934 Act	1933 Act: registration and disclosure for new offerings. 1934 Act: created the SEC and regulates trading, exchanges and broker-dealers.	SIE::S1::1.2
+Third market	Exchange-listed securities traded over the counter, off the exchange.	SIE::S1::1.2
+Fourth market	Institutions trading large blocks directly with each other, with no broker-dealer.	SIE::S1::1.2
+Bid	The highest price a market maker will pay for a security.	SIE::S1::1.2
+Ask (offer)	The lowest price a market maker will sell a security for. Almost always higher than the bid.	SIE::S1::1.2
+Spread	Ask minus bid. Market makers make their money on it.	SIE::S1::1.2
+A customer buys at the ___ and sells at the ___.	Buys at the ask (the higher price); sells at the bid (the lower price).	SIE::S1::1.2
+Exchange vs. over the counter (OTC)	Exchange: centralizes bids and offers so everyone sees the same quotes. OTC: trades are negotiated directly between the parties, usually through dealers.	SIE::S1::1.2
+Alternative trading system (ATS)	Brings buyers and sellers of securities together like an exchange, but registers as a broker-dealer and follows Regulation ATS instead of registering as an exchange.	SIE::S1::1.2
+Electronic communication network (ECN)	A type of ATS: an electronic system that automatically matches buy and sell orders at set prices.	SIE::S1::1.2
+Agent vs. principal: how the firm gets paid	Agent: a commission. Principal: a markup when selling to a customer, a markdown when buying from one.	SIE::S1::1.2
+What does the secondary market give investors?	Liquidity: a way to sell what they own.	SIE::S1::1.2
+FOMC	The Fed's policy committee. Sets the target range for the federal funds rate and directs open market operations.	SIE::S1::1.3
+Federal funds rate	The rate banks charge each other for overnight loans of their reserve balances.	SIE::S1::1.3
+Discount rate	The rate a Federal Reserve Bank charges banks that borrow at its discount window.	SIE::S1::1.3
+The Fed buys securities vs. sells securities	Buying adds money to the banking system (easier money, lower short-term rates). Selling drains it (tighter money).	SIE::S1::1.3
+Raising reserve requirements	Tightens credit: banks must hold back more of their deposits, so they lend less. (The Fed cut the ratios to 0% in March 2020.)	SIE::S1::1.3
+Monetary vs. fiscal policy	Monetary: the Fed (interest rates, money in the banking system). Fiscal: Congress and the President (government spending and taxes).	SIE::S1::1.3
+Business cycle order	Expansion, peak, contraction, trough.	SIE::S1::1.3
+Recession	NBER: a significant decline in economic activity spread across the economy, lasting more than a few months. Rule of thumb: two straight quarters of falling GDP.	SIE::S1::1.3
+Leading indicators (examples)	Building permits, stock prices (S&P 500), average weekly manufacturing hours, initial jobless claims, new orders, consumer expectations.	SIE::S1::1.3
+Coincident indicators (examples)	Payroll employment, personal income less transfer payments, industrial production, manufacturing and trade sales.	SIE::S1::1.3
+Lagging indicators (examples)	Average duration of unemployment, average prime rate, CPI for services, business loans outstanding, inventories-to-sales ratio.	SIE::S1::1.3
+CPI	Consumer Price Index: the average change over time in prices urban consumers pay for a basket of goods and services. The most common inflation gauge.	SIE::S1::1.3
+Interest rates rise. What happens to existing bond prices?	They fall. Rates and bond prices move in opposite directions.	SIE::S1::1.3
+Inverted yield curve	Short-term yields above long-term yields. Historically a sign of higher recession risk.	SIE::S1::1.3
+Defensive vs. cyclical sectors	Defensive: consumer staples, utilities, health care (steadier in slowdowns). Cyclical: autos, travel, other discretionary spending (rise and fall with the economy).	SIE::S1::1.3
+Weaker dollar: who benefits?	U.S. exporters: their goods get cheaper for foreign buyers. Imports get more expensive.	SIE::S1::1.3
+GDP vs. GNP	GDP: output produced within a country's borders. GNP: output of a country's residents, wherever it's produced.	SIE::S1::1.3
+Stagflation	Inflation combined with slow growth and higher unemployment.	SIE::S1::1.3
+Keynesian vs. monetarist	Keynesian: government intervention, such as fiscal stimulus, can stabilize the economy. Monetarist: the money supply is the main driver (Milton Friedman).	SIE::S1::1.3
+Balance sheet vs. income statement	Balance sheet: assets, liabilities and shareholders' equity. Income statement: revenue, expenses and profit over a period.	SIE::S1::1.3
+Firm commitment underwriting	The underwriter buys the whole issue from the issuer and resells it. The underwriter is stuck with anything unsold.	SIE::S1::1.4
+Best efforts underwriting	The underwriter acts as agent and sells what it can. The issuer keeps the risk of unsold securities.	SIE::S1::1.4
+All-or-none offering	Cancelled unless the whole issue sells. Investors' money is held until then and returned if it fails.	SIE::S1::1.4
+Mini-max offering	Closes only if a minimum amount sells; sales can go up to a set maximum.	SIE::S1::1.4
+Cooling-off (waiting) period	The time between filing and the effective date, generally 20 days. No sales and no binding orders.	SIE::S1::1.4
+Indication of interest	A customer's non-binding interest in a new issue, taken during the cooling-off period. Not an order.	SIE::S1::1.4
+Red herring	The preliminary prospectus. Shows a price range, not the final price.	SIE::S1::1.4
+Tombstone	A brief announcement of an offering with limited facts. Not a prospectus.	SIE::S1::1.4
+Does the SEC approve securities?	No. Every prospectus must say the SEC hasn't approved or disapproved the securities or judged the prospectus accurate.	SIE::S1::1.4
+Shelf registration (Rule 415)	Register now, sell in portions over time, generally within three years.	SIE::S1::1.4
+Exempt securities (examples)	U.S. government and agency securities, municipal securities, bank securities, commercial paper maturing in 270 days or less.	SIE::S1::1.4
+Official statement	The disclosure document for a municipal securities offering, used instead of a prospectus.	SIE::S1::1.4
+Accredited investor (individual)	Income over $200,000 ($300,000 with a spouse) in each of the last two years, expecting the same this year; or net worth over $1 million, not counting the primary residence.	SIE::S1::1.4
+Rule 506(b): non-accredited buyers	Up to 35 non-accredited buyers, each financially sophisticated.	SIE::S1::1.4
+Rule 144A	Resales of restricted securities to qualified institutional buyers (QIBs), generally institutions with at least $100 million invested in securities.	SIE::S1::1.4
+Regulation A limits	Up to $20 million (Tier 1) or $75 million (Tier 2) in 12 months.	SIE::S1::1.4
+Secondary offering vs. follow-on offering	Secondary: existing holders sell their shares, and the money goes to them. Follow-on: the company issues new shares and gets the money.	SIE::S1::1.4
+Blue-sky laws	State securities laws. Exchange-listed securities are exempt from state registration under federal law, but states can still go after fraud.	SIE::S1::1.4
+Due diligence	A reasonable investigation of the issuer by the people preparing the offering's disclosure.	SIE::S1::1.4
+Underwriting syndicate vs. selling group	Syndicate: underwriters that help the lead manager distribute a new issue. Selling group: other broker-dealers that help sell it.	SIE::S1::1.4

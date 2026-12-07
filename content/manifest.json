@@ -1,0 +1,279 @@
+{
+  "version": "0f2e3c97e38c",
+  "repo": "https://github.com/Bekefeller/sie-study-kit",
+  "exam": {
+    "scored": 75,
+    "unscored": 5,
+    "minutes": 105,
+    "passing": 70,
+    "source": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie"
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "Knowledge of Capital Markets",
+      "examQuestions": 12,
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Regulators and market participants",
+          "outline": "1.1",
+          "lesson": "content/lessons/1.1.md",
+          "questions": 24,
+          "cards": 17
+        },
+        {
+          "id": "1.2",
+          "title": "Market structure",
+          "outline": "1.2",
+          "lesson": "content/lessons/1.2.md",
+          "questions": 24,
+          "cards": 13
+        },
+        {
+          "id": "1.3",
+          "title": "Economic factors",
+          "outline": "1.3",
+          "lesson": "content/lessons/1.3.md",
+          "questions": 24,
+          "cards": 20
+        },
+        {
+          "id": "1.4",
+          "title": "Offerings",
+          "outline": "1.4",
+          "lesson": "content/lessons/1.4.md",
+          "questions": 24,
+          "cards": 20
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Understanding Products and Their Risks",
+      "examQuestions": 33,
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Equity securities",
+          "outline": "2.1.1",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.2",
+          "title": "Debt instruments",
+          "outline": "2.1.2",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.3",
+          "title": "Options",
+          "outline": "2.1.3",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.4",
+          "title": "Investment companies and variable contracts",
+          "outline": "2.1.4",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.5",
+          "title": "Municipal fund securities",
+          "outline": "2.1.5",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.6",
+          "title": "Direct participation programs",
+          "outline": "2.1.6",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.7",
+          "title": "REITs",
+          "outline": "2.1.7",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.8",
+          "title": "Hedge funds",
+          "outline": "2.1.8",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.9",
+          "title": "Exchange-traded products",
+          "outline": "2.1.9",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "2.10",
+          "title": "Investment risks",
+          "outline": "2.2",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Understanding Trading, Customer Accounts and Prohibited Activities",
+      "examQuestions": 23,
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Orders and strategies",
+          "outline": "3.1.1",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.2",
+          "title": "Investment returns",
+          "outline": "3.1.2",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.3",
+          "title": "Settlement and corporate actions",
+          "outline": "3.1.3-3.1.4",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.4",
+          "title": "Account types",
+          "outline": "3.2.1",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.5",
+          "title": "Account registrations and retirement accounts",
+          "outline": "3.2.2",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.6",
+          "title": "Anti-money laundering",
+          "outline": "3.2.3",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.7",
+          "title": "Books, records and privacy",
+          "outline": "3.2.4",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.8",
+          "title": "Communications and suitability",
+          "outline": "3.2.5",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.9",
+          "title": "Market manipulation",
+          "outline": "3.3.1",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.10",
+          "title": "Insider trading",
+          "outline": "3.3.2",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "3.11",
+          "title": "Other prohibited activities",
+          "outline": "3.3.3",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Overview of the Regulatory Framework",
+      "examQuestions": 7,
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Registration and continuing education",
+          "outline": "4.1.1",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "4.2",
+          "title": "Employee conduct and complaints",
+          "outline": "4.2.1",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        },
+        {
+          "id": "4.3",
+          "title": "Reportable events",
+          "outline": "4.2.2",
+          "lesson": null,
+          "questions": 0,
+          "cards": 0
+        }
+      ]
+    }
+  ],
+  "questionFiles": [
+    "content/questions/section-1.json"
+  ],
+  "flashcardFiles": [
+    "content/flashcards/section-1.tsv"
+  ],
+  "downloads": {
+    "ankiAll": "downloads/sie-flashcards-all.txt"
+  },
+  "totals": {
+    "questions": 96,
+    "lessons": 4,
+    "cards": 70
+  }
+}

@@ -21,7 +21,7 @@
     {
       "id": "4.1-003", "topic": "4.1", "difficulty": "medium",
       "question": "A candidate passes the SIE. Which statement is accurate?",
-      "choices": ["She may now act as a principal at any firm", "She may now register as a representative", "She still needs a qualification exam to register", "She may now sell mutual funds without other exams"],
+      "choices": ["She may now act as a principal at any firm", "She may now register as a representative", "She still needs a qualification exam to register", "She may now sell mutual funds right away"],
       "answer": 2,
       "explanation": "Passing the SIE alone doesn't qualify an individual for registration. A qualification exam is also needed, and the candidate must be associated with a firm to take it.",
       "source": {"label": "FINRA: Securities Industry Essentials Exam (SIE)", "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie"}
@@ -53,7 +53,7 @@
     {
       "id": "4.1-007", "topic": "4.1", "difficulty": "medium",
       "question": "Who files a registered person's Form U4 with FINRA?",
-      "choices": ["The member firm, on the person's behalf", "The state securities regulator only", "The exam vendor, after the person passes", "The person, directly with the SEC"],
+      "choices": ["The member firm, on the person's behalf", "The state securities regulator only", "The exam vendor, after the exam", "The person, directly with the SEC"],
       "answer": 0,
       "explanation": "FINRA member broker-dealers must file Forms U4 on behalf of proposed associated persons under FINRA Rule 1013.",
       "source": {"label": "FINRA: Form U4", "url": "https://www.finra.org/registration-exams-ce/broker-dealers/registration-forms/form-u4"}
@@ -109,7 +109,7 @@
     {
       "id": "4.1-014", "topic": "4.1", "difficulty": "medium",
       "question": "Which event makes a person statutorily disqualified?",
-      "choices": ["A customer complaint that was later denied", "A personal bankruptcy filed 3 years ago", "A felony conviction within the past 10 years", "A traffic ticket issued in the last 12 months"],
+      "choices": ["A customer complaint that was later denied", "A personal bankruptcy filed 3 years ago", "A felony conviction within the past 10 years", "A traffic ticket issued in the last year"],
       "answer": 2,
       "explanation": "All felony convictions and certain misdemeanor convictions are statutory disqualifications for ten years from the date of conviction.",
       "source": {"label": "FINRA: Statutory Disqualification and Eligibility Proceedings", "url": "https://www.finra.org/rules-guidance/guidance/eligibility-requirements"}
@@ -157,7 +157,7 @@
     {
       "id": "4.1-020", "topic": "4.1", "difficulty": "medium",
       "question": "Under FINRA's continuing education rule, the Firm Element requires each firm to:",
-      "choices": ["Send CE certificates to customers each year", "Pay for each rep's yearly Regulatory Element", "Do an annual needs analysis and training plan", "Have every rep retake the SIE every four years"],
+      "choices": ["Send CE certificates to customers each year", "Pay for each rep's yearly Regulatory Element", "Do an annual needs analysis and training plan", "Have every rep retake the SIE every 4 years"],
       "answer": 2,
       "explanation": "Each firm must conduct an annual needs analysis and keep a written training plan for its Firm Element program.",
       "source": {"label": "FINRA Rule 1240", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240"}
@@ -277,7 +277,7 @@
     {
       "id": "4.2-014", "topic": "4.2", "difficulty": "medium",
       "question": "A customer files a FINRA arbitration claim for $40,000. The case will be:",
-      "choices": ["Decided by one arbitrator, usually on the papers", "Heard by three arbitrators at an in-person hearing", "Decided by FINRA staff with no arbitrator", "Sent to court, since it's below the minimum"],
+      "choices": ["Decided by one arbitrator, usually on the papers", "Heard by three arbitrators in person", "Decided by FINRA staff with no arbitrator", "Sent to court, since it's below the minimum"],
       "answer": 0,
       "explanation": "Simplified arbitration covers claims of $50,000 or less: a single public arbitrator decides on the pleadings and materials unless the customer requests a hearing.",
       "source": {"label": "FINRA Rule 12800", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/12800"}
@@ -421,7 +421,7 @@
     {
       "id": "4.3-009", "topic": "4.3", "difficulty": "medium",
       "question": "Under FINRA Rule 4530(a), which written customer complaint must the firm report to FINRA within 30 days?",
-      "choices": ["One about the branch office's parking lot", "One about slow responses to the customer's emails", "One about a fee the firm has already refunded", "One alleging theft, misappropriation or forgery"],
+      "choices": ["One about the branch office's parking lot", "One about slow replies to her emails", "One about a fee the firm has already refunded", "One alleging theft, misappropriation or forgery"],
       "answer": 3,
       "explanation": "Rule 4530(a) covers written customer complaints involving allegations of theft or misappropriation of funds or securities, or of forgery.",
       "source": {"label": "FINRA Rule 4530", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530"}

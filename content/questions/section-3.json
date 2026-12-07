@@ -85,7 +85,7 @@
     {
       "id": "3.1-011", "topic": "3.1", "difficulty": "medium",
       "question": "Under Regulation SHO's locate requirement, before a short sale the broker-dealer must:",
-      "choices": ["Have reasonable grounds to believe the shares can be borrowed", "Confirm that the stock has risen on the previous trade", "Get the issuing company's written consent to the planned short sale", "Collect the full sale price in cash from the customer"],
+      "choices": ["Have reasonable grounds to believe the shares can be borrowed", "Confirm that the stock has risen on the previous trade", "Get the issuing company's written consent first", "Collect the full sale price in cash from the customer"],
       "answer": 0,
       "explanation": "Regulation SHO requires a broker-dealer to borrow, arrange to borrow, or have reasonable grounds to believe the security can be borrowed for timely delivery before effecting a short sale.",
       "source": {"label": "SEC: Guide to Broker-Dealer Registration", "url": "https://www.sec.gov/about/divisions-offices/division-trading-markets/division-trading-markets-compliance-guides/guide-broker-dealer-registration"}
@@ -165,7 +165,7 @@
     {
       "id": "3.1-021", "topic": "3.1", "difficulty": "medium",
       "question": "FINRA's 5% markup policy is best described as:",
-      "choices": ["A safe harbor if the markup is disclosed", "A guide; even 5% or less can be unfair", "A minimum every dealer must charge", "A hard cap that can never be exceeded"],
+      "choices": ["A safe harbor if it's disclosed", "A guide; even 5% or less can be unfair", "A minimum every dealer must charge", "A hard cap that can never be exceeded"],
       "answer": 1,
       "explanation": "The 5% policy is a guide, not a rule. A markup of 5% or even less may be unfair, and disclosure doesn't justify an excessive markup.",
       "source": {"label": "FINRA Rule 2121: Fair Prices and Commissions", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2121"}
@@ -221,7 +221,7 @@
     {
       "id": "3.2-005", "topic": "3.2", "difficulty": "medium",
       "question": "The tax rates on most long-term capital gains are:",
-      "choices": ["A flat 25% for everyone who sells", "The same as the ordinary income tax rates", "10%, 20% or 30%, depending on age", "0%, 15% or 20%, depending on income"],
+      "choices": ["A flat 25% for everyone who sells", "The same as ordinary income rates", "10%, 20% or 30%, depending on age", "0%, 15% or 20%, depending on income"],
       "answer": 3,
       "explanation": "Net long-term capital gains are taxed at 0%, 15% or 20% depending on taxable income; most people pay no more than 15%.",
       "source": {"label": "IRS: Topic 409, Capital Gains and Losses", "url": "https://www.irs.gov/taxtopics/tc409"}
@@ -245,7 +245,7 @@
     {
       "id": "3.2-008", "topic": "3.2", "difficulty": "medium",
       "question": "A wash sale occurs when an investor sells at a loss and buys substantially identical stock within:",
-      "choices": ["30 days after the sale only", "30 days before or after the sale", "60 days before the sale only", "One year before or after the sale"],
+      "choices": ["30 days after the sale only", "30 days before or after the sale", "60 days before the sale only", "A year before or after the sale"],
       "answer": 1,
       "explanation": "A wash sale is a sale at a loss with a purchase of substantially identical securities within 30 days before or after the sale.",
       "source": {"label": "IRS: Publication 550", "url": "https://www.irs.gov/publications/p550"}
@@ -277,7 +277,7 @@
     {
       "id": "3.2-012", "topic": "3.2", "difficulty": "hard",
       "question": "To get qualified dividend treatment, an investor generally must hold the stock more than:",
-      "choices": ["10 days during the week of the ex-dividend date", "60 days during the 121-day period around the ex-date", "1 year during the period before the payment date", "30 days during the month before the dividend record date"],
+      "choices": ["10 days during the week of the ex-dividend date", "60 days during the 121-day period around the ex-date", "1 year during the period before the payment date", "30 days in the month before the record date"],
       "answer": 1,
       "explanation": "The holding period test requires more than 60 days during the 121-day period that begins 60 days before the ex-dividend date.",
       "source": {"label": "IRS: Publication 550", "url": "https://www.irs.gov/publications/p550"}
@@ -349,7 +349,7 @@
     {
       "id": "3.3-003", "topic": "3.3", "difficulty": "medium",
       "question": "Which of these settles on the standard T+1 cycle?",
-      "choices": ["Stocks, bonds, options and ETFs", "Only municipal bonds and notes", "Only U.S. Treasury securities", "Only stocks listed on an exchange"],
+      "choices": ["Stocks, bonds, options and ETFs", "Only municipal bonds and notes", "Only U.S. Treasury securities", "Only exchange-listed stocks"],
       "answer": 0,
       "explanation": "T+1 applies to stocks, bonds, options, municipal securities, ETFs, certain mutual funds, U.S. government securities and exchange-traded limited partnerships.",
       "source": {"label": "FINRA: Understanding Settlement Cycles", "url": "https://www.finra.org/investors/insights/understanding-settlement-cycles"}
@@ -357,7 +357,7 @@
     {
       "id": "3.3-004", "topic": "3.3", "difficulty": "medium",
       "question": "The settlement date is the day:",
-      "choices": ["The confirmation is mailed to the client", "The issuer declares its next dividend", "The order is executed on an exchange", "Money and securities must be delivered"],
+      "choices": ["The trade confirmation is sent", "The issuer declares its next dividend", "The order is executed on an exchange", "Money and securities must be delivered"],
       "answer": 3,
       "explanation": "Trade date is the day the order executes; settlement date is the day the trade is finalized and funds and securities must be delivered.",
       "source": {"label": "FINRA: Understanding Settlement Cycles", "url": "https://www.finra.org/investors/insights/understanding-settlement-cycles"}
@@ -445,7 +445,7 @@
     {
       "id": "3.3-015", "topic": "3.3", "difficulty": "medium",
       "question": "Voting by proxy means:",
-      "choices": ["Giving up your voting rights for good", "Voting only on executive pay and nothing else", "Authorizing someone else to vote your shares", "Selling your vote for a fee to the company"],
+      "choices": ["Giving up your voting rights for good", "Voting only on executive pay", "Authorizing someone else to vote your shares", "Selling your vote for a fee to the company"],
       "answer": 2,
       "explanation": "A proxy lets a shareholder have another person vote their shares at the meeting, as the shareholder instructs.",
       "source": {"label": "Investor.gov: Proxy Statements", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/proxy-statements"}
@@ -885,7 +885,7 @@
     {
       "id": "3.6-009", "topic": "3.6", "difficulty": "easy",
       "question": "Under the customer identification program (CIP), a broker-dealer must get which information before opening an individual's account?",
-      "choices": ["Name, net worth, tax bracket and spouse's ID", "Name, phone number, email and hobbies", "Name, date of birth, address and ID number", "Name, employer, salary and credit score"],
+      "choices": ["Name, net worth, tax bracket, spouse's ID", "Name, phone number, email and hobbies", "Name, date of birth, address and ID number", "Name, employer, salary and credit score"],
       "answer": 2,
       "explanation": "At a minimum, the CIP requires name, date of birth (for individuals), address and an identification number before the account is opened.",
       "source": {"label": "Cornell LII: 31 CFR 1023.220", "url": "https://www.law.cornell.edu/cfr/text/31/1023.220"}
@@ -901,7 +901,7 @@
     {
       "id": "3.6-011", "topic": "3.6", "difficulty": "hard",
       "question": "For a legal entity customer, a firm must identify as beneficial owners every individual who owns at least:",
-      "choices": ["5% of the equity, plus every company officer", "50% of the equity, and no control person", "25% of the equity, plus one control person", "10% of the equity, plus all board members"],
+      "choices": ["5% of the equity, plus every officer", "50% of the equity, and no control person", "25% of the equity, plus one control person", "10% of the equity, plus all board members"],
       "answer": 2,
       "explanation": "Beneficial owners include each individual owning 25% or more of the equity, plus a single individual with significant responsibility to control, manage or direct the entity.",
       "source": {"label": "Cornell LII: 31 CFR 1010.230", "url": "https://www.law.cornell.edu/cfr/text/31/1010.230"}
@@ -1125,7 +1125,7 @@
     {
       "id": "3.8-007", "topic": "3.8", "difficulty": "medium",
       "question": "FINRA's know-your-customer rule (Rule 2090) requires firms to:",
-      "choices": ["Know the essential facts about every customer", "Meet every customer in person every year", "Obtain the customer's tax returns every year", "Approve every trade with the customer in writing"],
+      "choices": ["Know the essential facts about every customer", "Meet every customer in person every year", "Obtain the customer's tax returns every year", "Approve every trade with the customer"],
       "answer": 0,
       "explanation": "Firms must use due diligence in opening and maintaining every account to know and retain the essential facts about every customer and about the authority of anyone acting for them.",
       "source": {"label": "FINRA Rule 2090", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2090"}
@@ -1133,7 +1133,7 @@
     {
       "id": "3.8-008", "topic": "3.8", "difficulty": "medium",
       "question": "Regulation Best Interest applies when a broker-dealer:",
-      "choices": ["Sends a quarterly statement to any of its customers", "Trades for its own proprietary account on an exchange", "Executes an unsolicited order for an institutional client", "Recommends a securities transaction to a retail customer"],
+      "choices": ["Sends a quarterly statement to any of its customers", "Trades for its own proprietary account on an exchange", "Executes an unsolicited order for an institution", "Recommends a securities transaction to a retail customer"],
       "answer": 3,
       "explanation": "Reg BI applies when a broker-dealer recommends a securities transaction or investment strategy to a retail customer.",
       "source": {"label": "SEC: Risk Alert on Regulation Best Interest", "url": "https://www.sec.gov/file/exams-reg-bi-alert-13023.pdf"}
@@ -1181,7 +1181,7 @@
     {
       "id": "3.8-014", "topic": "3.8", "difficulty": "medium",
       "question": "Under FINRA Rule 2111, reasonable-basis suitability means a recommendation:",
-      "choices": ["Is suitable for every single investor", "Has been approved by FINRA in advance", "Is suitable for at least some investors", "Has made money in each of the past 3 years"],
+      "choices": ["Is suitable for every single investor", "Has been approved by FINRA in advance", "Is suitable for at least some investors", "Has made money for 3 years running"],
       "answer": 2,
       "explanation": "Reasonable-basis suitability requires a reasonable belief, based on diligence, that the recommendation is suitable for at least some investors, and an understanding of its risks and rewards.",
       "source": {"label": "FINRA Rule 2111", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2111"}
@@ -1293,7 +1293,7 @@
     {
       "id": "3.9-010", "topic": "3.9", "difficulty": "hard",
       "question": "How long does Rule 5270's restriction last for someone holding information about an imminent block trade?",
-      "choices": ["Until the information is public or stale", "Until the end of that trading week", "Until the customer's trade settles at T+1", "For exactly 30 minutes after the trade"],
+      "choices": ["Until the information is public or stale", "Until the end of that trading week", "Until the customer's trade settles", "For exactly 30 minutes after the trade"],
       "answer": 0,
       "explanation": "The prohibition applies until the information about the block transaction has been made publicly available or has otherwise become stale or obsolete.",
       "source": {"label": "FINRA Rule 5270", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270"}
@@ -1421,7 +1421,7 @@
     {
       "id": "3.10-014", "topic": "3.10", "difficulty": "hard",
       "question": "An affiliate selling an exchange-listed stock under Rule 144 may sell, in any 3-month period, no more than the greater of:",
-      "choices": ["1,000 shares or the average weekly volume over the prior 52 weeks", "5% of shares outstanding or the average daily volume over 1 week", "1% of shares outstanding or the average weekly volume over 4 weeks", "10% of shares outstanding or the total volume over the last 4 weeks"],
+      "choices": ["1,000 shares or the average weekly volume over the prior 52 weeks", "5% of shares outstanding or the average daily volume over 1 week", "1% of shares outstanding or the average weekly volume over 4 weeks", "10% of shares outstanding or total volume over the last 4 weeks"],
       "answer": 2,
       "explanation": "Affiliate sales in any three months are limited to the greater of 1% of outstanding shares or, for exchange-listed stock, the average weekly reported trading volume during the four weeks before the Form 144 notice.",
       "source": {"label": "SEC: Rule 144, Selling Restricted and Control Securities", "url": "https://www.sec.gov/reports/rule-144-selling-restricted-control-securities"}
@@ -1533,7 +1533,7 @@
     {
       "id": "3.11-013", "topic": "3.11", "difficulty": "hard",
       "question": "What happens to FINRA Rules 3270 and 3280 on October 25, 2027?",
-      "choices": ["They're repealed with nothing new", "New Rule 3290 replaces both of them", "They're merged into the gift rule", "They're extended to cover firms' clients"],
+      "choices": ["They're repealed with nothing new", "New Rule 3290 replaces both of them", "They're merged into the gift rule", "They're extended to firms' clients"],
       "answer": 1,
       "explanation": "Rule 3290 consolidates and replaces Rules 3270 and 3280, effective October 25, 2027.",
       "source": {"label": "FINRA: Regulatory Notice 26-20", "url": "https://www.finra.org/rules-guidance/notices/26-20"}

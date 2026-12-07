@@ -54,6 +54,7 @@ The content reflects the rules in effect in December 2026. Recent and coming cha
 
 - **Gifts:** FINRA's gift limit rose from $100 to $300 per person per year (effective March 30, 2026).
 - **Day trading:** the pattern day trader rule and its $25,000 minimum were replaced by intraday margin standards (effective June 4, 2026).
+- **SIE retakes:** from January 19, 2027, the wait after a failed attempt drops to 15 days (60 days after a third failure).
 - **Coming:** performance projections allowed in communications under conditions (February 1, 2027), and one outside activities rule, Rule 3290, replacing Rules 3270 and 3280 (October 25, 2027).
 
 Each lesson says which rule applies now and what's changing. Spot something outdated? Please report it.
@@ -80,7 +81,7 @@ Then open http://localhost:8000. Opening `index.html` straight from the folder w
 
 | | |
 | --- | --- |
-| Questions | 75 scored, plus 5 unscored |
+| Questions | 75 scored, plus 10 unscored (85 in all) |
 | Time | 1 hour 45 minutes |
 | Passing score | 70 |
 | Questions per section | 12 / 33 / 23 / 7 |

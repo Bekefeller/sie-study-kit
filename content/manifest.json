@@ -1,10 +1,10 @@
 {
-  "version": "c8f99c817409",
+  "version": "cf03fff1d258",
   "repo": "https://github.com/Bekefeller/sie-study-kit",
   "site": "https://bekefeller.github.io/sie-study-kit/",
   "exam": {
     "scored": 75,
-    "unscored": 5,
+    "unscored": 10,
     "minutes": 105,
     "passing": 70,
     "source": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie"

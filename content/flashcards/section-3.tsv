@@ -1,0 +1,86 @@
+#separator:tab
+#html:false
+#tags column:3
+Market vs. limit order	Market: guaranteed execution, not price. Limit: guaranteed price or better, not execution.	SIE::S3::3.1
+Buy limit / sell limit	Buy limit fills at the limit or lower. Sell limit fills at the limit or higher.	SIE::S3::3.1
+Stop vs. stop-limit	Stop becomes a market order at the stop price. Stop-limit becomes a limit order.	SIE::S3::3.1
+Buy stop / sell stop placement	Buy stop above the market; sell stop below the market (protects a long position).	SIE::S3::3.1
+Short sale	Sell borrowed shares expecting a price drop; unlimited risk; Reg SHO locate before the sale.	SIE::S3::3.1
+Margin numbers	Reg T initial: borrow up to 50%. FINRA minimum: $2,000 (or 100% if less). Maintenance: 25% equity.	SIE::S3::3.1
+Margin call risk	The firm can sell your securities without contacting you; you can lose more than you invested.	SIE::S3::3.1
+Pattern day trader rules	Eliminated effective June 4, 2026; replaced by intraday margin standards. No $25,000 minimum.	SIE::S3::3.1
+Agent vs. principal	Agent (broker): commission. Principal (dealer): markup on sales, markdown on purchases.	SIE::S3::3.1
+FINRA 5% markup policy	A guide, not a rule. Even 5% can be unfair; disclosure doesn't make an unfair markup fair.	SIE::S3::3.1
+Current yield (stock)	Annual dividend ÷ current price.	SIE::S3::3.2
+Total return	(Income + price change) ÷ purchase price.	SIE::S3::3.2
+Short-term vs. long-term gain	Held one year or less: short-term, ordinary rates. More than one year: long-term, 0/15/20%.	SIE::S3::3.2
+Capital loss limit	Net losses offset up to $3,000 of other income a year ($1,500 married filing separately); the rest carries forward.	SIE::S3::3.2
+Wash sale	Sell at a loss and buy substantially identical securities within 30 days before or after. Loss is disallowed and added to the new basis.	SIE::S3::3.2
+Qualified dividends	Taxed at capital gain rates; generally must hold more than 60 days in the 121-day window around the ex-date.	SIE::S3::3.2
+Inherited vs. gifted basis	Inherited: value at date of death. Gift: generally the donor's basis.	SIE::S3::3.2
+Trade date vs. settlement date	Trade date: order executed. Settlement: money and securities delivered. Standard is T+1 since May 28, 2024.	SIE::S3::3.3
+Freeriding	Buying and selling in a cash account before paying. Prohibited by Reg T; can trigger a 90-day freeze (pay in full on trade date).	SIE::S3::3.3
+Confirmation (Rule 10b-10)	At or before completion of the trade; shows date/time, security, price, quantity, agent or principal, and commission for agency trades.	SIE::S3::3.3
+Account statements	At least once every calendar quarter (FINRA 2231).	SIE::S3::3.3
+Street name vs. DRS	Street name: broker is the registered owner, you're the beneficial owner. DRS: registered in your name in book-entry form.	SIE::S3::3.3
+Proxy	Authorization for someone else to vote your shares; the proxy statement describes the meeting and the votes.	SIE::S3::3.3
+Tender offer	A bidder's public offer to buy shares from shareholders; generally open at least 20 business days.	SIE::S3::3.3
+Account opening (FINRA 4512)	Name, residence, legal age, responsible rep, principal's acceptance signature; trusted contact (age 18+) with reasonable efforts.	SIE::S3::3.4
+Trusted contact uses	Possible exploitation, confirming contact info or health, identifying guardian/executor/trustee/POA.	SIE::S3::3.4
+Discretionary account (FINRA 3260)	Prior written authorization; principal approves each order promptly in writing; no excessive trading.	SIE::S3::3.4
+Time and price discretion	Customer picks security, amount and side; rep picks time and price. Ends at close of that business day unless a signed, dated written instruction says otherwise.	SIE::S3::3.4
+Specified adult & holds (FINRA 2165)	65+, or 18+ with impairment. Hold up to 15 business days, +10, +30 if reported. Notify within 2 business days. Safe harbor.	SIE::S3::3.4
+ACATS (FINRA 11870)	Validate or take exception within 1 business day; complete within 3 business days after validation.	SIE::S3::3.4
+JTWROS vs. TIC	JTWROS: on death, assets pass to surviving owners, avoiding probate. TIC: each owns a share that goes to their estate or beneficiary.	SIE::S3::3.5
+TOD	Owner keeps control; at death, assets pass to named beneficiaries. Overrides the will.	SIE::S3::3.5
+UGMA/UTMA	One minor per account; irrevocable gift; minor owns it; custodian manages until the age of majority (typically 18-21).	SIE::S3::3.5
+Traditional vs. Roth IRA	Traditional: maybe deductible; withdrawals taxed; RMDs at 73. Roth: never deductible; qualified withdrawals tax-free; no RMDs for owner.	SIE::S3::3.5
+Qualified Roth distribution	5 years after first contribution AND age 59½, death or disability.	SIE::S3::3.5
+2026 limits	IRA $7,500 (+$1,100 at 50+). 401(k)/403(b)/457(b) $24,500 (+$8,000 at 50+, $11,250 at 60-63). 2027: 401(k) $25,500, IRA stays $7,500.	SIE::S3::3.5
+Roth catch-up rule (2026)	Prior-year wages over $150,000 from the employer → catch-up contributions must be Roth.	SIE::S3::3.5
+SEP vs. SIMPLE	SEP: employer contributions only, any size employer. SIMPLE: 100 or fewer employees; salary deferral + employer contribution.	SIE::S3::3.5
+ERISA	Standards for private-sector employer plans; not government or most church plans.	SIE::S3::3.5
+Rollover rules	Direct rollover: no withholding. Paid to you: 20% withheld, 60 days to roll over. One IRA-to-IRA rollover per 12 months.	SIE::S3::3.5
+Coverdell ESA	$2,000 a year per beneficiary; contributions before 18; distributed by 30.	SIE::S3::3.5
+Three stages of money laundering	Placement (cash enters the system), layering (moved around to hide the source), integration (re-enters the economy looking legitimate).	SIE::S3::3.6
+FINRA 3310 AML program	Written, approved by senior management; independent testing yearly (2 years for firms without customer accounts); AML compliance person; training; CDD.	SIE::S3::3.6
+CIP minimum information	Name, date of birth, address, ID number before opening; verify within a reasonable time; check government terrorist lists.	SIE::S3::3.6
+Beneficial owners (legal entities)	Each individual owning 25%+ of equity, plus one individual with significant control.	SIE::S3::3.6
+CTR	Cash transactions of more than $10,000; file within 15 days.	SIE::S3::3.6
+SAR	Suspicious transactions of $5,000+; file within 30 calendar days (60 max if no suspect); never disclose it.	SIE::S3::3.6
+Structuring	Breaking up cash transactions to avoid a CTR. A federal crime.	SIE::S3::3.6
+OFAC SDN list	Block property of listed persons; report to OFAC within 10 business days.	SIE::S3::3.6
+SEC 17a-4 retention	Blotters/ledgers: 6 years. Communications and most other records: 3 years. First 2 years easily accessible.	SIE::S3::3.7
+Account and corporate records	Account records: 6 years after closing. Articles of incorporation, minute books: life of the firm.	SIE::S3::3.7
+FINRA 4511 & 4513	4511: 6 years if no period specified. 4513: written complaints kept at least 4 years.	SIE::S3::3.7
+Regulation S-P	Privacy notices; opt-out before sharing nonpublic info with nonaffiliated third parties (outside exceptions); safeguards rule.	SIE::S3::3.7
+Reg S-P 2024 amendments	Written incident response program; notify affected individuals within 30 days; annual notice exception codified.	SIE::S3::3.7
+Regulation S-ID	Written identity theft prevention program for covered accounts: identify, detect and respond to red flags.	SIE::S3::3.7
+Correspondence vs. retail communication	Correspondence: 25 or fewer retail investors in 30 days. Retail communication: more than 25; principal approval before use.	SIE::S3::3.8
+New firm filing (FINRA 2210)	First year: file retail communications at least 10 business days before first use.	SIE::S3::3.8
+Projections in communications	Generally prohibited now (narrow exceptions). Amendments allow certain projections and targeted returns from Feb. 1, 2027.	SIE::S3::3.8
+Know your customer (FINRA 2090)	Due diligence to know the essential facts about every customer and anyone acting for them.	SIE::S3::3.8
+Regulation Best Interest	Recommendations to retail customers; act in their best interest. Disclosure, Care, Conflict of Interest, Compliance. Since June 30, 2020.	SIE::S3::3.8
+Form CRS	Relationship summary for retail investors: 2 pages max (4 for a combined dual registrant).	SIE::S3::3.8
+Suitability obligations (FINRA 2111)	Reasonable-basis (some investors), customer-specific (this customer), quantitative (not excessive overall). Not for Reg BI recommendations.	SIE::S3::3.8
+Telemarketing (FINRA 3230)	No calls before 8 a.m. or after 9 p.m. local time; honor firm and national do-not-call lists.	SIE::S3::3.8
+Wash trade	A trade with no change in beneficial ownership, used to fake activity.	SIE::S3::3.9
+Matched orders	Buy and sell orders of similar size, time and price entered by or for the same people to fake activity.	SIE::S3::3.9
+Pump and dump	Hype a stock with false information, then sell at the inflated price. Microcaps are typical targets.	SIE::S3::3.9
+Marking the close	Placing end-of-day orders at above-market prices to push up the closing price.	SIE::S3::3.9
+Spoofing / layering	Non-bona fide orders to bait others, trade on the other side, then cancel.	SIE::S3::3.9
+Front running (FINRA 5270)	Trading while holding non-public info about an imminent block (generally 10,000+ shares).	SIE::S3::3.9
+Trading ahead (FINRA 5320)	Trading for the firm at a price that would fill a customer order it holds, without filling the customer first.	SIE::S3::3.9
+Illegal insider trading	Trading on material nonpublic information in breach of a duty of trust. Tipping, trading on tips and misappropriation also count.	SIE::S3::3.10
+Insider trading penalties	Civil penalty up to 3× profit gained or loss avoided; controlling persons: greater of $1 million or 3×.	SIE::S3::3.10
+Section 15(g)	Broker-dealers must establish, maintain and enforce written policies to prevent misuse of MNPI (information barriers).	SIE::S3::3.10
+Rule 10b5-1 cooling-off	Directors/officers: 90 days (or 2 business days after results), max 120. Others: 30 days.	SIE::S3::3.10
+Section 16	Officers, directors, >10% holders. Form 4 within 2 business days. Short-swing profits within 6 months go back to the company.	SIE::S3::3.10
+Rule 144	Holding: 6 months (reporting issuer) or 1 year. Affiliate volume: greater of 1% of shares or (listed stock) 4-week average weekly volume. Form 144 above 5,000 shares or $50,000.	SIE::S3::3.10
+Churning	Excessive trading mainly to generate commissions; can occur even if account value rises.	SIE::S3::3.11
+Unauthorized trading	Trades the customer didn't approve; question them right away and complain in writing.	SIE::S3::3.11
+FINRA 2150	No improper use of customer funds; no guarantees; sharing in accounts needs prior written approval and is proportional (immediate family exempt).	SIE::S3::3.11
+FINRA 3240 (borrowing/lending)	Prohibited unless immediate family, lending institution, same-firm registered person, or outside personal/business relationship; some need written pre-approval.	SIE::S3::3.11
+Gift limit (FINRA 3220)	$300 per person per year since March 30, 2026 (was $100). Not for retail customers, promotional items or personal life-event gifts.	SIE::S3::3.11
+Outside activities (now)	Rule 3270: prior written notice for outside business. Rule 3280: written notice for private securities transactions; compensated ones need firm approval and supervision.	SIE::S3::3.11
+Rule 3290 (Oct. 25, 2027)	Replaces 3270 and 3280: notice for investment-related outside activities; outside securities transactions need notice, plus approval if compensated.	SIE::S3::3.11

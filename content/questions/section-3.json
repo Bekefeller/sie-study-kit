@@ -1,0 +1,1550 @@
+{
+  "section": 3,
+  "title": "Understanding Trading, Customer Accounts and Prohibited Activities",
+  "questions": [
+    {
+      "id": "3.1-001", "topic": "3.1", "difficulty": "easy",
+      "question": "A market order guarantees:",
+      "choices": ["Both the execution and the exact price you see", "That the order will be executed, but not its price", "Execution only at the last price that traded", "A specific price, but not that the order will execute at all"],
+      "answer": 1,
+      "explanation": "A market order guarantees execution but not the price. It generally fills at or near the current bid (to sell) or ask (to buy).",
+      "source": {"label": "Investor.gov: Types of Orders", "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders"}
+    },
+    {
+      "id": "3.1-002", "topic": "3.1", "difficulty": "easy",
+      "question": "A buy limit order at $40 can be executed at:",
+      "choices": ["Any market price", "$40 or lower", "$40 or higher", "Exactly $40 only"],
+      "answer": 1,
+      "explanation": "A buy limit order can only be executed at the limit price or lower.",
+      "source": {"label": "Investor.gov: Types of Orders", "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders"}
+    },
+    {
+      "id": "3.1-003", "topic": "3.1", "difficulty": "easy",
+      "question": "A sell limit order at $55 can be executed at:",
+      "choices": ["$55 or higher", "Exactly $55 only", "Any market price", "$55 or lower"],
+      "answer": 0,
+      "explanation": "A sell limit order can only be executed at the limit price or higher.",
+      "source": {"label": "Investor.gov: Types of Orders", "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders"}
+    },
+    {
+      "id": "3.1-004", "topic": "3.1", "difficulty": "medium",
+      "question": "When a stock reaches the stop price, a stop order becomes:",
+      "choices": ["A limit order", "A canceled order", "A good-till-canceled order", "A market order"],
+      "answer": 3,
+      "explanation": "When the stop price is reached, a stop order becomes a market order, so the fill price can differ from the stop price.",
+      "source": {"label": "Investor.gov: Stop Order", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order"}
+    },
+    {
+      "id": "3.1-005", "topic": "3.1", "difficulty": "medium",
+      "question": "When a stock reaches the stop price, a stop-limit order becomes:",
+      "choices": ["A short sale", "A canceled order", "A market order", "A limit order"],
+      "answer": 3,
+      "explanation": "Once the stop price is reached, a stop-limit order becomes a limit order that executes only at the limit price or better.",
+      "source": {"label": "Investor.gov: Stop, Stop-Limit, and Trailing Stop Orders", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15"}
+    },
+    {
+      "id": "3.1-006", "topic": "3.1", "difficulty": "medium",
+      "question": "Where is a buy stop order placed relative to the current market price?",
+      "choices": ["Below it", "Above it", "At it", "Anywhere"],
+      "answer": 1,
+      "explanation": "A buy stop order is entered at a stop price above the current market price. A sell stop is entered below it.",
+      "source": {"label": "Investor.gov: Stop, Stop-Limit, and Trailing Stop Orders", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15"}
+    },
+    {
+      "id": "3.1-007", "topic": "3.1", "difficulty": "medium",
+      "question": "An investor owns a stock at $50 and wants to limit losses if it drops. Which order fits?",
+      "choices": ["A sell stop order below $50", "A buy limit order below $50", "A buy stop order above $50", "A sell limit order above $50"],
+      "answer": 0,
+      "explanation": "A sell stop below the current price turns into a market order to sell if the stock falls to the stop, limiting the loss on a long position.",
+      "source": {"label": "Investor.gov: Stop, Stop-Limit, and Trailing Stop Orders", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15"}
+    },
+    {
+      "id": "3.1-008", "topic": "3.1", "difficulty": "medium",
+      "question": "What is a risk of using a stop order?",
+      "choices": ["A brief price dip can trigger it, and it may fill below the stop", "It guarantees a fill at exactly the stop price you chose", "It stays open forever unless the broker cancels it for you", "It can never be executed if the market moves quickly in either direction"],
+      "answer": 0,
+      "explanation": "A stop can be triggered by a short-term fluctuation, and because it becomes a market order, the fill price may differ from the stop price, especially in a fast market.",
+      "source": {"label": "Investor.gov: Stop Order", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order"}
+    },
+    {
+      "id": "3.1-009", "topic": "3.1", "difficulty": "easy",
+      "question": "An investor who sells a stock short expects its price to:",
+      "choices": ["Split", "Rise", "Stay flat", "Fall"],
+      "answer": 3,
+      "explanation": "Short selling is generally used to profit from an expected price decline: sell borrowed shares now, buy them back later at a lower price.",
+      "source": {"label": "SEC: Rule 204 compliance guide", "url": "https://www.sec.gov/files/divisions/marketreg/tmcompliance/34-60388-secg.htm"}
+    },
+    {
+      "id": "3.1-010", "topic": "3.1", "difficulty": "medium",
+      "question": "What is the maximum possible loss on a short sale of stock?",
+      "choices": ["Half the sale price", "Zero, if margined", "Unlimited", "The sale proceeds"],
+      "answer": 2,
+      "explanation": "A short seller must buy the shares back. Since there's no limit on how high a stock can rise, the potential loss is unlimited.",
+      "source": {"label": "SEC: Rule 204 compliance guide", "url": "https://www.sec.gov/files/divisions/marketreg/tmcompliance/34-60388-secg.htm"}
+    },
+    {
+      "id": "3.1-011", "topic": "3.1", "difficulty": "medium",
+      "question": "Under Regulation SHO's locate requirement, before a short sale the broker-dealer must:",
+      "choices": ["Have reasonable grounds to believe the shares can be borrowed", "Confirm that the stock has risen on the previous trade", "Get the issuing company's written consent to the planned short sale", "Collect the full sale price in cash from the customer"],
+      "answer": 0,
+      "explanation": "Regulation SHO requires a broker-dealer to borrow, arrange to borrow, or have reasonable grounds to believe the security can be borrowed for timely delivery before effecting a short sale.",
+      "source": {"label": "SEC: Guide to Broker-Dealer Registration", "url": "https://www.sec.gov/about/divisions-offices/division-trading-markets/division-trading-markets-compliance-guides/guide-broker-dealer-registration"}
+    },
+    {
+      "id": "3.1-012", "topic": "3.1", "difficulty": "medium",
+      "question": "Under Regulation T, an investor can borrow up to what share of a margin stock's purchase price?",
+      "choices": ["50%", "100%", "75%", "25%"],
+      "answer": 0,
+      "explanation": "Regulation T lets you borrow up to 50% of the purchase price of securities that can be bought on margin. This is the initial margin.",
+      "source": {"label": "SEC: Margin, Borrowing Money to Pay for Stocks", "url": "https://www.sec.gov/files/investor/pubs/margin.htm"}
+    },
+    {
+      "id": "3.1-013", "topic": "3.1", "difficulty": "medium",
+      "question": "FINRA's maintenance requirement for a margin account is equity of at least:",
+      "choices": ["50% of the securities' market value", "100% of the securities' market value", "10% of the securities' market value", "25% of the securities' market value"],
+      "answer": 3,
+      "explanation": "FINRA requires equity of at least 25% of the total market value of the margin securities at all times. Firms can set higher house requirements.",
+      "source": {"label": "SEC: Margin, Borrowing Money to Pay for Stocks", "url": "https://www.sec.gov/files/investor/pubs/margin.htm"}
+    },
+    {
+      "id": "3.1-014", "topic": "3.1", "difficulty": "medium",
+      "question": "Before trading on margin, FINRA requires a minimum deposit of:",
+      "choices": ["$500, or 10% of the purchase price if that amount is less", "$10,000, no matter what the purchase costs", "$25,000, or 50% of the price if that's less", "$2,000, or 100% of the purchase price if less"],
+      "answer": 3,
+      "explanation": "FINRA requires a deposit of at least $2,000 or 100% of the purchase price, whichever is less, before trading on margin.",
+      "source": {"label": "SEC: Margin, Borrowing Money to Pay for Stocks", "url": "https://www.sec.gov/files/investor/pubs/margin.htm"}
+    },
+    {
+      "id": "3.1-015", "topic": "3.1", "difficulty": "medium",
+      "question": "If the equity in a margin account falls below the maintenance requirement, the firm:",
+      "choices": ["Can only sell securities you pick yourself", "Must forgive the loan if the stock keeps falling", "Can sell your securities without contacting you first", "Must call you first and then wait five business days before acting"],
+      "answer": 2,
+      "explanation": "The firm can sell your securities or other assets without contacting you, and you're responsible for any shortfall after the sale.",
+      "source": {"label": "FINRA Rule 2264: Margin Disclosure Statement", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2264"}
+    },
+    {
+      "id": "3.1-016", "topic": "3.1", "difficulty": "easy",
+      "question": "Which statement about buying on margin is true?",
+      "choices": ["The firm guarantees you won't lose money", "Your loss is capped at the cash you put in", "Margin loans are free of interest charges", "You can lose more money than you invested"],
+      "answer": 3,
+      "explanation": "Because you borrow part of the purchase price, losses can exceed your own investment, and you still owe interest on the loan.",
+      "source": {"label": "Investor.gov: Understanding Margin Accounts", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-29"}
+    },
+    {
+      "id": "3.1-017", "topic": "3.1", "difficulty": "medium",
+      "question": "When must a firm give a non-institutional customer the margin disclosure statement?",
+      "choices": ["Only after the customer gets a first margin call", "Within 30 days after the customer's first purchase on margin", "Before or at the time the margin account is opened", "Once a year, together with the tax forms"],
+      "answer": 2,
+      "explanation": "FINRA Rule 2264 requires the margin disclosure statement prior to or at the opening of a margin account for a non-institutional customer.",
+      "source": {"label": "FINRA Rule 2264: Margin Disclosure Statement", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2264"}
+    },
+    {
+      "id": "3.1-018", "topic": "3.1", "difficulty": "hard",
+      "question": "What happened to FINRA's pattern day trader rules in 2026?",
+      "choices": ["They were replaced by intraday margin standards on June 4", "The $25,000 minimum was raised to $50,000 starting on June 4, 2026", "They were suspended for one year starting in June", "They were extended to cover cash accounts as well"],
+      "answer": 0,
+      "explanation": "FINRA eliminated the pattern day trader rules, including the $25,000 minimum equity, effective June 4, 2026, replacing them with intraday margin standards. Regular maintenance requirements didn't change.",
+      "source": {"label": "FINRA: Regulatory Notice 26-10", "url": "https://www.finra.org/rules-guidance/notices/26-10"}
+    },
+    {
+      "id": "3.1-019", "topic": "3.1", "difficulty": "easy",
+      "question": "A firm acting as an agent (broker) in a customer trade is paid by:",
+      "choices": ["A bid-ask spread", "A markup", "A markdown", "A commission"],
+      "answer": 3,
+      "explanation": "An agent arranges a trade for the customer with someone else and charges a commission, which must be fair under FINRA Rule 2121.",
+      "source": {"label": "FINRA Rule 2121: Fair Prices and Commissions", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2121"}
+    },
+    {
+      "id": "3.1-020", "topic": "3.1", "difficulty": "medium",
+      "question": "A dealer sells a bond to a customer from its own inventory. Its compensation is a:",
+      "choices": ["Markup", "Sales load", "Markdown", "Commission"],
+      "answer": 0,
+      "explanation": "Acting as principal, a dealer sells from its own account at a price that includes a markup over the prevailing market price. It buys from customers at a markdown.",
+      "source": {"label": "FINRA Rule 2121: Fair Prices and Commissions", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2121"}
+    },
+    {
+      "id": "3.1-021", "topic": "3.1", "difficulty": "medium",
+      "question": "FINRA's 5% markup policy is best described as:",
+      "choices": ["A safe harbor if the markup is disclosed", "A guide; even 5% or less can be unfair", "A minimum every dealer must charge", "A hard cap that can never be exceeded"],
+      "answer": 1,
+      "explanation": "The 5% policy is a guide, not a rule. A markup of 5% or even less may be unfair, and disclosure doesn't justify an excessive markup.",
+      "source": {"label": "FINRA Rule 2121: Fair Prices and Commissions", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2121"}
+    },
+    {
+      "id": "3.1-022", "topic": "3.1", "difficulty": "hard",
+      "question": "Which factor can justify a higher markup percentage under FINRA's markup policy?",
+      "choices": ["The firm disclosed the size of the markup in advance in writing", "A small trade in a hard-to-find, low-priced security", "The firm's office expenses are higher than average", "The customer has an unusually large account balance"],
+      "answer": 1,
+      "explanation": "Inactive securities, low prices and small trade sizes can warrant higher percentages. Disclosure doesn't justify an unfair markup, and excessive expenses can't be used to justify one.",
+      "source": {"label": "FINRA Rule 2121: Fair Prices and Commissions", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2121"}
+    },
+    {
+      "id": "3.1-023", "topic": "3.1", "difficulty": "medium",
+      "question": "Why might a market order fill at a price different from the last trade?",
+      "choices": ["Brokers must wait one hour to fill them", "Prices can move before the order executes", "Market orders always fill at the last trade", "Market orders are filled at the day's close"],
+      "answer": 1,
+      "explanation": "The last-traded price isn't necessarily where a market order executes. In fast markets, the fill can deviate from the last trade or the quote you saw.",
+      "source": {"label": "Investor.gov: Understanding Order Types", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-14"}
+    },
+    {
+      "id": "3.2-001", "topic": "3.2", "difficulty": "easy",
+      "question": "A stock trades at $50 and pays $2 a year in dividends. Its current yield is:",
+      "choices": ["2%", "5%", "25%", "4%"],
+      "answer": 3,
+      "explanation": "For stocks, yield is the year's dividend divided by the market price: $2 / $50 = 4%.",
+      "source": {"label": "FINRA: Evaluating Performance", "url": "https://www.finra.org/investors/investing/investing-basics/evaluating-performance"}
+    },
+    {
+      "id": "3.2-002", "topic": "3.2", "difficulty": "medium",
+      "question": "An investor buys a stock at $50, collects $2 in dividends and sells at $55. The total return is:",
+      "choices": ["14%", "4%", "10%", "7%"],
+      "answer": 0,
+      "explanation": "Total return adds the change in value to the income collected: ($2 + $5) / $50 = 14%.",
+      "source": {"label": "FINRA: Evaluating Performance", "url": "https://www.finra.org/investors/investing/investing-basics/evaluating-performance"}
+    },
+    {
+      "id": "3.2-003", "topic": "3.2", "difficulty": "easy",
+      "question": "A capital gain is long-term if the asset was held:",
+      "choices": ["More than 30 days", "Exactly one year", "At least six months", "More than one year"],
+      "answer": 3,
+      "explanation": "If you hold the asset for more than one year before disposing of it, the gain or loss is long-term. One year or less is short-term.",
+      "source": {"label": "IRS: Topic 409, Capital Gains and Losses", "url": "https://www.irs.gov/taxtopics/tc409"}
+    },
+    {
+      "id": "3.2-004", "topic": "3.2", "difficulty": "medium",
+      "question": "Short-term capital gains are taxed:",
+      "choices": ["At ordinary income rates", "At a flat 15% rate", "At 0% for most taxpayers who sell", "Only when reinvested"],
+      "answer": 0,
+      "explanation": "Gains on assets held one year or less are short-term and taxed like ordinary income. Long-term gains get lower rates.",
+      "source": {"label": "IRS: Topic 409, Capital Gains and Losses", "url": "https://www.irs.gov/taxtopics/tc409"}
+    },
+    {
+      "id": "3.2-005", "topic": "3.2", "difficulty": "medium",
+      "question": "The tax rates on most long-term capital gains are:",
+      "choices": ["A flat 25% for everyone who sells", "The same as the ordinary income tax rates", "10%, 20% or 30%, depending on age", "0%, 15% or 20%, depending on income"],
+      "answer": 3,
+      "explanation": "Net long-term capital gains are taxed at 0%, 15% or 20% depending on taxable income; most people pay no more than 15%.",
+      "source": {"label": "IRS: Topic 409, Capital Gains and Losses", "url": "https://www.irs.gov/taxtopics/tc409"}
+    },
+    {
+      "id": "3.2-006", "topic": "3.2", "difficulty": "medium",
+      "question": "An individual has $10,000 of capital losses and no capital gains. How much can offset other income this year?",
+      "choices": ["$3,000, with the rest carried forward", "$10,000, all of it against this year's income", "$1,500, with the rest lost", "$0, since there are no gains"],
+      "answer": 0,
+      "explanation": "Net capital losses can reduce other income by up to $3,000 a year ($1,500 if married filing separately). The remaining $7,000 carries forward.",
+      "source": {"label": "IRS: Topic 409, Capital Gains and Losses", "url": "https://www.irs.gov/taxtopics/tc409"}
+    },
+    {
+      "id": "3.2-007", "topic": "3.2", "difficulty": "medium",
+      "question": "Unused net capital losses beyond the annual limit:",
+      "choices": ["Carry back three years", "Are lost at year-end", "Carry forward to later years", "Get refunded by the IRS the next year"],
+      "answer": 2,
+      "explanation": "If your net capital loss is more than the yearly limit, you can carry the loss forward to later years.",
+      "source": {"label": "IRS: Topic 409, Capital Gains and Losses", "url": "https://www.irs.gov/taxtopics/tc409"}
+    },
+    {
+      "id": "3.2-008", "topic": "3.2", "difficulty": "medium",
+      "question": "A wash sale occurs when an investor sells at a loss and buys substantially identical stock within:",
+      "choices": ["30 days after the sale only", "30 days before or after the sale", "60 days before the sale only", "One year before or after the sale"],
+      "answer": 1,
+      "explanation": "A wash sale is a sale at a loss with a purchase of substantially identical securities within 30 days before or after the sale.",
+      "source": {"label": "IRS: Publication 550", "url": "https://www.irs.gov/publications/p550"}
+    },
+    {
+      "id": "3.2-009", "topic": "3.2", "difficulty": "hard",
+      "question": "An investor buys 100 shares for $1,000, sells them for $750, and buys them back 10 days later for $800. What happens to the $250 loss?",
+      "choices": ["It's disallowed and added to the new basis of $800", "It's lost permanently and can never be used", "It's deducted from the gain on some other stock", "It's deductible in full on this year's federal tax return"],
+      "answer": 0,
+      "explanation": "This is a wash sale: the $250 loss can't be deducted now. It's added to the cost of the new shares, giving a basis of $1,050.",
+      "source": {"label": "IRS: Publication 550", "url": "https://www.irs.gov/publications/p550"}
+    },
+    {
+      "id": "3.2-010", "topic": "3.2", "difficulty": "hard",
+      "question": "An investor sells stock at a loss, and her spouse buys the same stock a week later. For tax purposes, this:",
+      "choices": ["Doubles the loss", "Isn't a wash sale", "Is a wash sale", "Is a gift to the spouse"],
+      "answer": 2,
+      "explanation": "If you sell stock and your spouse or a corporation you control buys substantially identical stock, you also have a wash sale.",
+      "source": {"label": "IRS: Publication 550", "url": "https://www.irs.gov/publications/p550"}
+    },
+    {
+      "id": "3.2-011", "topic": "3.2", "difficulty": "medium",
+      "question": "Qualified dividends are taxed:",
+      "choices": ["At the lower capital gain rates", "Not at all for any investor", "At the investor's ordinary income tax rates", "At a flat 10% for everyone"],
+      "answer": 0,
+      "explanation": "Qualified dividends are ordinary dividends that qualify to be taxed at the lower capital gain rates.",
+      "source": {"label": "IRS: Topic 404, Dividends", "url": "https://www.irs.gov/taxtopics/tc404"}
+    },
+    {
+      "id": "3.2-012", "topic": "3.2", "difficulty": "hard",
+      "question": "To get qualified dividend treatment, an investor generally must hold the stock more than:",
+      "choices": ["10 days during the week of the ex-dividend date", "60 days during the 121-day period around the ex-date", "1 year during the period before the payment date", "30 days during the month before the dividend record date"],
+      "answer": 1,
+      "explanation": "The holding period test requires more than 60 days during the 121-day period that begins 60 days before the ex-dividend date.",
+      "source": {"label": "IRS: Publication 550", "url": "https://www.irs.gov/publications/p550"}
+    },
+    {
+      "id": "3.2-013", "topic": "3.2", "difficulty": "medium",
+      "question": "An investor inherits shares worth $40 each on the date of death. The original owner paid $10. The heir's basis is:",
+      "choices": ["$25 a share", "$10 a share", "$0 a share", "$40 a share"],
+      "answer": 3,
+      "explanation": "The basis of inherited property is generally its fair market value on the date of the decedent's death, often called a stepped-up basis.",
+      "source": {"label": "IRS: Gifts and inheritances FAQ", "url": "https://www.irs.gov/faqs/interest-dividends-other-types-of-income/gifts-inheritances/gifts-inheritances"}
+    },
+    {
+      "id": "3.2-014", "topic": "3.2", "difficulty": "medium",
+      "question": "A parent gives a child shares she bought for $10 that are now worth $40. For figuring the child's gain, the basis is generally:",
+      "choices": ["$40 a share, the value at the gift", "$25 a share, the average of both", "$0, because it was a gift", "$10 a share, the donor's basis"],
+      "answer": 3,
+      "explanation": "When a gift's value is at least the donor's adjusted basis, the recipient's basis is the donor's adjusted basis.",
+      "source": {"label": "IRS: Publication 551, Basis of Assets", "url": "https://www.irs.gov/pub/irs-pdf/p551.pdf"}
+    },
+    {
+      "id": "3.2-015", "topic": "3.2", "difficulty": "easy",
+      "question": "An investor's cost basis in shares bought for cash is generally:",
+      "choices": ["Their par value", "What she paid for them", "Its market value on the day you check", "The yearly dividend"],
+      "answer": 1,
+      "explanation": "The basis of property you buy is usually its cost. Gain or loss is the sale price minus the basis.",
+      "source": {"label": "IRS: Publication 551, Basis of Assets", "url": "https://www.irs.gov/pub/irs-pdf/p551.pdf"}
+    },
+    {
+      "id": "3.2-016", "topic": "3.2", "difficulty": "medium",
+      "question": "Dividends from a REIT are generally taxed as:",
+      "choices": ["Qualified dividends", "Tax-exempt income", "Return of capital only", "Ordinary income"],
+      "answer": 3,
+      "explanation": "REIT dividends are generally treated as ordinary income and don't get the reduced rates for qualified dividends.",
+      "source": {"label": "SEC: Investor Bulletin, Real Estate Investment Trusts", "url": "https://www.sec.gov/files/reits.pdf"}
+    },
+    {
+      "id": "3.2-017", "topic": "3.2", "difficulty": "medium",
+      "question": "An investor holds a stock for exactly 12 months and then sells it at a gain. The gain is:",
+      "choices": ["Long-term", "Short-term", "Tax-free", "Ordinary loss"],
+      "answer": 1,
+      "explanation": "Long-term requires holding for more than one year. Exactly one year is still one year or less, so the gain is short-term.",
+      "source": {"label": "IRS: Topic 409, Capital Gains and Losses", "url": "https://www.irs.gov/taxtopics/tc409"}
+    },
+    {
+      "id": "3.2-018", "topic": "3.2", "difficulty": "easy",
+      "question": "Which measure is generally considered the most accurate way to measure an investment's return?",
+      "choices": ["Total return", "Coupon rate", "Dividend rate", "Current yield"],
+      "answer": 0,
+      "explanation": "Total return counts both the change in value and all the income collected, so it's generally considered the most accurate measure of return.",
+      "source": {"label": "FINRA: Evaluating Performance", "url": "https://www.finra.org/investors/investing/investing-basics/evaluating-performance"}
+    },
+    {
+      "id": "3.3-001", "topic": "3.3", "difficulty": "easy",
+      "question": "Since May 28, 2024, the standard settlement cycle for most broker-dealer trades is:",
+      "choices": ["T+2", "Same day", "T+3", "T+1"],
+      "answer": 3,
+      "explanation": "The SEC shortened the standard settlement cycle for most broker-dealer transactions from T+2 to T+1, with a compliance date of May 28, 2024.",
+      "source": {"label": "Investor.gov: New T+1 Settlement Cycle", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin"}
+    },
+    {
+      "id": "3.3-002", "topic": "3.3", "difficulty": "easy",
+      "question": "An investor sells stock on a Monday, with no holidays that week. The trade settles on:",
+      "choices": ["Tuesday", "Wednesday", "Thursday", "Monday"],
+      "answer": 0,
+      "explanation": "Under T+1, a trade settles the next business day: a Monday sale settles Tuesday.",
+      "source": {"label": "FINRA: Understanding Settlement Cycles", "url": "https://www.finra.org/investors/insights/understanding-settlement-cycles"}
+    },
+    {
+      "id": "3.3-003", "topic": "3.3", "difficulty": "medium",
+      "question": "Which of these settles on the standard T+1 cycle?",
+      "choices": ["Stocks, bonds, options and ETFs", "Only municipal bonds and notes", "Only U.S. Treasury securities", "Only stocks listed on an exchange"],
+      "answer": 0,
+      "explanation": "T+1 applies to stocks, bonds, options, municipal securities, ETFs, certain mutual funds, U.S. government securities and exchange-traded limited partnerships.",
+      "source": {"label": "FINRA: Understanding Settlement Cycles", "url": "https://www.finra.org/investors/insights/understanding-settlement-cycles"}
+    },
+    {
+      "id": "3.3-004", "topic": "3.3", "difficulty": "medium",
+      "question": "The settlement date is the day:",
+      "choices": ["The confirmation is mailed to the client", "The issuer declares its next dividend", "The order is executed on an exchange", "Money and securities must be delivered"],
+      "answer": 3,
+      "explanation": "Trade date is the day the order executes; settlement date is the day the trade is finalized and funds and securities must be delivered.",
+      "source": {"label": "FINRA: Understanding Settlement Cycles", "url": "https://www.finra.org/investors/insights/understanding-settlement-cycles"}
+    },
+    {
+      "id": "3.3-005", "topic": "3.3", "difficulty": "medium",
+      "question": "An investor buys stock in a cash account and sells it before paying for the purchase. This is called:",
+      "choices": ["Short selling", "Freeriding", "Front running", "Wash selling"],
+      "answer": 1,
+      "explanation": "In a cash account you must pay for a purchase before selling it. Buying and selling before paying is freeriding, which Regulation T prohibits.",
+      "source": {"label": "Investor.gov: Freeriding", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/freeriding"}
+    },
+    {
+      "id": "3.3-006", "topic": "3.3", "difficulty": "medium",
+      "question": "After freeriding, a broker may have to freeze the cash account for:",
+      "choices": ["30 days", "10 days", "90 days", "1 year"],
+      "answer": 2,
+      "explanation": "Freeriding may require the broker to freeze the cash account for 90 days. During that time, purchases must be fully paid for on the trade date.",
+      "source": {"label": "Investor.gov: Freeriding", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/freeriding"}
+    },
+    {
+      "id": "3.3-007", "topic": "3.3", "difficulty": "hard",
+      "question": "During a 90-day cash account freeze, the customer:",
+      "choices": ["Can't buy or sell any securities at all until the 90 days end", "Must move the account to a different broker-dealer", "Can still buy, but must pay in full on the trade date", "Can buy only on margin until the freeze ends"],
+      "answer": 2,
+      "explanation": "During the 90-day freeze, an investor may still purchase securities in the cash account but must fully pay for any purchase on the trade date.",
+      "source": {"label": "Investor.gov: Freeriding", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/freeriding"}
+    },
+    {
+      "id": "3.3-008", "topic": "3.3", "difficulty": "medium",
+      "question": "Under SEC Rule 10b-10, a customer trade confirmation must be sent:",
+      "choices": ["With the next quarterly statement", "Within 30 days after the trade date, by regular mail", "At or before completion of the transaction", "Only if the customer requests one"],
+      "answer": 2,
+      "explanation": "Rule 10b-10 requires a written confirmation at or before completion of the transaction.",
+      "source": {"label": "Cornell LII: 17 CFR 240.10b-10", "url": "https://www.law.cornell.edu/cfr/text/17/240.10b-10"}
+    },
+    {
+      "id": "3.3-009", "topic": "3.3", "difficulty": "medium",
+      "question": "Which item must a trade confirmation disclose?",
+      "choices": ["The customer's annual income and net worth", "Whether the firm acted as agent or principal", "The rep's personal holdings of the same stock that was traded", "The firm's profit for the full quarter"],
+      "answer": 1,
+      "explanation": "Confirmations must show the date and time, the security, price and quantity, the firm's capacity (agent or principal) and, for agency trades, the remuneration.",
+      "source": {"label": "Cornell LII: 17 CFR 240.10b-10", "url": "https://www.law.cornell.edu/cfr/text/17/240.10b-10"}
+    },
+    {
+      "id": "3.3-010", "topic": "3.3", "difficulty": "easy",
+      "question": "FINRA requires customer account statements at least:",
+      "choices": ["Once every calendar quarter", "Once a month", "Once a year, with the tax forms", "Only on request"],
+      "answer": 0,
+      "explanation": "FINRA Rule 2231 requires firms to send account statements to customers at least once each calendar quarter.",
+      "source": {"label": "FINRA Rule 2231", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2231"}
+    },
+    {
+      "id": "3.3-011", "topic": "3.3", "difficulty": "medium",
+      "question": "When securities are held in street name, who is the registered owner on the issuer's books?",
+      "choices": ["The investor who bought them", "The SEC, holding them in trust for investors", "The broker-dealer or its nominee", "The exchange where they trade"],
+      "answer": 2,
+      "explanation": "In street name, securities are registered in the name of an intermediary, and the broker-dealer's records show you as the beneficial owner.",
+      "source": {"label": "Investor.gov: Holding Your Securities", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-97"}
+    },
+    {
+      "id": "3.3-012", "topic": "3.3", "difficulty": "medium",
+      "question": "Under direct registration (DRS), securities are:",
+      "choices": ["Registered in your name in book-entry form", "Registered in your broker's name instead of yours", "Issued to you as paper certificates", "Held by the SEC for safekeeping"],
+      "answer": 0,
+      "explanation": "With direct registration, the security is registered in your name on the issuer's books and held for you in book-entry form, with no paper certificate.",
+      "source": {"label": "Investor.gov: Holding Your Securities", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-97"}
+    },
+    {
+      "id": "3.3-013", "topic": "3.3", "difficulty": "medium",
+      "question": "What is a downside of holding physical stock certificates?",
+      "choices": ["They may cost extra and be slower to sell", "They give up the right to vote the shares", "They can't be transferred to an heir", "Dividends on them are taxed at a higher rate"],
+      "answer": 0,
+      "explanation": "You might be charged a fee for a paper certificate and have difficulty selling or transferring quickly.",
+      "source": {"label": "Investor.gov: Holding Your Securities", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-97"}
+    },
+    {
+      "id": "3.3-014", "topic": "3.3", "difficulty": "easy",
+      "question": "A proxy statement tells shareholders:",
+      "choices": ["When the meeting is and what they'll vote on", "Which brokers hold the most of the company's stock", "How much each executive was paid last week", "The price at which the company will buy shares"],
+      "answer": 0,
+      "explanation": "A proxy statement tells shareholders when and where the meeting is and details the matters to be voted on. They can vote in person or by proxy.",
+      "source": {"label": "Investor.gov: Proxy Statements", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/proxy-statements"}
+    },
+    {
+      "id": "3.3-015", "topic": "3.3", "difficulty": "medium",
+      "question": "Voting by proxy means:",
+      "choices": ["Giving up your voting rights for good", "Voting only on executive pay and nothing else", "Authorizing someone else to vote your shares", "Selling your vote for a fee to the company"],
+      "answer": 2,
+      "explanation": "A proxy lets a shareholder have another person vote their shares at the meeting, as the shareholder instructs.",
+      "source": {"label": "Investor.gov: Proxy Statements", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/proxy-statements"}
+    },
+    {
+      "id": "3.3-016", "topic": "3.3", "difficulty": "medium",
+      "question": "Under SEC rules, a tender offer generally must stay open for at least:",
+      "choices": ["60 calendar days", "20 business days", "5 business days", "10 calendar days"],
+      "answer": 1,
+      "explanation": "Rule 14e-1 requires tender offers to remain open at least 20 business days. SEC exemptive orders issued in 2026 allow shorter periods for certain types.",
+      "source": {"label": "SEC: Financial Reporting Manual, Topic 14", "url": "https://www.sec.gov/corpfin/cf-manual/topic-14"}
+    },
+    {
+      "id": "3.3-017", "topic": "3.3", "difficulty": "medium",
+      "question": "In a tender offer, the bidder:",
+      "choices": ["Exchanges the company's bonds for preferred stock", "Asks shareholders to elect a new board of directors", "Offers to buy shares directly from shareholders", "Sells newly issued shares to the general public"],
+      "answer": 2,
+      "explanation": "The essence of a tender offer is that the bidder goes directly to a company's shareholders with an offer to buy their shares, often at a premium.",
+      "source": {"label": "SEC: Financial Reporting Manual, Topic 14", "url": "https://www.sec.gov/corpfin/cf-manual/topic-14"}
+    },
+    {
+      "id": "3.3-018", "topic": "3.3", "difficulty": "medium",
+      "question": "Under T+1, why isn't starting an ACH transfer on the trade date enough to pay for a purchase?",
+      "choices": ["The money must actually arrive by settlement", "ACH transfers settle only on the weekend", "Brokers require payment five days in advance", "ACH payments are not accepted for stock trades"],
+      "answer": 0,
+      "explanation": "Your firm must receive payment no later than one business day after the trade. Simply starting an ACH transaction doesn't meet the requirement; the funds must be deposited.",
+      "source": {"label": "FINRA: Understanding Settlement Cycles", "url": "https://www.finra.org/investors/insights/understanding-settlement-cycles"}
+    },
+    {
+      "id": "3.4-001", "topic": "3.4", "difficulty": "easy",
+      "question": "Which information must a firm record when opening a customer account?",
+      "choices": ["The total annual revenue of the customer's employer", "The customer's credit card numbers", "Whether the customer is of legal age", "The customer's political party"],
+      "answer": 2,
+      "explanation": "FINRA Rule 4512 requires the customer's name and residence, whether the customer is of legal age, the responsible associated person and the accepting principal's signature.",
+      "source": {"label": "FINRA Rule 4512", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512"}
+    },
+    {
+      "id": "3.4-002", "topic": "3.4", "difficulty": "medium",
+      "question": "Whose signature on the account record shows that the firm accepted a new account?",
+      "choices": ["The customer's employer, spouse or closest relative", "A partner, officer or manager (principal)", "A FINRA examiner assigned to the firm", "The customer's trusted contact person"],
+      "answer": 1,
+      "explanation": "Rule 4512 requires the signature of the partner, officer or manager denoting that the account has been accepted.",
+      "source": {"label": "FINRA Rule 4512", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512"}
+    },
+    {
+      "id": "3.4-003", "topic": "3.4", "difficulty": "medium",
+      "question": "A trusted contact person must be at least:",
+      "choices": ["18 years old", "65 years old", "21 years old", "25 years old"],
+      "answer": 0,
+      "explanation": "Rule 4512 calls for the name and contact information of a trusted contact person age 18 or older.",
+      "source": {"label": "FINRA Rule 4512", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512"}
+    },
+    {
+      "id": "3.4-004", "topic": "3.4", "difficulty": "medium",
+      "question": "A new retail customer won't name a trusted contact person. The firm:",
+      "choices": ["May still open the account after reasonable efforts", "Must report the customer to FINRA", "Must name a contact for the customer", "Must refuse to open the account until the customer names one"],
+      "answer": 0,
+      "explanation": "The firm must make reasonable efforts to obtain a trusted contact, but can open or maintain the account if the customer doesn't provide one.",
+      "source": {"label": "FINRA Rule 4512", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512"}
+    },
+    {
+      "id": "3.4-005", "topic": "3.4", "difficulty": "medium",
+      "question": "A firm may contact a customer's trusted contact person to:",
+      "choices": ["Address possible financial exploitation", "Get approval for each trade the customer makes", "Share the customer's full account history", "Sell them other products the firm offers"],
+      "answer": 0,
+      "explanation": "Firms may contact the trusted contact to address possible exploitation, confirm contact information or health status, or identify a guardian, executor, trustee or power of attorney.",
+      "source": {"label": "FINRA Rule 4512", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512"}
+    },
+    {
+      "id": "3.4-006", "topic": "3.4", "difficulty": "easy",
+      "question": "In a cash account, the customer:",
+      "choices": ["Must keep 25% equity at all times", "Can borrow half the price from the firm", "Must pay in full for every purchase", "Can sell stock short without borrowing"],
+      "answer": 2,
+      "explanation": "A cash account requires full payment for purchases. Borrowing from the firm requires a margin account.",
+      "source": {"label": "SEC: Margin, Borrowing Money to Pay for Stocks", "url": "https://www.sec.gov/files/investor/pubs/margin.htm"}
+    },
+    {
+      "id": "3.4-007", "topic": "3.4", "difficulty": "medium",
+      "question": "Before a rep can choose which securities to buy for a customer, the customer must:",
+      "choices": ["Name a trusted contact person for the account", "Give prior written authorization for discretion", "Give verbal permission over the phone each year", "Sign a margin agreement and an options agreement"],
+      "answer": 1,
+      "explanation": "FINRA Rule 3260 bars discretionary trading without the customer's prior written authorization to a stated individual and the firm's acceptance of the account.",
+      "source": {"label": "FINRA Rule 3260", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3260"}
+    },
+    {
+      "id": "3.4-008", "topic": "3.4", "difficulty": "medium",
+      "question": "In a discretionary account, each discretionary order must be:",
+      "choices": ["Promptly approved in writing by a principal", "Approved in advance by the customer, in writing, each time", "Filed with FINRA within one day", "Limited to mutual fund purchases"],
+      "answer": 0,
+      "explanation": "Rule 3260 requires a principal to promptly approve each discretionary order in writing, and the account must be reviewed at frequent intervals.",
+      "source": {"label": "FINRA Rule 3260", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3260"}
+    },
+    {
+      "id": "3.4-009", "topic": "3.4", "difficulty": "medium",
+      "question": "Trading in a discretionary account must not be:",
+      "choices": ["Excessive in size or frequency for the account", "In any securities other than blue-chip stocks", "Done more than once in any single calendar month of the year", "Placed by anyone other than the customer"],
+      "answer": 0,
+      "explanation": "Rule 3260 prohibits transactions excessive in size or frequency in view of the customer's financial resources and the character of the account.",
+      "source": {"label": "FINRA Rule 3260", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3260"}
+    },
+    {
+      "id": "3.4-010", "topic": "3.4", "difficulty": "hard",
+      "question": "A customer tells her rep: 'Buy 100 shares of XYZ today when you think the price is right.' This is:",
+      "choices": ["Full discretion that requires a written authorization before trading", "An unauthorized trade that the rep may not execute under any rule", "Time and price discretion, ending at the close of business that day", "A good-till-canceled order that stays open until it's filled or canceled"],
+      "answer": 2,
+      "explanation": "When the customer picks the security, amount and side, the rep's choice of time and price isn't full discretion. It lasts until the end of the business day unless the customer signs a dated written instruction otherwise.",
+      "source": {"label": "FINRA Rule 3260", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3260"}
+    },
+    {
+      "id": "3.4-011", "topic": "3.4", "difficulty": "medium",
+      "question": "Under FINRA Rule 2165, a specified adult is:",
+      "choices": ["Anyone 65 or older, or 18+ with an impairment", "Anyone over 70 with an account above $1 million", "Any customer who has named a trusted contact", "Any customer who is retired from full-time work"],
+      "answer": 0,
+      "explanation": "A specified adult is a natural person age 65 or older, or 18 or older whom the firm reasonably believes has a mental or physical impairment.",
+      "source": {"label": "FINRA Rule 2165", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165"}
+    },
+    {
+      "id": "3.4-012", "topic": "3.4", "difficulty": "medium",
+      "question": "Under FINRA Rule 2165, a firm that suspects financial exploitation may:",
+      "choices": ["Move the assets into the trusted contact's account", "Close the account and keep the customer's assets until a court rules", "Freeze the account for one year without notice", "Place a temporary hold on a disbursement or transaction"],
+      "answer": 3,
+      "explanation": "A firm may place a temporary hold on a disbursement of funds or securities, or on a securities transaction, in a specified adult's account.",
+      "source": {"label": "FINRA Rule 2165", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165"}
+    },
+    {
+      "id": "3.4-013", "topic": "3.4", "difficulty": "hard",
+      "question": "How long can an initial Rule 2165 temporary hold last before any extension?",
+      "choices": ["5 business days", "30 calendar days", "15 business days", "90 calendar days"],
+      "answer": 2,
+      "explanation": "The initial hold expires no later than 15 business days after it's placed. It may be extended 10 business days, and up to 30 more if the matter has been reported to a regulator or court.",
+      "source": {"label": "FINRA Rule 2165", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165"}
+    },
+    {
+      "id": "3.4-014", "topic": "3.4", "difficulty": "medium",
+      "question": "After placing a Rule 2165 hold, the firm must notify authorized parties and the trusted contact within:",
+      "choices": ["2 business days", "10 business days", "30 calendar days", "24 hours"],
+      "answer": 0,
+      "explanation": "Notice is due within two business days after the hold is placed, unless the person is unavailable or suspected of the exploitation.",
+      "source": {"label": "FINRA Rule 2165", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165"}
+    },
+    {
+      "id": "3.4-015", "topic": "3.4", "difficulty": "medium",
+      "question": "Which statement about FINRA Rule 2165 holds is accurate?",
+      "choices": ["The rule is a safe harbor; firms may hold but needn't", "Holds require a court order before they start", "Holds may last as long as the firm decides", "Firms must place a hold on every withdrawal by a senior customer"],
+      "answer": 0,
+      "explanation": "Rule 2165 gives firms a safe harbor when they place holds under it. It doesn't require firms to place holds.",
+      "source": {"label": "FINRA Rule 2165", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165"}
+    },
+    {
+      "id": "3.4-016", "topic": "3.4", "difficulty": "medium",
+      "question": "Under ACATS (FINRA Rule 11870), the carrying firm must validate or take exception to a transfer instruction within:",
+      "choices": ["5 business days", "1 business day", "10 business days", "3 business days"],
+      "answer": 1,
+      "explanation": "The carrying member must validate the transfer instruction or take exception to it within one business day.",
+      "source": {"label": "FINRA Rule 11870", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/11870"}
+    },
+    {
+      "id": "3.4-017", "topic": "3.4", "difficulty": "medium",
+      "question": "Once an ACATS transfer is validated, the carrying firm must complete it within:",
+      "choices": ["10 business days", "3 business days", "30 calendar days", "1 business day"],
+      "answer": 1,
+      "explanation": "The carrying member must complete the transfer within three business days following validation.",
+      "source": {"label": "FINRA Rule 11870", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/11870"}
+    },
+    {
+      "id": "3.4-018", "topic": "3.4", "difficulty": "medium",
+      "question": "A margin account lets a customer:",
+      "choices": ["Avoid paying any interest on the amounts it borrows from the firm", "Borrow from the firm, using securities as collateral", "Skip the margin disclosure statement", "Buy without the firm being able to sell"],
+      "answer": 1,
+      "explanation": "In a margin account, the firm lends money and the securities serve as collateral. The firm can sell them if equity falls too low.",
+      "source": {"label": "FINRA: Brokerage Accounts", "url": "https://www.finra.org/investors/investing/investment-accounts/brokerage-accounts"}
+    },
+    {
+      "id": "3.4-019", "topic": "3.4", "difficulty": "easy",
+      "question": "Which account requires an Options Disclosure Document and a signed options agreement?",
+      "choices": ["A custodial account", "A cash account", "A 529 account", "An options account"],
+      "answer": 3,
+      "explanation": "FINRA Rule 2360 requires delivery of the Options Disclosure Document, principal approval and a signed agreement within 15 days after approval.",
+      "source": {"label": "FINRA Rule 2360", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2360"}
+    },
+    {
+      "id": "3.5-001", "topic": "3.5", "difficulty": "easy",
+      "question": "Two people own an account as joint tenants with right of survivorship (JTWROS). One dies. The assets:",
+      "choices": ["Are frozen until both die", "Are split by a probate court", "Go to the deceased's estate", "Pass to the surviving owner"],
+      "answer": 3,
+      "explanation": "With JTWROS, when one co-owner dies, all the assets in the account can pass to the other co-owner(s) without going through probate.",
+      "source": {"label": "FINRA: Plan Now to Smooth the Transfer of Your Brokerage Account Assets on Death", "url": "https://www.finra.org/investors/insights/plan-ahead-transfer-your-brokerage-account-assets-death"}
+    },
+    {
+      "id": "3.5-002", "topic": "3.5", "difficulty": "medium",
+      "question": "Two people own an account as tenants in common. One dies. That person's share:",
+      "choices": ["Passes to the other owner automatically", "Goes to their estate or beneficiary", "Returns to the broker-dealer", "Is split equally among all the heirs"],
+      "answer": 1,
+      "explanation": "Tenants in common each hold an individual interest. A deceased holder's share can go to their beneficiary; the survivor has no right of survivorship to it.",
+      "source": {"label": "FINRA: Plan Now to Smooth the Transfer of Your Brokerage Account Assets on Death", "url": "https://www.finra.org/investors/insights/plan-ahead-transfer-your-brokerage-account-assets-death"}
+    },
+    {
+      "id": "3.5-003", "topic": "3.5", "difficulty": "medium",
+      "question": "With a transfer on death (TOD) registration, the owner:",
+      "choices": ["Gives up control of the account to the beneficiaries right away", "Keeps control while alive; beneficiaries get it at death", "Must get the beneficiaries' consent for each trade", "Can't change the beneficiaries after opening it"],
+      "answer": 1,
+      "explanation": "With TOD, you keep control during your life; after death, ownership passes to the named beneficiaries. You can change or cancel the TOD while living.",
+      "source": {"label": "FINRA: Plan Now to Smooth the Transfer of Your Brokerage Account Assets on Death", "url": "https://www.finra.org/investors/insights/plan-ahead-transfer-your-brokerage-account-assets-death"}
+    },
+    {
+      "id": "3.5-004", "topic": "3.5", "difficulty": "hard",
+      "question": "A customer's will leaves her account to her son, but the account's TOD form names her daughter. Who generally gets the account?",
+      "choices": ["The son, because a will always overrides any account registration form", "Neither child until the will is fully contested", "Both children equally, split by the probate court", "The daughter, because a TOD designation supersedes a will"],
+      "answer": 3,
+      "explanation": "A TOD or other beneficiary designation supersedes your will, which is why designations should match your estate plan.",
+      "source": {"label": "FINRA: Plan Now to Smooth the Transfer of Your Brokerage Account Assets on Death", "url": "https://www.finra.org/investors/insights/plan-ahead-transfer-your-brokerage-account-assets-death"}
+    },
+    {
+      "id": "3.5-005", "topic": "3.5", "difficulty": "medium",
+      "question": "In an UGMA or UTMA custodial account, who owns the assets?",
+      "choices": ["The custodian named on the account", "The donor's estate", "The minor beneficiary", "The minor's parents"],
+      "answer": 2,
+      "explanation": "When a UTMA/UGMA account is funded, the minor becomes the owner; the custodian manages the property until the minor reaches the age of majority.",
+      "source": {"label": "FINRA: UTMA and UGMA Accounts", "url": "https://www.finra.org/rules-guidance/guidance/reports/2019-report-exam-findings-and-observations/utma-and-ugma"}
+    },
+    {
+      "id": "3.5-006", "topic": "3.5", "difficulty": "medium",
+      "question": "A grandparent deposits $5,000 into a grandchild's UTMA account. That gift:",
+      "choices": ["Returns at age 21", "Can be taken back anytime", "Is a loan to the minor", "Is irrevocable"],
+      "answer": 3,
+      "explanation": "Depositing assets into an UTMA/UGMA account is an irrevocable transfer from the donor to the beneficiary.",
+      "source": {"label": "FINRA: Regulatory Notice 20-07", "url": "https://www.finra.org/rules-guidance/notices/20-07"}
+    },
+    {
+      "id": "3.5-007", "topic": "3.5", "difficulty": "medium",
+      "question": "When a UTMA beneficiary reaches the age of majority, the custodian:",
+      "choices": ["Must sell everything and donate the proceeds", "Must transfer the property to the beneficiary", "Becomes the account's joint owner for life", "Keeps managing it until the custodian retires"],
+      "answer": 1,
+      "explanation": "At the age of majority, the custodian is required to transfer the custodial property to the beneficiary, and generally loses authority over it.",
+      "source": {"label": "FINRA: UTMA and UGMA Accounts", "url": "https://www.finra.org/rules-guidance/guidance/reports/2019-report-exam-findings-and-observations/utma-and-ugma"}
+    },
+    {
+      "id": "3.5-008", "topic": "3.5", "difficulty": "medium",
+      "question": "How many minors can be the beneficiary of a single UGMA/UTMA account?",
+      "choices": ["One", "Two", "Any number", "Up to five"],
+      "answer": 0,
+      "explanation": "Only one child is permitted in each UGMA or UTMA account.",
+      "source": {"label": "Example account application (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1655199/000157104916013965/t1600990_exd.htm"}
+    },
+    {
+      "id": "3.5-009", "topic": "3.5", "difficulty": "easy",
+      "question": "Contributions to a Roth IRA are:",
+      "choices": ["Deductible after 59½", "Deductible up to $3,000", "Always tax-deductible", "Never tax-deductible"],
+      "answer": 3,
+      "explanation": "Roth IRA contributions are never deductible, but qualified distributions aren't taxed.",
+      "source": {"label": "IRS: Instructions for Form 8606", "url": "https://www.irs.gov/instructions/i8606"}
+    },
+    {
+      "id": "3.5-010", "topic": "3.5", "difficulty": "medium",
+      "question": "A Roth IRA distribution is qualified, and tax-free, if it's made at least five years after the first contribution and:",
+      "choices": ["After age 50, or when buying a first car or boat", "After age 59½, or on death or disability", "Within 60 days of a job change", "Before the required beginning date"],
+      "answer": 1,
+      "explanation": "Qualified Roth distributions must come at least 5 years after the first Roth contribution and be made on or after age 59½, or because of death or disability.",
+      "source": {"label": "IRS: Topic 451, IRAs", "url": "https://www.irs.gov/taxtopics/tc451"}
+    },
+    {
+      "id": "3.5-011", "topic": "3.5", "difficulty": "medium",
+      "question": "Required minimum distributions from a traditional IRA begin at age:",
+      "choices": ["65", "73", "59½", "70½"],
+      "answer": 1,
+      "explanation": "RMDs generally start at age 73, with the first one due by April 1 of the following year.",
+      "source": {"label": "IRS: Required Minimum Distributions FAQs", "url": "https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs"}
+    },
+    {
+      "id": "3.5-012", "topic": "3.5", "difficulty": "medium",
+      "question": "Required minimum distributions from a Roth IRA:",
+      "choices": ["Don't apply while the original owner is alive", "Apply only if the Roth is older than 5 years", "Begin at age 59½ for every Roth owner", "Begin at age 73, exactly as they do for a traditional IRA"],
+      "answer": 0,
+      "explanation": "There are no minimum required distributions during the lifetime of a Roth IRA's owner. RMD rules apply to beneficiaries after the owner's death.",
+      "source": {"label": "IRS: Instructions for Form 8606", "url": "https://www.irs.gov/instructions/i8606"}
+    },
+    {
+      "id": "3.5-013", "topic": "3.5", "difficulty": "medium",
+      "question": "What is the IRA contribution limit for 2026 for someone under 50?",
+      "choices": ["$8,600", "$7,500", "$7,000", "$24,500"],
+      "answer": 1,
+      "explanation": "The IRS raised the IRA limit to $7,500 for 2026 (from $7,000). The catch-up for age 50+ is $1,100, for $8,600 total.",
+      "source": {"label": "IRS: 401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500", "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"}
+    },
+    {
+      "id": "3.5-014", "topic": "3.5", "difficulty": "medium",
+      "question": "The 2026 elective deferral limit for 401(k), 403(b) and governmental 457 plans is:",
+      "choices": ["$24,500", "$23,500", "$7,500", "$25,500"],
+      "answer": 0,
+      "explanation": "The 2026 limit is $24,500, up from $23,500 for 2025. For 2027 it rises to $25,500.",
+      "source": {"label": "IRS: 401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500", "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"}
+    },
+    {
+      "id": "3.5-015", "topic": "3.5", "difficulty": "hard",
+      "question": "Starting in 2026, an employee whose prior-year wages from the employer exceeded $150,000 must make 401(k) catch-up contributions:",
+      "choices": ["Only after reaching age 65", "Only into a separate traditional IRA", "On a Roth (after-tax) basis", "On a pre-tax basis only"],
+      "answer": 2,
+      "explanation": "Starting in 2026, plans offering catch-ups must require them to be Roth contributions for participants whose prior-year wages from the plan sponsor exceeded $150,000.",
+      "source": {"label": "IRS: Retirement topics, catch-up contributions", "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions"}
+    },
+    {
+      "id": "3.5-016", "topic": "3.5", "difficulty": "hard",
+      "question": "For 2026, the higher 401(k) catch-up limit for participants who turn 60 to 63 is:",
+      "choices": ["$8,000", "$7,500", "$11,250", "$1,100"],
+      "answer": 2,
+      "explanation": "For 2026 the higher catch-up for ages 60 to 63 is $11,250 instead of the regular $8,000.",
+      "source": {"label": "IRS: Retirement topics, catch-up contributions", "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions"}
+    },
+    {
+      "id": "3.5-017", "topic": "3.5", "difficulty": "medium",
+      "question": "Who contributes to a SEP plan?",
+      "choices": ["Only the employees", "Only the IRS, as a credit", "Both, by salary deferral", "Only the employer"],
+      "answer": 3,
+      "explanation": "SEPs permit employer contributions only, made to traditional IRAs (SEP-IRAs) set up for each eligible employee.",
+      "source": {"label": "IRS: Simplified Employee Pension plan (SEP)", "url": "https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep"}
+    },
+    {
+      "id": "3.5-018", "topic": "3.5", "difficulty": "medium",
+      "question": "A SIMPLE plan is available to businesses with:",
+      "choices": ["500 or fewer employees", "At least 1,000 employees", "100 or fewer employees", "Only one employee"],
+      "answer": 2,
+      "explanation": "A SIMPLE plan lets a business with 100 or fewer employees offer retirement benefits through employee salary reductions plus employer contributions.",
+      "source": {"label": "IRS: Retirement plans definitions", "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-plans-definitions"}
+    },
+    {
+      "id": "3.5-019", "topic": "3.5", "difficulty": "medium",
+      "question": "ERISA generally covers:",
+      "choices": ["Private-sector employer retirement plans", "Individual retirement accounts and nothing else", "State and local government plans", "All church-sponsored pension plans"],
+      "answer": 0,
+      "explanation": "ERISA sets minimum standards for retirement plans in private industry. It doesn't cover government plans or most church plans.",
+      "source": {"label": "U.S. Department of Labor: ERISA", "url": "https://www.dol.gov/general/topic/retirement/erisa"}
+    },
+    {
+      "id": "3.5-020", "topic": "3.5", "difficulty": "medium",
+      "question": "A 401(k) distribution is paid directly to the employee, who plans to roll it into an IRA. The plan must:",
+      "choices": ["Withhold 10% as an early-withdrawal tax", "Withhold 20% for federal income tax", "Send the money to the IRS for 60 days", "Withhold nothing, since it's a rollover"],
+      "answer": 1,
+      "explanation": "If an eligible rollover distribution is paid to you, the payer must withhold 20%, even if you plan to roll it over. A direct rollover avoids the withholding.",
+      "source": {"label": "IRS: Publication 575", "url": "https://www.irs.gov/publications/p575"}
+    },
+    {
+      "id": "3.5-021", "topic": "3.5", "difficulty": "medium",
+      "question": "After receiving a retirement plan distribution, how long does an investor generally have to roll it over?",
+      "choices": ["30 days", "60 days", "90 days", "1 year"],
+      "answer": 1,
+      "explanation": "You generally must complete the rollover by the 60th day after you receive the distribution.",
+      "source": {"label": "IRS: Rollovers of retirement plan and IRA distributions", "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions"}
+    },
+    {
+      "id": "3.5-022", "topic": "3.5", "difficulty": "hard",
+      "question": "How many IRA-to-IRA 60-day rollovers may an investor make in a 12-month period?",
+      "choices": ["Unlimited", "One", "Four", "Two"],
+      "answer": 1,
+      "explanation": "Only one IRA-to-IRA rollover is allowed in any 12-month period. Direct trustee-to-trustee transfers aren't limited this way.",
+      "source": {"label": "IRS: Publication 590-A, rollover chart", "url": "https://taxmap.irs.gov/taxmap/pubs/p590a-008.htm"}
+    },
+    {
+      "id": "3.5-023", "topic": "3.5", "difficulty": "medium",
+      "question": "Total contributions to all Coverdell ESAs for one beneficiary are limited each year to:",
+      "choices": ["$2,000", "$5,000", "$20,000", "$7,500"],
+      "answer": 0,
+      "explanation": "Total contributions for a beneficiary can't exceed $2,000 a year, no matter how many Coverdell ESAs have been set up.",
+      "source": {"label": "IRS: Publication 970", "url": "https://www.irs.gov/publications/p970"}
+    },
+    {
+      "id": "3.5-024", "topic": "3.5", "difficulty": "medium",
+      "question": "Contributions to a Coverdell ESA can't be made after the beneficiary reaches age:",
+      "choices": ["18, unless the beneficiary has special needs", "30, unless the beneficiary is still enrolled in college", "59½, unless the account is a Roth", "21, unless the beneficiary is in school"],
+      "answer": 0,
+      "explanation": "Coverdell contributions must be made before the beneficiary turns 18 (unless a special needs beneficiary), and amounts generally must be distributed by age 30.",
+      "source": {"label": "IRS: Publication 970", "url": "https://www.irs.gov/publications/p970"}
+    },
+    {
+      "id": "3.6-001", "topic": "3.6", "difficulty": "easy",
+      "question": "Money laundering is the process of:",
+      "choices": ["Making illegally gained money appear legitimate", "Exchanging foreign currency at a bank or airport", "Moving legal money between bank accounts each day", "Paying taxes late on legally earned income"],
+      "answer": 0,
+      "explanation": "Money laundering is the process of making illegally gained proceeds ('dirty money') appear legal ('clean').",
+      "source": {"label": "FinCEN: History of Anti-Money Laundering Laws", "url": "https://www.fincen.gov/resources/history-anti-money-laundering-laws"}
+    },
+    {
+      "id": "3.6-002", "topic": "3.6", "difficulty": "easy",
+      "question": "What is the usual order of the three stages of money laundering?",
+      "choices": ["Integration, layering, placement", "Placement, layering, integration", "Placement, integration, layering", "Layering, placement, integration"],
+      "answer": 1,
+      "explanation": "Money laundering typically involves three steps: placement, layering and integration.",
+      "source": {"label": "FinCEN: History of Anti-Money Laundering Laws", "url": "https://www.fincen.gov/resources/history-anti-money-laundering-laws"}
+    },
+    {
+      "id": "3.6-003", "topic": "3.6", "difficulty": "medium",
+      "question": "A criminal deposits drug cash into several bank accounts. Which stage of money laundering is this?",
+      "choices": ["Placement", "Layering", "Structuring", "Integration"],
+      "answer": 0,
+      "explanation": "Placement is when illegal funds are first introduced into the financial system, such as by depositing cash or buying money orders.",
+      "source": {"label": "FINRA: Notice to Members 02-21", "url": "https://www.finra.org/rules-guidance/notices/02-21"}
+    },
+    {
+      "id": "3.6-004", "topic": "3.6", "difficulty": "medium",
+      "question": "Funds are wired through many accounts in different countries to hide their source. Which stage is this?",
+      "choices": ["Integration", "Layering", "Placement", "Blocking"],
+      "answer": 1,
+      "explanation": "In layering, funds are moved into other accounts or institutions to further separate the proceeds from their criminal origin.",
+      "source": {"label": "FINRA: Notice to Members 02-21", "url": "https://www.finra.org/rules-guidance/notices/02-21"}
+    },
+    {
+      "id": "3.6-005", "topic": "3.6", "difficulty": "medium",
+      "question": "Laundered money is used to buy a business and real estate so it looks legitimate. Which stage is this?",
+      "choices": ["Integration", "Placement", "Layering", "Structuring"],
+      "answer": 0,
+      "explanation": "Integration means converting the illicit funds into a seemingly legitimate form, such as businesses, cars or real estate.",
+      "source": {"label": "FinCEN: Money Laundering in the Commercial Real Estate Industry", "url": "https://www.fincen.gov/money-laundering-commercial-real-estate-industry"}
+    },
+    {
+      "id": "3.6-006", "topic": "3.6", "difficulty": "medium",
+      "question": "Under FINRA Rule 3310, a firm's AML program must be:",
+      "choices": ["Created only after the firm's first suspicious trade", "Run by an outside bank rather than the firm itself", "Written and approved in writing by senior management", "Filed with the SEC and approved by the SEC each year"],
+      "answer": 2,
+      "explanation": "Each member must have a written AML program approved in writing by a member of senior management.",
+      "source": {"label": "FINRA Rule 3310", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3310"}
+    },
+    {
+      "id": "3.6-007", "topic": "3.6", "difficulty": "medium",
+      "question": "For a firm that holds customer accounts, independent testing of its AML program must be done:",
+      "choices": ["Only when FINRA asks", "Every two years", "Every five years", "Every year"],
+      "answer": 3,
+      "explanation": "Independent testing is annual (calendar-year basis). Firms that don't hold customer accounts or execute customer transactions test every two years.",
+      "source": {"label": "FINRA Rule 3310", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3310"}
+    },
+    {
+      "id": "3.6-008", "topic": "3.6", "difficulty": "medium",
+      "question": "Which is required under FINRA's AML rule?",
+      "choices": ["A separate AML firm for each branch office", "An AML bond posted with the U.S. Treasury", "A named AML compliance person reported to FINRA", "Customer approval of the firm's AML program"],
+      "answer": 2,
+      "explanation": "Each firm must designate an individual responsible for day-to-day AML operations, identify that person to FINRA and promptly report any change.",
+      "source": {"label": "FINRA Rule 3310", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3310"}
+    },
+    {
+      "id": "3.6-009", "topic": "3.6", "difficulty": "easy",
+      "question": "Under the customer identification program (CIP), a broker-dealer must get which information before opening an individual's account?",
+      "choices": ["Name, net worth, tax bracket and spouse's ID", "Name, phone number, email and hobbies", "Name, date of birth, address and ID number", "Name, employer, salary and credit score"],
+      "answer": 2,
+      "explanation": "At a minimum, the CIP requires name, date of birth (for individuals), address and an identification number before the account is opened.",
+      "source": {"label": "Cornell LII: 31 CFR 1023.220", "url": "https://www.law.cornell.edu/cfr/text/31/1023.220"}
+    },
+    {
+      "id": "3.6-010", "topic": "3.6", "difficulty": "medium",
+      "question": "Under the CIP rule, when must a broker-dealer verify a new customer's identity?",
+      "choices": ["Only if the customer deposits over $10,000", "Within a reasonable time before or after opening", "Only before the customer's first withdrawal", "Within one year after the account is first opened"],
+      "answer": 1,
+      "explanation": "The firm must verify identity within a reasonable time before or after the customer's account is opened.",
+      "source": {"label": "Cornell LII: 31 CFR 1023.220", "url": "https://www.law.cornell.edu/cfr/text/31/1023.220"}
+    },
+    {
+      "id": "3.6-011", "topic": "3.6", "difficulty": "hard",
+      "question": "For a legal entity customer, a firm must identify as beneficial owners every individual who owns at least:",
+      "choices": ["5% of the equity, plus every company officer", "50% of the equity, and no control person", "25% of the equity, plus one control person", "10% of the equity, plus all board members"],
+      "answer": 2,
+      "explanation": "Beneficial owners include each individual owning 25% or more of the equity, plus a single individual with significant responsibility to control, manage or direct the entity.",
+      "source": {"label": "Cornell LII: 31 CFR 1010.230", "url": "https://www.law.cornell.edu/cfr/text/31/1010.230"}
+    },
+    {
+      "id": "3.6-012", "topic": "3.6", "difficulty": "easy",
+      "question": "A currency transaction report (CTR) is required for cash transactions of:",
+      "choices": ["More than $10,000", "$3,000 or more", "Any amount at all", "$5,000 or more"],
+      "answer": 0,
+      "explanation": "Financial institutions must report each transaction in currency of more than $10,000.",
+      "source": {"label": "Cornell LII: 31 CFR 1010.311", "url": "https://www.law.cornell.edu/cfr/text/31/1010.311"}
+    },
+    {
+      "id": "3.6-013", "topic": "3.6", "difficulty": "medium",
+      "question": "A CTR must be filed within how many days after the transaction?",
+      "choices": ["15 days", "60 days", "5 days", "30 days"],
+      "answer": 0,
+      "explanation": "A CTR must be filed within 15 days following the day of the reportable transaction, and copies kept for five years.",
+      "source": {"label": "Cornell LII: 31 CFR 1010.306", "url": "https://www.law.cornell.edu/cfr/text/31/1010.306"}
+    },
+    {
+      "id": "3.6-014", "topic": "3.6", "difficulty": "medium",
+      "question": "A broker-dealer must file a suspicious activity report (SAR) on suspicious transactions involving at least:",
+      "choices": ["$10,000", "$1,000", "$5,000", "$3,000"],
+      "answer": 2,
+      "explanation": "Broker-dealers file SARs on suspicious transactions involving at least $5,000 in funds or other assets.",
+      "source": {"label": "Cornell LII: 31 CFR 1023.320", "url": "https://www.law.cornell.edu/cfr/text/31/1023.320"}
+    },
+    {
+      "id": "3.6-015", "topic": "3.6", "difficulty": "medium",
+      "question": "A SAR generally must be filed within how many days of first detecting the suspicious activity?",
+      "choices": ["30 calendar days", "15 calendar days", "90 calendar days", "10 business days"],
+      "answer": 0,
+      "explanation": "A SAR is due within 30 calendar days of initial detection, extendable by up to 30 more days if no suspect is identified (60 days at most).",
+      "source": {"label": "Cornell LII: 31 CFR 1023.320", "url": "https://www.law.cornell.edu/cfr/text/31/1023.320"}
+    },
+    {
+      "id": "3.6-016", "topic": "3.6", "difficulty": "medium",
+      "question": "A firm files a SAR on a customer. Which is true?",
+      "choices": ["The customer may appeal it to FINRA arbitration", "The firm must send the customer a copy of it", "The firm must close the account the same day", "The firm may not tell the customer about the SAR"],
+      "answer": 3,
+      "explanation": "A firm may not disclose a SAR or any information that would reveal its existence, including to the customer involved.",
+      "source": {"label": "Cornell LII: 31 CFR 1023.320", "url": "https://www.law.cornell.edu/cfr/text/31/1023.320"}
+    },
+    {
+      "id": "3.6-017", "topic": "3.6", "difficulty": "medium",
+      "question": "A customer deposits $9,500 in cash on three days in a row to avoid a CTR. This is:",
+      "choices": ["Legal, since each is under the limit", "Fine if the money came from salary", "Structuring, a federal crime", "Layering, which isn't illegal alone"],
+      "answer": 2,
+      "explanation": "Structuring transactions to evade the currency reporting requirement is prohibited, and helping someone structure is also illegal.",
+      "source": {"label": "Cornell LII: 31 U.S.C. 5324", "url": "https://www.law.cornell.edu/uscode/text/31/5324"}
+    },
+    {
+      "id": "3.6-018", "topic": "3.6", "difficulty": "medium",
+      "question": "OFAC's Specially Designated Nationals (SDN) list identifies people whose property U.S. persons must:",
+      "choices": ["Freeze only if the amount exceeds $10,000", "Sell at market price and pay them the cash", "Report to FINRA within 30 calendar days", "Block, and report within 10 business days"],
+      "answer": 3,
+      "explanation": "Property of persons on the SDN list is blocked, U.S. persons generally can't deal with them, and blocked property must be reported to OFAC within 10 business days.",
+      "source": {"label": "OFAC: What is blocked property? (FAQ 9)", "url": "https://ofac.treasury.gov/faqs/9"}
+    },
+    {
+      "id": "3.7-001", "topic": "3.7", "difficulty": "medium",
+      "question": "Under SEC Rule 17a-4, core records such as blotters and ledgers must be kept for at least:",
+      "choices": ["10 years, all of them in paper form only", "6 years, the first 2 easily accessible", "1 year, then they may be destroyed", "3 years, the first year easily accessible"],
+      "answer": 1,
+      "explanation": "Records under 17a-3(a)(1)-(3) and certain others must be preserved for not less than 6 years, the first two years in an easily accessible place.",
+      "source": {"label": "Cornell LII: 17 CFR 240.17a-4", "url": "https://www.law.cornell.edu/cfr/text/17/240.17a-4"}
+    },
+    {
+      "id": "3.7-002", "topic": "3.7", "difficulty": "medium",
+      "question": "Under SEC Rule 17a-4, a firm's business communications must be kept for at least:",
+      "choices": ["Only until the next FINRA exam", "3 years, the first 2 easily accessible", "6 years, the first 3 easily accessible", "1 year, all of it easily accessible"],
+      "answer": 1,
+      "explanation": "Communications are among the records kept not less than three years, the first two years in an easily accessible place.",
+      "source": {"label": "Cornell LII: 17 CFR 240.17a-4", "url": "https://www.law.cornell.edu/cfr/text/17/240.17a-4"}
+    },
+    {
+      "id": "3.7-003", "topic": "3.7", "difficulty": "medium",
+      "question": "Records about opening and maintaining a customer account must be kept until at least:",
+      "choices": ["6 years after the account is closed", "3 years after the account is opened", "1 year after the customer's last trade", "The customer's 18th birthday"],
+      "answer": 0,
+      "explanation": "Account records relating to opening and maintaining an account are kept for six years after the account closes.",
+      "source": {"label": "Cornell LII: 17 CFR 240.17a-4", "url": "https://www.law.cornell.edu/cfr/text/17/240.17a-4"}
+    },
+    {
+      "id": "3.7-004", "topic": "3.7", "difficulty": "medium",
+      "question": "How long must a broker-dealer keep its articles of incorporation and minute books?",
+      "choices": ["For the life of the firm and any successor", "For 6 years after they're first created", "For 3 years after the firm registers", "Until the next annual audit is done"],
+      "answer": 0,
+      "explanation": "Partnership articles, articles of incorporation and minute books are kept during the life of the enterprise and any successor.",
+      "source": {"label": "Cornell LII: 17 CFR 240.17a-4", "url": "https://www.law.cornell.edu/cfr/text/17/240.17a-4"}
+    },
+    {
+      "id": "3.7-005", "topic": "3.7", "difficulty": "medium",
+      "question": "Under FINRA Rule 4511, records that have no specified retention period must be kept for at least:",
+      "choices": ["6 years", "3 years", "10 years", "1 year"],
+      "answer": 0,
+      "explanation": "For records with no specified period, FINRA Rule 4511 requires preservation for at least six years, in a format meeting SEA Rule 17a-4.",
+      "source": {"label": "FINRA Rule 4511", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4511"}
+    },
+    {
+      "id": "3.7-006", "topic": "3.7", "difficulty": "medium",
+      "question": "Under FINRA Rule 4513, records of written customer complaints must be kept for at least:",
+      "choices": ["3 years", "2 years", "4 years", "6 years"],
+      "answer": 2,
+      "explanation": "Each office of supervisory jurisdiction must keep a file of written customer complaints and the action taken for at least four years.",
+      "source": {"label": "FINRA Rule 4513", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4513"}
+    },
+    {
+      "id": "3.7-007", "topic": "3.7", "difficulty": "medium",
+      "question": "Where must records of written customer complaints be kept or made available?",
+      "choices": ["At the SEC's regional office only", "At FINRA's headquarters in Washington, D.C., only", "At the customer's home address", "At each office of supervisory jurisdiction"],
+      "answer": 3,
+      "explanation": "Each OSJ keeps a separate file of written complaints relating to that office, or makes them promptly available there on FINRA's request.",
+      "source": {"label": "FINRA Rule 4513", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4513"}
+    },
+    {
+      "id": "3.7-008", "topic": "3.7", "difficulty": "easy",
+      "question": "Regulation S-P mainly governs:",
+      "choices": ["Sales charges on mutual fund share classes", "Privacy of customers' personal financial information", "Short sales of listed equity securities by retail customers", "Identity verification for new bank accounts"],
+      "answer": 1,
+      "explanation": "Regulation S-P covers privacy of consumer financial information: privacy notices, limits on sharing with nonaffiliated third parties, and safeguarding customer information.",
+      "source": {"label": "SEC: Regulation S-P adopting release", "url": "https://www.sec.gov/rules-regulations/2000/06/privacy-consumer-financial-information-regulation-s-p"}
+    },
+    {
+      "id": "3.7-009", "topic": "3.7", "difficulty": "medium",
+      "question": "Before sharing a consumer's nonpublic personal information with a nonaffiliated third party (outside the exceptions), a firm must:",
+      "choices": ["Get a court order allowing the disclosure", "Give a privacy notice and a chance to opt out", "Pay the consumer a fee for the information", "Notify FINRA and wait 30 days to share it"],
+      "answer": 1,
+      "explanation": "A firm may not disclose nonpublic personal information to nonaffiliated third parties unless it first provided its privacy notice and an opt-out notice, subject to exceptions.",
+      "source": {"label": "SEC: Regulation S-P adopting release", "url": "https://www.sec.gov/rules-regulations/2000/06/privacy-consumer-financial-information-regulation-s-p"}
+    },
+    {
+      "id": "3.7-010", "topic": "3.7", "difficulty": "hard",
+      "question": "Under the 2024 Regulation S-P amendments, affected individuals must be notified of a breach of their sensitive information:",
+      "choices": ["Within 1 year after the breach is fixed", "Within 90 days, by certified mail only", "Only if more than 500 people are affected", "As soon as practicable, within 30 days"],
+      "answer": 3,
+      "explanation": "Firms must notify affected individuals as soon as practicable, but no later than 30 days after becoming aware of unauthorized access to sensitive customer information.",
+      "source": {"label": "SEC: Press release 2024-58", "url": "https://www.sec.gov/newsroom/press-releases/2024-58"}
+    },
+    {
+      "id": "3.7-011", "topic": "3.7", "difficulty": "medium",
+      "question": "The 2024 Regulation S-P amendments require covered firms to adopt:",
+      "choices": ["A national do-not-call registry", "A written incident response program", "A Section 1035 exchange policy", "A customer identification program"],
+      "answer": 1,
+      "explanation": "The amendments require a written incident response program reasonably designed to detect, respond to and recover from unauthorized access to customer information.",
+      "source": {"label": "SEC: Fact sheet, Enhancements to Regulation S-P", "url": "https://www.sec.gov/files/34-100155-fact-sheet.pdf"}
+    },
+    {
+      "id": "3.7-012", "topic": "3.7", "difficulty": "hard",
+      "question": "Under amended Regulation S-P, a firm doesn't need to send an annual privacy notice if it:",
+      "choices": ["Shares only under exceptions and hasn't changed policies", "Has fewer than 1,000 customers and no branch offices at all", "Lets customers opt out by phone instead of by mail", "Posts its privacy policy on social media once a year"],
+      "answer": 0,
+      "explanation": "Under 17 CFR 248.5(e), no annual privacy notice is required if the firm discloses nonpublic personal information to nonaffiliated third parties only under the exceptions in 248.13-248.15 and hasn't changed its disclosure policies and practices since its last notice. The 2024 amendments codified this statutory exception.",
+      "source": {"label": "Cornell LII: 17 CFR 248.5", "url": "https://www.law.cornell.edu/cfr/text/17/248.5"}
+    },
+    {
+      "id": "3.7-013", "topic": "3.7", "difficulty": "medium",
+      "question": "Regulation S-ID requires firms with covered accounts to have:",
+      "choices": ["An anti-money laundering bond", "A daily trading limit for each account", "A written identity theft prevention program", "A written gift and entertainment log for each rep"],
+      "answer": 2,
+      "explanation": "Regulation S-ID requires a written program to detect, prevent and mitigate identity theft in connection with opening or maintaining covered accounts.",
+      "source": {"label": "FINRA: SEC Identity Theft Red Flags Rule", "url": "https://www.finra.org/rules-guidance/key-topics/customer-information-protection/ftc-red-flags-rule"}
+    },
+    {
+      "id": "3.7-014", "topic": "3.7", "difficulty": "medium",
+      "question": "Under Regulation S-ID, an identity theft program must include policies to:",
+      "choices": ["Approve each trade before it's executed", "Identify, detect and respond to red flags", "Collect customers' credit card numbers", "Report all cash deposits over $10,000"],
+      "answer": 1,
+      "explanation": "An identity theft program must identify relevant red flags, detect them, respond appropriately and be updated periodically.",
+      "source": {"label": "Cornell LII: 17 CFR 248.201", "url": "https://www.law.cornell.edu/cfr/text/17/248.201"}
+    },
+    {
+      "id": "3.8-001", "topic": "3.8", "difficulty": "easy",
+      "question": "Under FINRA Rule 2210, a written message sent to 20 retail investors within 30 days is:",
+      "choices": ["Correspondence", "A retail communication", "An institutional communication", "A research report"],
+      "answer": 0,
+      "explanation": "Correspondence is any written communication distributed or made available to 25 or fewer retail investors within any 30-calendar-day period.",
+      "source": {"label": "FINRA Rule 2210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210"}
+    },
+    {
+      "id": "3.8-002", "topic": "3.8", "difficulty": "easy",
+      "question": "A flyer sent to 400 retail investors in one week is a:",
+      "choices": ["Correspondence", "Institutional communication", "Private message", "Retail communication"],
+      "answer": 3,
+      "explanation": "A retail communication is distributed or made available to more than 25 retail investors within any 30-calendar-day period.",
+      "source": {"label": "FINRA Rule 2210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210"}
+    },
+    {
+      "id": "3.8-003", "topic": "3.8", "difficulty": "medium",
+      "question": "Under FINRA Rule 2210, a retail communication generally must be approved by a principal:",
+      "choices": ["Within 30 days after it's first used", "Only when FINRA requests to review it", "Only if a customer complains about it", "Before the earlier of its use or filing"],
+      "answer": 3,
+      "explanation": "An appropriately qualified principal must approve each retail communication before the earlier of its use or filing, subject to narrow exceptions.",
+      "source": {"label": "FINRA Rule 2210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210"}
+    },
+    {
+      "id": "3.8-004", "topic": "3.8", "difficulty": "medium",
+      "question": "During its first year of FINRA membership, a new firm must file retail communications with FINRA:",
+      "choices": ["At least 30 days before the firm opens", "Only if they mention investment returns", "Within 10 business days after first use", "At least 10 business days before first use"],
+      "answer": 3,
+      "explanation": "For one year after membership becomes effective, a new member must file retail communications at least 10 business days prior to first use.",
+      "source": {"label": "FINRA Rule 2210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210"}
+    },
+    {
+      "id": "3.8-005", "topic": "3.8", "difficulty": "medium",
+      "question": "Under FINRA Rule 2210 as it stands today, communications generally may not:",
+      "choices": ["Include any charts of past market data", "Predict or project an investment's performance", "Mention the firm's name and logo at all", "Discuss the risks of the products they describe"],
+      "answer": 1,
+      "explanation": "Communications may not predict or project performance or imply that past performance will recur, except in narrow cases such as hypothetical illustrations of mathematical principles.",
+      "source": {"label": "FINRA Rule 2210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210"}
+    },
+    {
+      "id": "3.8-006", "topic": "3.8", "difficulty": "hard",
+      "question": "What changes to FINRA's ban on projections take effect February 1, 2027?",
+      "choices": ["All projections allowed without conditions in any communication", "Some projections and targeted returns allowed, under conditions", "Projections allowed only in communications with retail investors", "Projections banned in research reports as well, with no exceptions"],
+      "answer": 1,
+      "explanation": "The SEC approved amendments on October 15, 2026 that permit certain projections and targeted returns under specified conditions, effective February 1, 2027.",
+      "source": {"label": "FINRA: Regulatory Notice 26-24", "url": "https://www.finra.org/rules-guidance/notices/26-24"}
+    },
+    {
+      "id": "3.8-007", "topic": "3.8", "difficulty": "medium",
+      "question": "FINRA's know-your-customer rule (Rule 2090) requires firms to:",
+      "choices": ["Know the essential facts about every customer", "Meet every customer in person every year", "Obtain the customer's tax returns every year", "Approve every trade with the customer in writing"],
+      "answer": 0,
+      "explanation": "Firms must use due diligence in opening and maintaining every account to know and retain the essential facts about every customer and about the authority of anyone acting for them.",
+      "source": {"label": "FINRA Rule 2090", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2090"}
+    },
+    {
+      "id": "3.8-008", "topic": "3.8", "difficulty": "medium",
+      "question": "Regulation Best Interest applies when a broker-dealer:",
+      "choices": ["Sends a quarterly statement to any of its customers", "Trades for its own proprietary account on an exchange", "Executes an unsolicited order for an institutional client", "Recommends a securities transaction to a retail customer"],
+      "answer": 3,
+      "explanation": "Reg BI applies when a broker-dealer recommends a securities transaction or investment strategy to a retail customer.",
+      "source": {"label": "SEC: Risk Alert on Regulation Best Interest", "url": "https://www.sec.gov/file/exams-reg-bi-alert-13023.pdf"}
+    },
+    {
+      "id": "3.8-009", "topic": "3.8", "difficulty": "medium",
+      "question": "The four component obligations of Regulation Best Interest are:",
+      "choices": ["Disclosure, suitability, pricing and supervision", "Care, loyalty, confidentiality and best execution", "Know your customer, AML, privacy and reporting", "Disclosure, care, conflict of interest and compliance"],
+      "answer": 3,
+      "explanation": "Reg BI requires compliance with four component obligations: disclosure, care, conflict of interest and compliance.",
+      "source": {"label": "SEC: Risk Alert on Regulation Best Interest", "url": "https://www.sec.gov/file/exams-reg-bi-alert-13023.pdf"}
+    },
+    {
+      "id": "3.8-010", "topic": "3.8", "difficulty": "medium",
+      "question": "Under Reg BI, a broker-dealer making a recommendation must:",
+      "choices": ["Get FINRA's approval before recommending", "Guarantee the recommendation won't lose money", "Not put its own interests ahead of the customer's", "Always recommend the cheapest product available"],
+      "answer": 2,
+      "explanation": "Broker-dealers must act in the retail customer's best interest at the time of the recommendation, without placing their own financial or other interests ahead of the customer's.",
+      "source": {"label": "SEC: Risk Alert on Regulation Best Interest", "url": "https://www.sec.gov/file/exams-reg-bi-alert-13023.pdf"}
+    },
+    {
+      "id": "3.8-011", "topic": "3.8", "difficulty": "medium",
+      "question": "Regulation Best Interest's compliance date was:",
+      "choices": ["June 30, 2020", "January 1, 2018", "May 28, 2024", "June 4, 2026"],
+      "answer": 0,
+      "explanation": "The SEC adopted Reg BI on June 5, 2019, with a compliance date of June 30, 2020.",
+      "source": {"label": "SEC: Risk Alert on Regulation Best Interest", "url": "https://www.sec.gov/file/exams-reg-bi-alert-13023.pdf"}
+    },
+    {
+      "id": "3.8-012", "topic": "3.8", "difficulty": "medium",
+      "question": "A broker-dealer's Form CRS relationship summary may be no longer than:",
+      "choices": ["2 pages (4 for a combined dual registrant summary)", "1 page, with no exceptions for any firm", "10 pages, plus any attachments the firm wants to add", "As long as the firm's full prospectus"],
+      "answer": 0,
+      "explanation": "In paper format, the relationship summary for broker-dealers and investment advisers can't exceed two pages; a dual registrant's combined summary can't exceed four.",
+      "source": {"label": "SEC: Form CRS instructions", "url": "https://www.sec.gov/files/formcrs.pdf"}
+    },
+    {
+      "id": "3.8-013", "topic": "3.8", "difficulty": "medium",
+      "question": "Which of these is part of a customer's investment profile under FINRA Rule 2111?",
+      "choices": ["Political views and religious beliefs", "Height and eye color", "Hobbies and travel plans", "Liquidity needs and risk tolerance"],
+      "answer": 3,
+      "explanation": "The profile includes age, other investments, financial situation and needs, tax status, objectives, experience, time horizon, liquidity needs and risk tolerance.",
+      "source": {"label": "FINRA Rule 2111", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2111"}
+    },
+    {
+      "id": "3.8-014", "topic": "3.8", "difficulty": "medium",
+      "question": "Under FINRA Rule 2111, reasonable-basis suitability means a recommendation:",
+      "choices": ["Is suitable for every single investor", "Has been approved by FINRA in advance", "Is suitable for at least some investors", "Has made money in each of the past 3 years"],
+      "answer": 2,
+      "explanation": "Reasonable-basis suitability requires a reasonable belief, based on diligence, that the recommendation is suitable for at least some investors, and an understanding of its risks and rewards.",
+      "source": {"label": "FINRA Rule 2111", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2111"}
+    },
+    {
+      "id": "3.8-015", "topic": "3.8", "difficulty": "medium",
+      "question": "A rep's trades are each suitable on their own, but together they're excessive for the customer. This violates:",
+      "choices": ["Quantitative suitability", "Customer identification rules", "The know-your-customer rule", "Reasonable-basis suitability"],
+      "answer": 0,
+      "explanation": "Quantitative suitability requires that a series of recommended transactions not be excessive when taken together, looking at factors like turnover, cost-equity ratio and in-and-out trading.",
+      "source": {"label": "FINRA Rule 2111", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2111"}
+    },
+    {
+      "id": "3.8-016", "topic": "3.8", "difficulty": "hard",
+      "question": "FINRA Rule 2111 does not apply to recommendations that are:",
+      "choices": ["Made to customers who are over age 65", "Made by phone, not email", "Subject to Regulation Best Interest", "For mutual fund shares"],
+      "answer": 2,
+      "explanation": "Rule 2111 states that it does not apply to recommendations subject to SEA Rule 15l-1 (Regulation Best Interest).",
+      "source": {"label": "FINRA Rule 2111", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2111"}
+    },
+    {
+      "id": "3.8-017", "topic": "3.8", "difficulty": "easy",
+      "question": "Under FINRA's telemarketing rule, a rep may not cold-call a residence:",
+      "choices": ["Before 8 a.m. or after 9 p.m., the person's local time", "More than once a year, even with permission", "On weekends at any hour, under any circumstances", "Before 9 a.m. or after 5 p.m., the rep's local time"],
+      "answer": 0,
+      "explanation": "Calls to a residence before 8 a.m. or after 9 p.m. local time at the called party's location are prohibited, unless an exception applies.",
+      "source": {"label": "FINRA Rule 3230", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3230"}
+    },
+    {
+      "id": "3.8-018", "topic": "3.8", "difficulty": "medium",
+      "question": "A person asks a firm not to call them again. Under FINRA Rule 3230, the firm must:",
+      "choices": ["Add them to its do-not-call list and honor it", "Report the person to the national registry", "Keep calling, since the person is a customer", "Call once more to confirm the request"],
+      "answer": 0,
+      "explanation": "Firms may not call a person who has said they don't want calls from the firm; they must record such requests and honor them within 30 days.",
+      "source": {"label": "FINRA Rule 3230", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3230"}
+    },
+    {
+      "id": "3.9-001", "topic": "3.9", "difficulty": "easy",
+      "question": "A wash trade is a transaction that:",
+      "choices": ["Settles on the same day it's executed", "Involves no change in beneficial ownership", "Is made only to realize a tax loss before year-end", "Is canceled before it settles at the clearing firm"],
+      "answer": 1,
+      "explanation": "Section 9(a)(1) prohibits transactions involving no change in beneficial ownership (wash sales) to create a false appearance of active trading.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 78i", "url": "https://www.law.cornell.edu/uscode/text/15/78i"}
+    },
+    {
+      "id": "3.9-002", "topic": "3.9", "difficulty": "medium",
+      "question": "Two traders agree to enter buy and sell orders for the same stock at the same size, time and price to make it look active. This is:",
+      "choices": ["Matched orders", "Front running", "Trading ahead", "A tender offer"],
+      "answer": 0,
+      "explanation": "Section 9(a)(1) prohibits matched orders: entering an order knowing an opposite order of substantially the same size, time and price has been or will be entered.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 78i", "url": "https://www.law.cornell.edu/uscode/text/15/78i"}
+    },
+    {
+      "id": "3.9-003", "topic": "3.9", "difficulty": "easy",
+      "question": "In a pump and dump scheme, fraudsters:",
+      "choices": ["Short a stock after posting accurate negative news about it", "Buy shares in a rights offering at a discount", "Hype a stock with false claims, then sell at the high", "Buy a stock and hold it quietly for many years"],
+      "answer": 2,
+      "explanation": "Fraudsters spread false or misleading information to create a buying frenzy that pumps up the price, then dump their shares at the inflated price.",
+      "source": {"label": "Investor.gov: Pump and Dump Schemes", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/pump-and-dump-schemes"}
+    },
+    {
+      "id": "3.9-004", "topic": "3.9", "difficulty": "medium",
+      "question": "Which stocks are especially vulnerable to pump and dump schemes?",
+      "choices": ["Investment-grade bonds", "Treasury securities", "Microcap stocks", "Large-cap index stocks"],
+      "answer": 2,
+      "explanation": "Microcap companies are particularly vulnerable to pump and dump schemes, partly because less public information is available about them.",
+      "source": {"label": "Investor.gov: Pump and Dump Schemes", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/pump-and-dump-schemes"}
+    },
+    {
+      "id": "3.9-005", "topic": "3.9", "difficulty": "medium",
+      "question": "A trader places buy orders at above-market prices just before the close to push up the closing price. This is:",
+      "choices": ["Freeriding", "Matched orders", "Marking the close", "Trading ahead"],
+      "answer": 2,
+      "explanation": "Marking the close involves placing end-of-day orders to buy at above-market prices to artificially increase the closing price.",
+      "source": {"label": "SEC: Press release 2026-34", "url": "https://www.sec.gov/newsroom/press-releases/2026-34"}
+    },
+    {
+      "id": "3.9-006", "topic": "3.9", "difficulty": "medium",
+      "question": "A trader enters large orders she doesn't intend to fill to bait others, trades on the other side, then cancels them. This is:",
+      "choices": ["Dollar-cost averaging", "Spoofing or layering", "Front running", "Market making"],
+      "answer": 1,
+      "explanation": "Layering and spoofing involve non-bona fide orders on one side of the market to bait other participants, a trade on the other side, and then canceling the non-bona fide orders.",
+      "source": {"label": "FINRA: 2023 Report, Manipulative Trading", "url": "https://www.finra.org/rules-guidance/guidance/reports/2023-finras-examination-and-risk-monitoring-program/manipulative-trading"}
+    },
+    {
+      "id": "3.9-007", "topic": "3.9", "difficulty": "medium",
+      "question": "Section 9(a)(2) of the Exchange Act prohibits a series of transactions that:",
+      "choices": ["Are made in the last hour of the trading day", "Are executed through more than one broker", "Create apparent active trading to lure others in", "Exceed 10,000 shares on a single trading day"],
+      "answer": 2,
+      "explanation": "Section 9(a)(2) bars a series of transactions creating actual or apparent active trading, or raising or depressing the price, to induce others to buy or sell.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 78i", "url": "https://www.law.cornell.edu/uscode/text/15/78i"}
+    },
+    {
+      "id": "3.9-008", "topic": "3.9", "difficulty": "medium",
+      "question": "A trader learns a customer is about to place a large block order and trades the same stock first. This is:",
+      "choices": ["Front running", "Structuring", "Freeriding", "Marking the close"],
+      "answer": 0,
+      "explanation": "FINRA Rule 5270 prohibits trading while in possession of material, non-public market information about an imminent block transaction.",
+      "source": {"label": "FINRA Rule 5270", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270"}
+    },
+    {
+      "id": "3.9-009", "topic": "3.9", "difficulty": "medium",
+      "question": "Under FINRA Rule 5270, a block transaction is generally a trade of at least:",
+      "choices": ["100,000 shares", "10,000 shares", "100 shares", "1,000 shares"],
+      "answer": 1,
+      "explanation": "A transaction of 10,000 shares or more is generally deemed a block transaction, although smaller transactions may also qualify.",
+      "source": {"label": "FINRA Rule 5270", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270"}
+    },
+    {
+      "id": "3.9-010", "topic": "3.9", "difficulty": "hard",
+      "question": "How long does Rule 5270's restriction last for someone holding information about an imminent block trade?",
+      "choices": ["Until the information is public or stale", "Until the end of that trading week", "Until the customer's trade settles at T+1", "For exactly 30 minutes after the trade"],
+      "answer": 0,
+      "explanation": "The prohibition applies until the information about the block transaction has been made publicly available or has otherwise become stale or obsolete.",
+      "source": {"label": "FINRA Rule 5270", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270"}
+    },
+    {
+      "id": "3.9-011", "topic": "3.9", "difficulty": "medium",
+      "question": "A firm holding a customer's limit order buys the same stock for its own account at a price that would fill the order. Under FINRA Rule 5320, it must:",
+      "choices": ["Immediately fill the customer's order at that price or better", "Cancel the customer's order and notify the customer", "Pay the customer a commission rebate on the customer's next trade", "Report the trade to FINRA within 30 days of the order"],
+      "answer": 0,
+      "explanation": "A member holding a customer order may not trade the same side for its own account at a price that would satisfy the order unless it immediately executes the customer order at the same or a better price.",
+      "source": {"label": "FINRA Rule 5320", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5320"}
+    },
+    {
+      "id": "3.9-012", "topic": "3.9", "difficulty": "easy",
+      "question": "Which of these is a form of market manipulation?",
+      "choices": ["Placing a limit order below the current market price", "Selling a stock at a capital loss", "Buying an index fund and holding it", "Trades that fake activity to move a price"],
+      "answer": 3,
+      "explanation": "Manipulation creates a false or misleading appearance of trading activity or price to induce others to trade.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 78i", "url": "https://www.law.cornell.edu/uscode/text/15/78i"}
+    },
+    {
+      "id": "3.10-001", "topic": "3.10", "difficulty": "easy",
+      "question": "Illegal insider trading generally means trading on the basis of:",
+      "choices": ["Material, nonpublic information, in breach of a duty", "Rumors that are widely discussed on financial news", "Research reports that the firm has already published", "A stock's past price chart and trading volume"],
+      "answer": 0,
+      "explanation": "Illegal insider trading is buying or selling a security, in breach of a fiduciary duty or relationship of trust and confidence, on the basis of material, nonpublic information.",
+      "source": {"label": "Investor.gov: Insider Trading", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/insider-trading"}
+    },
+    {
+      "id": "3.10-002", "topic": "3.10", "difficulty": "medium",
+      "question": "A company director tells his brother about an unannounced merger, and the brother buys the stock. Who has violated insider trading law?",
+      "choices": ["Neither, because they are related by family", "Only the director, because the brother isn't an insider", "Both the director (tipper) and the brother (tippee)", "Only the brother, because the director didn't trade"],
+      "answer": 2,
+      "explanation": "Insider trading violations include tipping material nonpublic information and trading by the person tipped.",
+      "source": {"label": "Investor.gov: Insider Trading", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/insider-trading"}
+    },
+    {
+      "id": "3.10-003", "topic": "3.10", "difficulty": "medium",
+      "question": "An employee at a printing company reads a client's confidential merger documents and buys the target's stock. This is:",
+      "choices": ["Legal, since he doesn't work for either company", "Insider trading by misappropriation", "A legal trade based on public research", "Front running of a block transaction"],
+      "answer": 1,
+      "explanation": "Insider trading violations include trading by those who misappropriate confidential information entrusted to them.",
+      "source": {"label": "Investor.gov: Insider Trading", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/insider-trading"}
+    },
+    {
+      "id": "3.10-004", "topic": "3.10", "difficulty": "medium",
+      "question": "A court may impose a civil penalty for insider trading of up to:",
+      "choices": ["The profit gained, with no added penalty", "Three times the profit gained or loss avoided", "A flat $5,000 per illegal trade made", "Ten times the profit gained or loss avoided"],
+      "answer": 1,
+      "explanation": "Under Exchange Act Section 21A, the civil penalty shall not exceed three times the profit gained or loss avoided.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 78u-1", "url": "https://www.law.cornell.edu/uscode/text/15/78u-1"}
+    },
+    {
+      "id": "3.10-005", "topic": "3.10", "difficulty": "hard",
+      "question": "Under Exchange Act Section 21A, the statutory maximum insider trading civil penalty for a controlling person, such as an employer, is:",
+      "choices": ["Twice the employer's annual revenue that year", "The lesser of $1 million or the employee's own trading profit", "Exactly $100,000 for each employee who traded", "The greater of $1 million or 3× the profit or loss avoided"],
+      "answer": 3,
+      "explanation": "For controlling persons, the statute caps the penalty at the greater of $1,000,000 or three times the profit gained or loss avoided. The SEC adjusts the $1,000,000 figure for inflation each year.",
+      "source": {"label": "Cornell LII: 15 U.S.C. 78u-1", "url": "https://www.law.cornell.edu/uscode/text/15/78u-1"}
+    },
+    {
+      "id": "3.10-006", "topic": "3.10", "difficulty": "medium",
+      "question": "Exchange Act Section 15(g) requires every broker-dealer to:",
+      "choices": ["Ban employees from owning any stocks at all", "Have written policies to prevent misuse of MNPI", "Report every employee trade to the SEC daily", "Publish all research before its traders see it"],
+      "answer": 1,
+      "explanation": "Section 15(g) requires broker-dealers to establish, maintain and enforce written policies and procedures reasonably designed to prevent the misuse of material, nonpublic information.",
+      "source": {"label": "SEC: Staff Summary Report on Information Barriers", "url": "https://www.sec.gov/files/about/offices/ocie/informationbarriers.pdf"}
+    },
+    {
+      "id": "3.10-007", "topic": "3.10", "difficulty": "medium",
+      "question": "Information barriers (\"Chinese walls\") at a broker-dealer are designed to:",
+      "choices": ["Keep customers from seeing the firm's research", "Stop employees from talking to regulators", "Keep material nonpublic information from being misused", "Separate customers' cash accounts from their margin accounts"],
+      "answer": 2,
+      "explanation": "Broker-dealer information barrier procedures aim to prevent the inappropriate flow and misuse of material, nonpublic information.",
+      "source": {"label": "SEC: Staff Summary Report on Information Barriers", "url": "https://www.sec.gov/files/about/offices/ocie/informationbarriers.pdf"}
+    },
+    {
+      "id": "3.10-008", "topic": "3.10", "difficulty": "hard",
+      "question": "Under the amended Rule 10b5-1, the cooling-off period for a company director's new trading plan is:",
+      "choices": ["At least 90 days, up to 120 days", "At least 1 year, with no maximum", "No waiting period is required", "Exactly 30 days for everyone"],
+      "answer": 0,
+      "explanation": "Directors and officers must wait the later of 90 days or 2 business days after the quarter's results are disclosed, but no more than 120 days.",
+      "source": {"label": "SEC: Fact sheet, Rule 10b5-1 amendments", "url": "https://www.sec.gov/files/33-11138-fact-sheet.pdf"}
+    },
+    {
+      "id": "3.10-009", "topic": "3.10", "difficulty": "medium",
+      "question": "Under Rule 10b5-1, the cooling-off period for persons other than directors, officers and the issuer is:",
+      "choices": ["6 months", "120 days", "90 days", "30 days"],
+      "answer": 3,
+      "explanation": "The amended rule sets a 30-day cooling-off period for all other insiders, compared with 90 to 120 days for directors and officers.",
+      "source": {"label": "SEC: Commissioner Lizárraga on 10b5-1 cooling-off periods", "url": "https://www.sec.gov/newsroom/speeches-statements/lizarraga-insider-trading-20221214"}
+    },
+    {
+      "id": "3.10-010", "topic": "3.10", "difficulty": "medium",
+      "question": "Section 16 insiders include a company's officers, directors and anyone who owns more than:",
+      "choices": ["1% of a class of its equity", "25% of a class of its equity", "10% of a class of its equity", "5% of a class of its equity"],
+      "answer": 2,
+      "explanation": "Section 16 applies to directors and officers and to shareholders owning more than 10% of a registered class of the company's equity securities.",
+      "source": {"label": "SEC: Officers, Directors and 10% Shareholders", "url": "https://www.sec.gov/resources-small-businesses/going-public/officers-directors-10-shareholders"}
+    },
+    {
+      "id": "3.10-011", "topic": "3.10", "difficulty": "medium",
+      "question": "A Section 16 insider must generally report a trade in the company's stock on Form 4 within:",
+      "choices": ["45 days after year-end", "10 calendar days", "2 business days", "30 calendar days"],
+      "answer": 2,
+      "explanation": "Section 16 insiders must report most transactions on Forms 3, 4 or 5; Form 4 is due within two business days.",
+      "source": {"label": "SEC: Officers, Directors and 10% Shareholders", "url": "https://www.sec.gov/resources-small-businesses/going-public/officers-directors-10-shareholders"}
+    },
+    {
+      "id": "3.10-012", "topic": "3.10", "difficulty": "medium",
+      "question": "A director buys company stock in March and sells it at a profit in July. Under Section 16(b), the director:",
+      "choices": ["Must return the profit to the company", "May keep it, if no inside info was used", "Must pay it to the SEC as a fine", "Owes nothing if the trade was reported"],
+      "answer": 0,
+      "explanation": "Section 16 lets a company recover short-swing profits from a purchase and sale within six months, regardless of whether the insider had inside information.",
+      "source": {"label": "SEC: Officers, Directors and 10% Shareholders", "url": "https://www.sec.gov/resources-small-businesses/going-public/officers-directors-10-shareholders"}
+    },
+    {
+      "id": "3.10-013", "topic": "3.10", "difficulty": "medium",
+      "question": "Under Rule 144, restricted securities of an SEC reporting company must be held for at least:",
+      "choices": ["3 years", "1 year", "30 days", "6 months"],
+      "answer": 3,
+      "explanation": "If the issuer is a reporting company, restricted securities must be held at least six months; for a non-reporting issuer, at least one year.",
+      "source": {"label": "SEC: Rule 144, Selling Restricted and Control Securities", "url": "https://www.sec.gov/reports/rule-144-selling-restricted-control-securities"}
+    },
+    {
+      "id": "3.10-014", "topic": "3.10", "difficulty": "hard",
+      "question": "An affiliate selling an exchange-listed stock under Rule 144 may sell, in any 3-month period, no more than the greater of:",
+      "choices": ["1,000 shares or the average weekly volume over the prior 52 weeks", "5% of shares outstanding or the average daily volume over 1 week", "1% of shares outstanding or the average weekly volume over 4 weeks", "10% of shares outstanding or the total volume over the last 4 weeks"],
+      "answer": 2,
+      "explanation": "Affiliate sales in any three months are limited to the greater of 1% of outstanding shares or, for exchange-listed stock, the average weekly reported trading volume during the four weeks before the Form 144 notice.",
+      "source": {"label": "SEC: Rule 144, Selling Restricted and Control Securities", "url": "https://www.sec.gov/reports/rule-144-selling-restricted-control-securities"}
+    },
+    {
+      "id": "3.10-015", "topic": "3.10", "difficulty": "medium",
+      "question": "An affiliate must file Form 144 when planned Rule 144 sales in a 3-month period exceed:",
+      "choices": ["500 shares or $5,000", "1,000 shares or $10,000", "10,000 shares or $100,000", "5,000 shares or $50,000"],
+      "answer": 3,
+      "explanation": "Affiliates must file Form 144 if their proposed sales within three months exceed 5,000 shares or $50,000.",
+      "source": {"label": "SEC: Revisions to Rules 144 and 145, compliance guide", "url": "https://www.sec.gov/files/info/smallbus/secg/rules144-145-secg.htm"}
+    },
+    {
+      "id": "3.11-001", "topic": "3.11", "difficulty": "easy",
+      "question": "In a brokerage account, churning is:",
+      "choices": ["Excessive trading in an account mainly to earn commissions", "Moving an account from one firm to another firm", "Buying the same stock regularly over many years", "Selling a stock at a loss to cut taxes at the end of the year"],
+      "answer": 0,
+      "explanation": "Churning is excessive buying and selling in a customer's account without regard to the customer's goals, primarily to generate commissions.",
+      "source": {"label": "Investor.gov: Churning", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/churning"}
+    },
+    {
+      "id": "3.11-002", "topic": "3.11", "difficulty": "medium",
+      "question": "Which statement about excessive trading is accurate?",
+      "choices": ["It can't happen in an account that's gaining", "It can happen even if the account's value rises", "It's allowed if the rep discloses commissions", "It applies only to options accounts, not stocks"],
+      "answer": 1,
+      "explanation": "Excessive trading can occur even if the overall account value increases.",
+      "source": {"label": "Investor.gov: Excessive Trading at Investors' Expense", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-42"}
+    },
+    {
+      "id": "3.11-003", "topic": "3.11", "difficulty": "medium",
+      "question": "A customer finds a trade in her account that she never approved. What should she do first?",
+      "choices": ["Sue the broker in state court before contacting the firm", "Wait for the next quarterly statement to see if it clears", "Do nothing, since unauthorized trades are always reversed", "Question the broker right away and complain in writing"],
+      "answer": 3,
+      "explanation": "Investors should immediately question any transaction they didn't authorize and, if money was lost or a trade was unauthorized, complain to the firm in writing.",
+      "source": {"label": "FINRA: Questions to Ask Before You File a Complaint", "url": "https://www.finra.org/investors/need-help/file-complaint/questions-ask-you-file-complaint"}
+    },
+    {
+      "id": "3.11-004", "topic": "3.11", "difficulty": "easy",
+      "question": "Under FINRA Rule 2150, a rep may not:",
+      "choices": ["Recommend a diversified portfolio", "Send a customer a trade confirmation", "Explain the risks of an investment", "Guarantee a customer against loss"],
+      "answer": 3,
+      "explanation": "No member or associated person may guarantee a customer against loss in connection with any securities transaction.",
+      "source": {"label": "FINRA Rule 2150", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2150"}
+    },
+    {
+      "id": "3.11-005", "topic": "3.11", "difficulty": "medium",
+      "question": "A rep wants to share in the profits and losses of a customer's account (not a family member's). This requires:",
+      "choices": ["Only the customer's verbal approval, shared any way they choose", "Approval from FINRA, with the rep taking at least half the gains", "Prior written approval from the firm and customer, shared pro rata", "Nothing, as long as the rep reports the profit on taxes"],
+      "answer": 2,
+      "explanation": "Sharing requires prior written authorization from the firm and the customer, and is limited to the rep's proportionate financial contribution to the account.",
+      "source": {"label": "FINRA Rule 2150", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2150"}
+    },
+    {
+      "id": "3.11-006", "topic": "3.11", "difficulty": "hard",
+      "question": "The proportionate-share limit on sharing in a customer account doesn't apply to accounts of the rep's:",
+      "choices": ["Closest friends", "Immediate family", "Wealthy clients", "Former employers"],
+      "answer": 1,
+      "explanation": "Accounts of the rep's immediate family, such as parents, in-laws, spouse and children, are exempt from the direct-proportion requirement.",
+      "source": {"label": "FINRA Rule 2150", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2150"}
+    },
+    {
+      "id": "3.11-007", "topic": "3.11", "difficulty": "medium",
+      "question": "Under FINRA Rule 3240, a rep may borrow from a customer who is:",
+      "choices": ["A customer over age 65 with a large account", "A bank regularly in the business of lending", "A customer who signs a promissory note", "Any retail customer who agrees to it"],
+      "answer": 1,
+      "explanation": "Permitted arrangements include customers that are financial institutions regularly in the business of providing credit, immediate family, same-firm registered persons, and loans based on outside personal or business relationships.",
+      "source": {"label": "FINRA Rule 3240", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3240"}
+    },
+    {
+      "id": "3.11-008", "topic": "3.11", "difficulty": "hard",
+      "question": "A rep plans to lend money to a customer who is a close personal friend. Under Rule 3240, the rep must:",
+      "choices": ["Get approval from FINRA before lending", "Do nothing, since friends are always exempt", "Notify the firm first and get written pre-approval", "Charge the customer a commercial interest rate"],
+      "answer": 2,
+      "explanation": "For loans based on a personal relationship, the registered person must notify the member beforehand and the member must pre-approve the arrangement in writing.",
+      "source": {"label": "FINRA Rule 3240", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3240"}
+    },
+    {
+      "id": "3.11-009", "topic": "3.11", "difficulty": "easy",
+      "question": "Since March 30, 2026, FINRA's gift limit per person per year is:",
+      "choices": ["$1,000", "$300", "$500", "$100"],
+      "answer": 1,
+      "explanation": "FINRA raised the gift limit from $100 to $300 per person per year, effective March 30, 2026.",
+      "source": {"label": "FINRA: Regulatory Notice 26-05", "url": "https://www.finra.org/rules-guidance/notices/26-05"}
+    },
+    {
+      "id": "3.11-010", "topic": "3.11", "difficulty": "medium",
+      "question": "Which gift is not subject to FINRA's $300 gift limit?",
+      "choices": ["A $500 bottle of wine for a client's CFO", "A $400 gift card for a client's trader", "A $350 watch for a client's employee", "A logo pen or other promotional item"],
+      "answer": 3,
+      "explanation": "De minimis and promotional items aren't subject to the $300 limit or the recordkeeping requirements. Gifts to individual retail customers are also outside the rule.",
+      "source": {"label": "FINRA: Regulatory Notice 26-05", "url": "https://www.finra.org/rules-guidance/notices/26-05"}
+    },
+    {
+      "id": "3.11-011", "topic": "3.11", "difficulty": "medium",
+      "question": "Until October 25, 2027, a registered person who wants a paid outside job must:",
+      "choices": ["Tell no one if it's not about securities", "Get FINRA's written approval before starting the job", "Resign from the firm before starting", "Give the firm prior written notice (Rule 3270)"],
+      "answer": 3,
+      "explanation": "Under current Rule 3270, a registered person may not engage in compensated outside business activity unless they've given prior written notice to the member.",
+      "source": {"label": "FINRA: Regulatory Notice 26-20", "url": "https://www.finra.org/rules-guidance/notices/26-20"}
+    },
+    {
+      "id": "3.11-012", "topic": "3.11", "difficulty": "medium",
+      "question": "Under current Rule 3280, a rep who wants to take part in a private securities transaction for compensation must:",
+      "choices": ["Give written notice first; the firm approves and supervises", "Tell the customer only; firm approval isn't needed", "Get approval from the issuer of the security in writing", "Report it to FINRA within 30 days after it closes"],
+      "answer": 0,
+      "explanation": "For compensated private securities transactions, the rep gives written notice, and the firm must approve or disapprove in writing and, if approved, record and supervise the transaction.",
+      "source": {"label": "FINRA: Regulatory Notice 26-20", "url": "https://www.finra.org/rules-guidance/notices/26-20"}
+    },
+    {
+      "id": "3.11-013", "topic": "3.11", "difficulty": "hard",
+      "question": "What happens to FINRA Rules 3270 and 3280 on October 25, 2027?",
+      "choices": ["They're repealed with nothing new", "New Rule 3290 replaces both of them", "They're merged into the gift rule", "They're extended to cover firms' clients"],
+      "answer": 1,
+      "explanation": "Rule 3290 consolidates and replaces Rules 3270 and 3280, effective October 25, 2027.",
+      "source": {"label": "FINRA: Regulatory Notice 26-20", "url": "https://www.finra.org/rules-guidance/notices/26-20"}
+    },
+    {
+      "id": "3.11-014", "topic": "3.11", "difficulty": "hard",
+      "question": "Under new Rule 3290, an outside securities transaction that involves selling compensation requires:",
+      "choices": ["Prior written notice and the firm's prior written approval", "Nothing, if the transaction is under $50,000", "The customer's consent but not the firm's", "Notice to FINRA only, with no involvement by the member firm"],
+      "answer": 0,
+      "explanation": "Under Rule 3290, outside securities transactions require prior written notice, and those involving selling compensation also require the member's prior written approval.",
+      "source": {"label": "FINRA: Regulatory Notice 26-20", "url": "https://www.finra.org/rules-guidance/notices/26-20"}
+    }
+  ]
+}

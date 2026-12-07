@@ -11,12 +11,17 @@
   const REVIEW_DAYS = { 2: 1, 3: 3, 4: 7, 5: 14 }; // Leitner boxes: 1 = due now, 6 = mastered
   const CARD_DAYS = { 2: 1, 3: 3, 4: 7, 5: 14, 6: 30 };
   const LETTERS = ['A', 'B', 'C', 'D'];
+  const READY_SCORE = 80; // the kit's readiness rule: 80%+ on three full mocks in a row
+  const READY_RUN = 3;
+  const FINRA_PRACTICE_TEST = 'https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie-practice-test';
 
   const app = document.getElementById('app');
   let DATA = null;
   let STATE = loadState();
   let session = null;
   let timer = null;
+  const LESSONS = {}; // topic id -> lesson Markdown, loaded on demand
+  let SEARCH = null; // lesson passages for search, loaded on first search
 
   /* ---------- small helpers ---------- */
 
@@ -46,16 +51,22 @@
     const el = document.getElementById(id);
     if (el) el.addEventListener('click', fn);
   };
+  const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+  const anchorId = (topicId) => 'topic-' + topicId.replace(/\./g, '-');
 
+  function blankState() {
+    return { q: {}, cards: {}, mocks: [], read: {}, prefs: {} };
+  }
+  function normalizeState(s) {
+    const obj = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
+    return { q: obj(s && s.q), cards: obj(s && s.cards), mocks: s && Array.isArray(s.mocks) ? s.mocks : [], read: obj(s && s.read), prefs: obj(s && s.prefs) };
+  }
   function loadState() {
-    const empty = { q: {}, cards: {}, mocks: [] };
     try {
       const raw = localStorage.getItem(STORE_KEY);
-      if (!raw) return empty;
-      const s = JSON.parse(raw);
-      return { q: s.q || {}, cards: s.cards || {}, mocks: Array.isArray(s.mocks) ? s.mocks : [] };
+      return raw ? normalizeState(JSON.parse(raw)) : blankState();
     } catch (e) {
-      return empty;
+      return blankState();
     }
   }
   function saveState() {
@@ -103,7 +114,26 @@
     return out;
   }
 
+  const lessonTopics = () => Object.values(DATA.topics).filter((t) => t.lesson);
+  const topicQs = (id) => DATA.questions.filter((q) => q.topic === id);
+  const sectionQs = (id) => DATA.questions.filter((q) => q.section === id);
+  const fullMockReady = () => DATA.sections.every((s) => sectionQs(s.id).length >= s.examQuestions);
+
+  async function getLesson(id) {
+    const t = DATA.topics[id];
+    if (!t || !t.lesson) throw new Error('There is no lesson for ' + id);
+    if (!(id in LESSONS)) LESSONS[id] = await fetchText(t.lesson + DATA.v);
+    return LESSONS[id];
+  }
+
   /* ---------- progress records ---------- */
+
+  function stats(qs) {
+    const recs = qs.map((q) => STATE.q[q.id]).filter(Boolean);
+    const a = recs.reduce((n, r) => n + r.a, 0);
+    const c = recs.reduce((n, r) => n + r.c, 0);
+    return { total: qs.length, tried: recs.length, a, c, acc: a ? pct(c, a) : null };
+  }
 
   function recordAnswer(id, correct, fromReview) {
     const r = STATE.q[id] || { a: 0, c: 0, box: 0, due: null, last: 0 };
@@ -136,6 +166,24 @@
     const n = dueIds().length;
     el.textContent = n;
     el.hidden = n === 0;
+  }
+
+  function setRead(id, value) {
+    if (value) STATE.read[id] = Date.now();
+    else delete STATE.read[id];
+    saveState();
+  }
+
+  const isFullMock = (m) => (m.kind ? m.kind === 'full' : /full/i.test(m.label || ''));
+  function readiness() {
+    const full = STATE.mocks.filter(isFullMock);
+    const last = full.slice(-READY_RUN);
+    return { full, last, ready: last.length === READY_RUN && last.every((m) => m.score >= READY_SCORE) };
+  }
+
+  function meter(acc) {
+    const cls = acc === null ? '' : acc >= 80 ? 'good' : acc >= 70 ? 'mid' : 'low';
+    return `<div class="meter" role="img" aria-label="${acc === null ? 'Not started' : acc + '% correct'}"><div class="${cls}" style="width:${acc || 0}%"></div></div>`;
   }
 
   /* ---------- tiny Markdown renderer (the subset the lessons use) ---------- */
@@ -212,6 +260,8 @@
     '': viewHome,
     lessons: viewLessons,
     lesson: viewLesson,
+    read: viewRead,
+    search: viewSearch,
     practice: viewPractice,
     mock: viewMock,
     review: viewReview,
@@ -256,29 +306,75 @@
 
   /* ---------- home ---------- */
 
+  // One clear suggestion: review a pile of misses, read the next lesson, drill a weak or untried topic, then mock exams.
+  function nextStep() {
+    const due = dueIds().length;
+    const lessons = lessonTopics();
+    const unread = lessons.filter((t) => !STATE.read[t.id]);
+    if (due >= 10) {
+      return { title: `Review ${due} missed questions`, why: "Clearing misses while they're fresh is the fastest way to raise your score.", href: '#/review', label: 'Start reviewing' };
+    }
+    if (unread.length) {
+      const t = unread[0];
+      const n = topicQs(t.id).length;
+      const done = lessons.length - unread.length;
+      return {
+        title: `Read ${t.id} ${t.title}`,
+        why: `${done ? `${done} of ${lessons.length} lessons read. ` : ''}${n ? `Then practice its ${n} questions.` : ''}`,
+        href: '#/lesson/' + t.id,
+        label: 'Read the lesson',
+      };
+    }
+    const tops = lessons.map((t) => Object.assign({ t }, stats(topicQs(t.id)))).filter((x) => x.total);
+    const untried = tops.find((x) => !x.tried);
+    if (untried) {
+      return { title: `Practice ${untried.t.id} ${untried.t.title}`, why: "You haven't tried these questions yet.", href: '#/practice/topic/' + untried.t.id, label: 'Practice' };
+    }
+    const weak = tops.filter((x) => x.a >= 5).sort((a, b) => a.acc - b.acc)[0];
+    if (weak && weak.acc < 75) {
+      return { title: `Practice your weakest topic: ${weak.t.id} ${weak.t.title}`, why: `You're at ${weak.acc}% there. Re-read the lesson if it doesn't click.`, href: '#/practice/topic/' + weak.t.id, label: 'Practice' };
+    }
+    if (fullMockReady()) {
+      const r = readiness();
+      if (r.ready) {
+        return { title: 'You meet the 80% rule', why: `Your last ${READY_RUN} full mocks were all ${READY_SCORE}% or better. Take FINRA's free practice test as a final check before you book.`, href: FINRA_PRACTICE_TEST, label: "FINRA's practice test", external: true };
+      }
+      return { title: 'Take a full 75-question mock exam', why: `Ready means ${READY_SCORE}% or better on ${READY_RUN} full mocks in a row.`, href: '#/mock', label: 'Go to mock exams' };
+    }
+    return { title: 'Keep practicing', why: 'Mix topics so everything stays fresh.', href: '#/practice', label: 'Practice' };
+  }
+
   function viewHome() {
     const m = DATA.manifest;
     const ex = m.exam;
-    const seen = Object.keys(STATE.q).filter((id) => DATA.byId[id]);
-    const attempts = seen.reduce((n, id) => n + STATE.q[id].a, 0);
-    const correct = seen.reduce((n, id) => n + STATE.q[id].c, 0);
+    const all = stats(DATA.questions);
     const due = dueIds().length;
+    const lessons = lessonTopics();
+    const readN = lessons.filter((t) => STATE.read[t.id]).length;
+    const r = readiness();
+    const step = nextStep();
     const hours = Math.floor(ex.minutes / 60);
     const mins = ex.minutes % 60;
     const rows = DATA.sections.map((s) => {
-      const qs = DATA.questions.filter((q) => q.section === s.id).length;
-      const lessons = s.topics.filter((t) => t.lesson).length;
-      return `<tr><td>${s.id}. ${esc(s.title)}</td><td class="num">${s.examQuestions}</td><td class="num">${lessons} of ${s.topics.length}</td><td class="num">${qs}</td></tr>`;
+      const lessonsN = s.topics.filter((t) => t.lesson).length;
+      const cards = DATA.cards.filter((c) => c.section === s.id).length;
+      return `<tr><td>${s.id}. ${esc(s.title)}</td><td class="num">${s.examQuestions}</td><td class="num">${lessonsN} of ${s.topics.length}</td><td class="num">${sectionQs(s.id).length}</td><td class="num">${cards}</td></tr>`;
     }).join('');
     app.innerHTML = `
       <section class="hero">
-        <h1>Free, open practice for the SIE exam</h1>
-        <p>Lessons, practice questions, timed mock exams and flashcards for FINRA's Securities Industry Essentials exam. Your progress is saved in this browser only.</p>
+        <h1>Free, open study kit for the SIE exam</h1>
+        <p>Lessons, practice questions, timed mock exams and flashcards for FINRA's Securities Industry Essentials exam. Study topic by topic with quizzes, or just read the whole guide. Your progress stays in this browser.</p>
         <div class="actions">
-          <a class="btn primary" href="#/lessons">Start with the lessons</a>
-          <a class="btn" href="#/practice">Practice questions</a>
+          <a class="btn primary" href="#/lessons">Study topic by topic</a>
+          <a class="btn" href="#/read">Read the whole guide</a>
           ${due ? `<a class="btn" href="#/review">Review ${due} missed</a>` : ''}
         </div>
+      </section>
+      <section class="card next">
+        <p class="eyebrow">Your next step</p>
+        <h2>${esc(step.title)}</h2>
+        ${step.why ? `<p class="muted">${esc(step.why)}</p>` : ''}
+        <a class="btn primary" href="${esc(step.href)}"${step.external ? ' target="_blank" rel="noopener"' : ''}>${esc(step.label)}</a>
       </section>
       <section class="grid2">
         <div class="card">
@@ -286,7 +382,7 @@
           <ul class="facts">
             <li><strong>${ex.scored}</strong> scored questions, plus ${ex.unscored} unscored ones you can't tell apart</li>
             <li><strong>${hours ? hours + ' hr ' : ''}${mins ? mins + ' min' : ''}</strong> to finish</li>
-            <li><strong>${ex.passing}</strong> to pass, on FINRA's scaled score. Aim for 80%+ on practice.</li>
+            <li><strong>${ex.passing}</strong> to pass, on FINRA's scaled score</li>
             <li>No penalty for guessing, so answer every question</li>
           </ul>
           <p class="muted small">Check current details at <a href="https://www.finra.org/sie" target="_blank" rel="noopener">finra.org/sie</a>.</p>
@@ -294,40 +390,48 @@
         <div class="card">
           <h2>Your progress</h2>
           <ul class="facts">
-            <li><strong>${seen.length}</strong> of ${DATA.questions.length} questions tried</li>
-            <li><strong>${pct(correct, attempts)}%</strong> correct overall (${attempts} answers)</li>
+            <li><strong>${readN}</strong> of ${lessons.length} lessons read</li>
+            <li><strong>${all.tried}</strong> of ${all.total} questions tried${all.acc !== null ? ` · <strong>${all.acc}%</strong> correct` : ''}</li>
             <li><strong>${due}</strong> due for review</li>
-            <li><strong>${STATE.mocks.length}</strong> mock exams taken</li>
+            <li><strong>${r.full.length}</strong> full ${r.full.length === 1 ? 'mock' : 'mocks'} taken${r.full.length ? ` · last ${r.full[r.full.length - 1].score}%` : ''}</li>
           </ul>
-          <a class="small" href="#/progress">See progress by topic</a>
+          <a class="small" href="#/progress">Progress and readiness</a>
         </div>
       </section>
       <section class="card">
-        <h2>What's here so far</h2>
+        <h2>What's in the kit</h2>
         <div class="table-wrap"><table>
-          <thead><tr><th>Exam section</th><th class="num">Exam questions</th><th class="num">Lessons</th><th class="num">Practice questions</th></tr></thead>
+          <thead><tr><th>Exam section</th><th class="num">Exam questions</th><th class="num">Lessons</th><th class="num">Practice questions</th><th class="num">Flashcards</th></tr></thead>
           <tbody>${rows}</tbody>
         </table></div>
-        <p class="muted small">New sections are added as they're written. Found a mistake? <a href="${esc(m.repo)}/issues/new?template=report-an-error.md" target="_blank" rel="noopener">Report it</a>.</p>
+        <p class="muted small">Every question links to its source. Found a mistake? <a href="${esc(m.repo)}/issues/new?template=report-an-error.md" target="_blank" rel="noopener">Report it</a>.</p>
       </section>`;
   }
 
   /* ---------- lessons ---------- */
 
   function viewLessons() {
+    const lessons = lessonTopics();
+    const readN = lessons.filter((t) => STATE.read[t.id]).length;
     const html = DATA.sections.map((s) => `
       <section class="card">
         <h2>Section ${s.id}: ${esc(s.title)} <span class="pill">${s.examQuestions} exam questions</span></h2>
         <ul class="topic-list">
           ${s.topics.map((t) => {
-            const n = DATA.questions.filter((q) => q.topic === t.id).length;
-            return t.lesson
-              ? `<li><a href="#/lesson/${t.id}">${t.id} ${esc(t.title)}</a> <span class="muted small">· ${n} questions</span></li>`
-              : `<li class="muted">${t.id} ${esc(t.title)} · coming soon</li>`;
+            if (!t.lesson) return `<li class="muted">${t.id} ${esc(t.title)} · coming soon</li>`;
+            const st = stats(topicQs(t.id));
+            return `<li class="topic-row">
+              <span><a href="#/lesson/${t.id}">${t.id} ${esc(t.title)}</a>${STATE.read[t.id] ? ' <span class="ok-mark" title="Read">✓</span>' : ''}</span>
+              <span class="muted small">${plural(st.total, 'question')}${st.acc !== null ? ` · ${st.acc}% correct` : ''}${st.total ? ` · <a href="#/practice/topic/${t.id}">practice</a>` : ''}</span>
+            </li>`;
           }).join('')}
         </ul>
       </section>`).join('');
-    app.innerHTML = `<h1>Lessons</h1><p class="muted">Short lessons in plain English, one per exam topic. Read one, then practice it.</p>${html}`;
+    app.innerHTML = `
+      <h1>Lessons</h1>
+      <p class="muted">One short lesson per exam topic, in plain English. Read one, then practice it. ${readN} of ${lessons.length} read.</p>
+      <div class="actions"><a class="btn" href="#/read">Read the whole guide on one page</a><a class="btn" href="#/search">Search</a></div>
+      ${html}`;
   }
 
   async function viewLesson([id]) {
@@ -336,24 +440,198 @@
     app.innerHTML = '<p class="muted">Loading lesson…</p>';
     let md;
     try {
-      md = await fetchText(t.lesson + DATA.v);
+      md = await getLesson(id);
     } catch (e) {
       app.innerHTML = `<p>Couldn't load this lesson: ${esc(e.message)}</p>`;
       return;
     }
     if (location.hash !== '#/lesson/' + id) return; // the reader moved on while it loaded
-    const list = Object.values(DATA.topics).filter((x) => x.lesson);
+    const list = lessonTopics();
     const i = list.findIndex((x) => x.id === id);
     const prev = list[i - 1];
     const next = list[i + 1];
-    const n = DATA.questions.filter((q) => q.topic === id).length;
+    const n = topicQs(id).length;
+    const isRead = !!STATE.read[id];
     app.innerHTML = `
+      <p class="crumbs small muted"><a href="#/lessons">Lessons</a> · Section ${t.section} · <a href="#/read/${id}">Open in the whole guide</a></p>
       <article class="lesson">${renderMarkdown(md)}</article>
-      <div class="actions">${n ? `<a class="btn primary" href="#/practice/topic/${id}">Practice ${esc(t.title)} (${n} questions)</a>` : ''}</div>
+      <div class="actions">
+        <button class="btn ${isRead ? '' : 'primary'}" id="mark-read">${isRead ? '✓ Read' : 'Mark as read'}</button>
+        ${n ? `<a class="btn ${isRead ? 'primary' : ''}" href="#/practice/topic/${id}">Practice this topic (${n} questions)</a>` : ''}
+      </div>
       <nav class="pager">
         ${prev ? `<a href="#/lesson/${prev.id}">← ${prev.id} ${esc(prev.title)}</a>` : '<span></span>'}
         ${next ? `<a href="#/lesson/${next.id}">${next.id} ${esc(next.title)} →</a>` : '<span></span>'}
       </nav>`;
+    on('mark-read', (e) => {
+      const nowRead = !STATE.read[id];
+      setRead(id, nowRead);
+      e.currentTarget.textContent = nowRead ? '✓ Read' : 'Mark as read';
+      e.currentTarget.classList.toggle('primary', !nowRead);
+    });
+  }
+
+  /* ---------- read: the whole guide on one page ---------- */
+
+  function jumpTo(id) {
+    const el = document.getElementById(anchorId(id));
+    if (el) el.scrollIntoView();
+  }
+
+  async function viewRead([jump]) {
+    const lessons = lessonTopics();
+    app.innerHTML = '<p class="muted">Loading the guide…</p>';
+    try {
+      await Promise.all(lessons.map((t) => getLesson(t.id)));
+    } catch (e) {
+      app.innerHTML = `<p>Couldn't load the guide: ${esc(e.message)}</p>`;
+      return;
+    }
+    if (!location.hash.startsWith('#/read')) return;
+    const showQA = !!STATE.prefs.readQA;
+    const dl = DATA.manifest.downloads || {};
+    const readN = lessons.filter((t) => STATE.read[t.id]).length;
+    const withLessons = (s) => s.topics.filter((t) => t.lesson);
+    const toc = DATA.sections.filter((s) => withLessons(s).length).map((s) => `
+      <li><strong>Section ${s.id}: ${esc(s.title)}</strong>
+        <ol class="toc-topics">${withLessons(s).map((t) => `<li><a href="#/read/${t.id}" data-jump="${t.id}">${t.id} ${esc(t.title)}</a> <span class="ok-mark" data-toc-read="${t.id}" title="Read"${STATE.read[t.id] ? '' : ' hidden'}>✓</span></li>`).join('')}</ol>
+      </li>`).join('');
+    const qa = (id) => {
+      const qs = topicQs(id);
+      if (!showQA || !qs.length) return '';
+      return `<details class="qa"><summary>Practice questions with answers (${qs.length})</summary><ol>${qs.map((q) => `
+        <li>
+          <p><strong>${esc(q.question)}</strong></p>
+          <ol class="qa-choices" type="A">${q.choices.map((c) => `<li>${esc(c)}</li>`).join('')}</ol>
+          <details><summary>Show answer</summary>
+            <p><strong>${LETTERS[q.answer]}. ${esc(q.choices[q.answer])}</strong> ${esc(q.explanation)}</p>
+            <p class="small">Source: <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.label)}</a></p>
+          </details>
+        </li>`).join('')}</ol></details>`;
+    };
+    const body = DATA.sections.filter((s) => withLessons(s).length).map((s) => `
+      <section class="guide-section">
+        <h1 class="section-title">Section ${s.id}: ${esc(s.title)}</h1>
+        <p class="muted small">${s.examQuestions} of the ${DATA.manifest.exam.scored} scored exam questions</p>
+        ${withLessons(s).map((t) => `
+          <article class="lesson guide-lesson" id="${anchorId(t.id)}">
+            ${renderMarkdown(LESSONS[t.id])}
+            ${qa(t.id)}
+            <div class="actions no-print">
+              <button class="btn ${STATE.read[t.id] ? '' : 'primary'}" data-read="${t.id}">${STATE.read[t.id] ? '✓ Read' : 'Mark as read'}</button>
+              <a class="btn" href="#/read" data-top>Back to contents</a>
+            </div>
+          </article>`).join('')}
+      </section>`).join('');
+    app.innerHTML = `
+      <div class="guide-head no-print">
+        <h1>The whole guide</h1>
+        <p class="muted">Every lesson in exam order, on one page, with no quizzes. <span id="read-count">${readN} of ${lessons.length}</span> marked as read.</p>
+        <div class="actions">
+          <button class="btn" id="print">Print or save as PDF</button>
+          ${dl.guide ? `<a class="btn" href="${esc(dl.guide)}" download>Download as one file (.md)</a>` : ''}
+          <a class="btn" href="#/search">Search</a>
+        </div>
+        <label class="check"><input type="checkbox" id="qa-toggle"${showQA ? ' checked' : ''}> Show each topic's practice questions with answers</label>
+      </div>
+      <nav class="card toc no-print" aria-label="Contents"><h2>Contents</h2><ol class="toc-sections">${toc}</ol></nav>
+      <header class="print-only">
+        <h1>SIE Study Kit: the whole guide</h1>
+        <p>Unofficial study material, not affiliated with or endorsed by FINRA. Content licensed CC BY 4.0: ${esc(DATA.manifest.repo)}</p>
+      </header>
+      ${body}`;
+    app.querySelectorAll('[data-jump]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      history.replaceState(null, '', '#/read/' + a.dataset.jump);
+      jumpTo(a.dataset.jump);
+    }));
+    app.querySelectorAll('[data-top]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      history.replaceState(null, '', '#/read');
+      window.scrollTo(0, 0);
+    }));
+    app.querySelectorAll('[data-read]').forEach((b) => b.addEventListener('click', () => {
+      const id = b.dataset.read;
+      const nowRead = !STATE.read[id];
+      setRead(id, nowRead);
+      b.textContent = nowRead ? '✓ Read' : 'Mark as read';
+      b.classList.toggle('primary', !nowRead);
+      const mark = app.querySelector(`[data-toc-read="${id}"]`);
+      if (mark) mark.hidden = !nowRead;
+      const count = document.getElementById('read-count');
+      if (count) count.textContent = `${lessons.filter((t) => STATE.read[t.id]).length} of ${lessons.length}`;
+    }));
+    on('print', () => window.print());
+    document.getElementById('qa-toggle').addEventListener('change', async (e) => {
+      STATE.prefs.readQA = e.target.checked;
+      saveState();
+      const y = window.scrollY;
+      await viewRead([]);
+      window.scrollTo(0, y);
+    });
+    if (jump) jumpTo(jump);
+  }
+
+  /* ---------- search ---------- */
+
+  function snippet(text, terms) {
+    const low = text.toLowerCase();
+    let at = -1;
+    terms.forEach((w) => {
+      const i = low.indexOf(w);
+      if (i >= 0 && (at < 0 || i < at)) at = i;
+    });
+    const start = Math.max(0, at - 80);
+    const end = Math.min(text.length, Math.max(at, 0) + 170);
+    return (start > 0 ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+  function highlight(text, terms) {
+    let html = esc(text);
+    terms.forEach((w) => {
+      const pattern = esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      html = html.replace(new RegExp('(' + pattern + ')(?![^<]*>)', 'gi'), '<mark>$1</mark>');
+    });
+    return html;
+  }
+
+  async function viewSearch([query]) {
+    const q = (query || '').trim();
+    app.innerHTML = `
+      <h1>Search</h1>
+      <form id="search-form" class="card form search">
+        <label class="grow">Search the lessons and flashcards <input type="search" name="q" value="${esc(q)}" placeholder="for example: breakpoint, 529 plan, wash sale"></label>
+        <button class="btn primary" type="submit">Search</button>
+      </form>
+      <div id="results" aria-live="polite"></div>`;
+    const form = document.getElementById('search-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = String(new FormData(form).get('q') || '').trim();
+      if (v) location.hash = '#/search/' + encodeURIComponent(v);
+    });
+    if (!q) {
+      form.querySelector('input').focus();
+      return;
+    }
+    const out = document.getElementById('results');
+    out.innerHTML = '<p class="muted">Searching…</p>';
+    try {
+      if (!SEARCH) SEARCH = await fetchJSON(DATA.manifest.searchIndex + DATA.v);
+    } catch (e) {
+      out.innerHTML = `<p>Couldn't load the search index: ${esc(e.message)}</p>`;
+      return;
+    }
+    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const hit = (s) => terms.every((w) => s.toLowerCase().includes(w));
+    const lessonHits = SEARCH.filter((e) => hit(e.h + ' ' + e.x)).slice(0, 40);
+    const cardHits = DATA.cards.filter((c) => hit(c.front + ' ' + c.back)).slice(0, 40);
+    const topicLabel = (id) => (DATA.topics[id] ? `${id} ${DATA.topics[id].title}` : id);
+    out.innerHTML = `
+      <p class="muted">${lessonHits.length || cardHits.length ? `${plural(lessonHits.length, 'lesson passage')} and ${plural(cardHits.length, 'flashcard')}` : 'No matches. Try a shorter or different word.'}</p>
+      ${lessonHits.length ? `<section class="card"><h2>In the lessons</h2><ul class="results">${lessonHits.map((e) => `
+        <li><a href="#/lesson/${esc(e.t)}">${esc(topicLabel(e.t))}${e.h ? ' · ' + esc(e.h) : ''}</a><p class="small">${highlight(snippet(e.x, terms), terms)}</p></li>`).join('')}</ul></section>` : ''}
+      ${cardHits.length ? `<section class="card"><h2>In the flashcards</h2><ul class="results">${cardHits.map((c) => `
+        <li><strong>${highlight(c.front, terms)}</strong><p class="small">${highlight(c.back, terms)}</p><p class="small muted">${esc(c.topic ? topicLabel(c.topic) : '')}</p></li>`).join('')}</ul></section>` : ''}`;
   }
 
   /* ---------- practice and review (instant feedback) ---------- */
@@ -363,11 +641,11 @@
     if (params[0] === 'section' && DATA.sections.some((s) => String(s.id) === params[1])) return startPractice({ section: Number(params[1]) }, 25, false);
     const opts = ['<option value="all">All available questions (' + DATA.questions.length + ')</option>']
       .concat(DATA.sections.map((s) => {
-        const n = DATA.questions.filter((q) => q.section === s.id).length;
+        const n = sectionQs(s.id).length;
         return n ? `<option value="s:${s.id}">Section ${s.id}: ${esc(s.title)} (${n})</option>` : '';
       }))
       .concat(Object.values(DATA.topics).map((t) => {
-        const n = DATA.questions.filter((q) => q.topic === t.id).length;
+        const n = topicQs(t.id).length;
         return n ? `<option value="t:${t.id}">${t.id} ${esc(t.title)} (${n})</option>` : '';
       })).join('');
     app.innerHTML = `
@@ -453,7 +731,7 @@
       <div class="explain ${correct ? 'ok' : 'bad'}">
         <p><strong>${correct ? 'Correct.' : 'Not quite.'}</strong> ${esc(q.explanation)}</p>
         ${q.source ? `<p class="small">Source: <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.label)}</a></p>` : ''}
-        ${!correct && s.mode === 'practice' ? '<p class="small muted">Added to your review list.</p>' : ''}
+        ${!correct && s.mode === 'practice' ? `<p class="small muted">Added to your review list. <a href="#/lesson/${esc(q.topic)}">Re-read the lesson</a></p>` : ''}
         ${requeuedNow ? '<p class="small muted">It comes back once more at the end of this round.</p>' : ''}
       </div>
       <button class="btn primary" id="next-btn">${last ? 'See results' : 'Next question'}</button>`;
@@ -491,6 +769,7 @@
         <div class="actions center">
           ${dueIds().length ? '<a class="btn primary" href="#/review">Review missed questions</a>' : ''}
           <a class="btn" href="#/practice">More practice</a>
+          <a class="btn" href="#/">Next step</a>
         </div>
       </section>
       ${missed.length ? `<section class="card"><h2>Missed this round</h2><ul class="missed">${missed.map((q) => `<li><strong>${esc(q.question)}</strong><br><span class="small">Answer: ${esc(q.choices[q.answer])}</span></li>`).join('')}</ul></section>` : ''}`;
@@ -529,7 +808,7 @@
   /* ---------- mock exams (timed, no feedback until the end) ---------- */
 
   function viewMock() {
-    const ready = DATA.sections.map((s) => ({ s, have: DATA.questions.filter((q) => q.section === s.id).length }));
+    const ready = DATA.sections.map((s) => ({ s, have: sectionQs(s.id).length }));
     const fullReady = ready.every((x) => x.have >= x.s.examQuestions);
     const sectionReady = ready.filter((x) => x.have >= x.s.examQuestions);
     const recent = STATE.mocks.slice(-5).reverse();
@@ -539,7 +818,7 @@
       <section class="card">
         <h2>Full exam: 75 questions, 1 hr 45 min</h2>
         ${fullReady
-          ? `<p>Questions come in the real exam's proportions: ${DATA.sections.map((s) => `${s.examQuestions} from Section ${s.id}`).join(', ')}.</p><button class="btn primary" id="start-full">Start the full mock</button>`
+          ? `<p>Questions come in the real exam's proportions: ${DATA.sections.map((s) => `${s.examQuestions} from Section ${s.id}`).join(', ')}. Ready means ${READY_SCORE}% or better on ${READY_RUN} full mocks in a row.</p><button class="btn primary" id="start-full">Start the full mock</button>`
           : `<p class="muted">Unlocks when all four sections have enough questions (${sectionReady.length} of 4 ready).</p>`}
       </section>
       <section class="card">
@@ -556,11 +835,12 @@
     const secs = sectionId ? DATA.sections.filter((s) => s.id === sectionId) : DATA.sections;
     let ids = [];
     secs.forEach((s) => {
-      ids = ids.concat(shuffle(DATA.questions.filter((q) => q.section === s.id)).slice(0, s.examQuestions).map((q) => q.id));
+      ids = ids.concat(shuffle(sectionQs(s.id)).slice(0, s.examQuestions).map((q) => q.id));
     });
     ids = shuffle(ids);
     session = {
       mode: 'mock',
+      kind: sectionId ? 'section' : 'full',
       label: sectionId ? `Section ${sectionId} mock` : 'Full mock exam',
       items: ids.map((id) => ({ id, order: shuffle([0, 1, 2, 3]) })),
       answers: ids.map(() => null),
@@ -664,14 +944,16 @@
       const rs = rows.filter((r) => r.q.section === sec.id);
       return rs.length ? { sec, right: rs.filter((r) => r.ok).length, total: rs.length } : null;
     }).filter(Boolean);
-    STATE.mocks.push({ date: Date.now(), label: s.label, right, total, score, bySection: bySec.map((b) => ({ section: b.sec.id, right: b.right, total: b.total })) });
+    STATE.mocks.push({ date: Date.now(), kind: s.kind, label: s.label, right, total, score, bySection: bySec.map((b) => ({ section: b.sec.id, right: b.right, total: b.total })) });
     saveState();
-    const verdict = score >= 80 ? 'In the ready zone. Keep scoring 80%+ on full mocks.' : score >= 70 ? 'Near the passing line. Aim for 80%+ before test day.' : 'Not there yet. Review your misses and re-read your weakest lessons.';
+    const r = readiness();
+    const verdict = score >= READY_SCORE ? 'In the ready zone. Keep scoring 80%+ on full mocks.' : score >= 70 ? 'Near the passing line. Aim for 80%+ before test day.' : 'Not there yet. Review your misses and re-read your weakest lessons.';
     app.innerHTML = `
       <section class="card center">
         ${timeUp ? '<p class="muted">Time ran out, so your exam was submitted.</p>' : ''}
         <h1>${score}%: ${right} of ${total} correct</h1>
         <p>${verdict}</p>
+        ${s.kind === 'full' ? `<p class="small">${r.ready ? `<strong class="ready-yes">You meet the readiness rule:</strong> your last ${READY_RUN} full mocks were all ${READY_SCORE}% or better.` : `Readiness rule: ${READY_SCORE}% or better on ${READY_RUN} full mocks in a row. Last ${r.last.length}: ${r.last.map((x) => x.score + '%').join(', ')}.`}</p>` : ''}
         <p class="muted small">FINRA's passing score is 70 on a scaled score, so practice percentages are a guide, not a prediction.</p>
       </section>
       <section class="card">
@@ -684,10 +966,10 @@
       <section class="card">
         <h2>Answers and explanations</h2>
         <ol class="review-list">
-          ${rows.map((r) => `<li class="${r.ok ? 'ok' : 'bad'}">
-            <p><strong>${esc(r.q.question)}</strong></p>
-            <p class="small">${r.pick === null ? 'Not answered' : 'Your answer: ' + esc(r.q.choices[r.pick])}${r.ok ? ' ✓' : ' · Correct: ' + esc(r.q.choices[r.q.answer])}</p>
-            ${r.ok ? '' : `<p class="small muted">${esc(r.q.explanation)}</p>`}
+          ${rows.map((row) => `<li class="${row.ok ? 'ok' : 'bad'}">
+            <p><strong>${esc(row.q.question)}</strong></p>
+            <p class="small">${row.pick === null ? 'Not answered' : 'Your answer: ' + esc(row.q.choices[row.pick])}${row.ok ? ' ✓' : ' · Correct: ' + esc(row.q.choices[row.q.answer])}</p>
+            ${row.ok ? '' : `<p class="small muted">${esc(row.q.explanation)} <a href="#/lesson/${esc(row.q.topic)}">Lesson ${esc(row.q.topic)}</a></p>`}
           </li>`).join('')}
         </ol>
         <div class="actions"><a class="btn primary" href="#/review">Review missed questions</a><a class="btn" href="#/mock">Back to mocks</a></div>
@@ -699,15 +981,19 @@
   /* ---------- flashcards ---------- */
 
   function viewFlashcards() {
+    const now = Date.now();
     const decks = [{ key: 'all', label: 'All cards', cards: DATA.cards }].concat(
       DATA.sections.map((s) => ({ key: 's' + s.id, label: `Section ${s.id}`, cards: DATA.cards.filter((c) => c.section === s.id) })).filter((d) => d.cards.length)
     );
+    const topics = Object.values(DATA.topics).filter((t) => DATA.cards.some((c) => c.topic === t.id));
+    const dueN = DATA.cards.filter((c) => { const r = STATE.cards[c.id]; return r && r.due <= now; }).length;
     const dl = DATA.manifest.downloads || {};
     app.innerHTML = `
       <h1>Flashcards</h1>
-      <p class="muted">Key terms and numbers. Flip a card, then mark "Again" or "Got it". Cards you miss come back sooner.</p>
+      <p class="muted">Key terms and numbers. Flip a card, then mark "Again" or "Got it". Cards you miss come back sooner.${dueN ? ` ${plural(dueN, 'card')} due again.` : ''}</p>
       <section class="card">
         <div class="actions">${decks.map((d) => `<button class="btn" data-deck="${d.key}">${esc(d.label)} (${d.cards.length})</button>`).join('')}</div>
+        ${topics.length ? `<form id="topic-deck" class="form inline"><label>One topic <select name="t">${topics.map((t) => `<option value="${t.id}">${t.id} ${esc(t.title)} (${DATA.cards.filter((c) => c.topic === t.id).length})</option>`).join('')}</select></label><button class="btn" type="submit">Study this topic</button></form>` : ''}
       </section>
       <section class="card">
         <h2>Use them in Anki</h2>
@@ -718,6 +1004,12 @@
       const d = decks.find((x) => x.key === b.dataset.deck);
       startCards(d.label, d.cards);
     }));
+    const form = document.getElementById('topic-deck');
+    if (form) form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const id = String(new FormData(form).get('t'));
+      startCards(`${id} ${DATA.topics[id].title}`, DATA.cards.filter((c) => c.topic === id));
+    });
   }
 
   function startCards(label, cards) {
@@ -814,26 +1106,52 @@
     }
   }
 
-  /* ---------- progress ---------- */
+  /* ---------- progress and readiness ---------- */
 
   function viewProgress() {
     const now = Date.now();
-    const rows = Object.values(DATA.topics).map((t) => {
-      const qs = DATA.questions.filter((q) => q.topic === t.id);
-      if (!qs.length) return '';
-      const recs = qs.map((q) => STATE.q[q.id]).filter(Boolean);
-      const a = recs.reduce((n, r) => n + r.a, 0);
-      const c = recs.reduce((n, r) => n + r.c, 0);
-      const due = qs.filter((q) => isDue(q.id, now)).length;
-      return `<tr><td>${t.id} ${esc(t.title)}</td><td class="num">${recs.length} of ${qs.length}</td><td class="num">${a ? pct(c, a) + '%' : '–'}</td><td class="num">${due}</td></tr>`;
+    const r = readiness();
+    const lessons = lessonTopics();
+    const readN = lessons.filter((t) => STATE.read[t.id]).length;
+    const secRows = DATA.sections.map((s) => {
+      const st = stats(sectionQs(s.id));
+      if (!st.total) return '';
+      return `<tr><td>${s.id}. ${esc(s.title)}</td><td class="num">${s.examQuestions}</td><td class="num">${st.tried} of ${st.total}</td><td class="meter-cell">${meter(st.acc)}</td><td class="num">${st.acc === null ? '–' : st.acc + '%'}</td></tr>`;
     }).join('');
+    const rows = Object.values(DATA.topics).map((t) => {
+      const qs = topicQs(t.id);
+      if (!qs.length && !t.lesson) return '';
+      const st = stats(qs);
+      const due = qs.filter((q) => isDue(q.id, now)).length;
+      return `<tr><td>${t.lesson ? `<a href="#/lesson/${t.id}">${t.id} ${esc(t.title)}</a>` : `${t.id} ${esc(t.title)}`}</td><td class="num">${STATE.read[t.id] ? '<span class="ok-mark" title="Read">✓</span>' : ''}</td><td class="num">${st.tried} of ${st.total}</td><td class="num">${st.acc === null ? '–' : st.acc + '%'}</td><td class="num">${due}</td></tr>`;
+    }).join('');
+    const lastScores = r.last.map((m) => m.score + '%').join(', ');
     app.innerHTML = `
       <h1>Progress</h1>
       <p class="muted">Saved in this browser only. Export it to move it to another device.</p>
-      <section class="card"><div class="table-wrap"><table>
-        <thead><tr><th>Topic</th><th class="num">Tried</th><th class="num">Correct</th><th class="num">Due</th></tr></thead>
-        <tbody>${rows || '<tr><td colspan="4" class="muted">No questions yet.</td></tr>'}</tbody>
-      </table></div></section>
+      <section class="card next">
+        <h2>Are you ready?</h2>
+        ${r.ready
+          ? `<p><strong class="ready-yes">Yes, by this kit's rule.</strong> Your last ${READY_RUN} full mocks were all ${READY_SCORE}% or better (${lastScores}).</p>`
+          : `<p>Not yet. This kit's rule: score <strong>${READY_SCORE}% or better on ${READY_RUN} full mock exams in a row</strong>. ${r.full.length ? `Your last ${plural(r.last.length, 'full mock')}: ${lastScores}.` : "You haven't taken a full mock yet."}</p>`}
+        <p class="muted small">Also take FINRA's free official practice test as an outside check before you book. FINRA scores the real exam on a scale, so practice percentages are a guide, not a promise.</p>
+        <div class="actions"><a class="btn" href="#/mock">Mock exams</a><a class="btn" href="${FINRA_PRACTICE_TEST}" target="_blank" rel="noopener">FINRA's practice test</a></div>
+      </section>
+      <section class="card">
+        <h2>By exam section</h2>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Section</th><th class="num">On the exam</th><th class="num">Tried</th><th>Accuracy</th><th class="num"></th></tr></thead>
+          <tbody>${secRows || '<tr><td colspan="5" class="muted">No questions yet.</td></tr>'}</tbody>
+        </table></div>
+        <p class="muted small">${readN} of ${lessons.length} lessons read.</p>
+      </section>
+      <section class="card">
+        <h2>By topic</h2>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Topic</th><th class="num">Read</th><th class="num">Tried</th><th class="num">Correct</th><th class="num">Due</th></tr></thead>
+          <tbody>${rows || '<tr><td colspan="5" class="muted">No topics yet.</td></tr>'}</tbody>
+        </table></div>
+      </section>
       ${STATE.mocks.length ? `<section class="card"><h2>Mock exams</h2><ul class="facts">${STATE.mocks.slice().reverse().map((h) => `<li>${new Date(h.date).toLocaleString()} · ${esc(h.label)} · <strong>${h.score}%</strong> (${h.right} of ${h.total})</li>`).join('')}</ul></section>` : ''}
       <section class="card">
         <h2>Your data</h2>
@@ -857,7 +1175,7 @@
       try {
         const s = JSON.parse(await file.text());
         if (!s || typeof s.q !== 'object') throw new Error('this is not a progress file');
-        STATE = { q: s.q || {}, cards: s.cards || {}, mocks: Array.isArray(s.mocks) ? s.mocks : [] };
+        STATE = normalizeState(s);
         saveState();
         updateDueBadge();
         viewProgress();
@@ -867,7 +1185,7 @@
     });
     on('reset', () => {
       if (!confirm('Erase all progress saved in this browser?')) return;
-      STATE = { q: {}, cards: {}, mocks: [] };
+      STATE = blankState();
       saveState();
       updateDueBadge();
       viewProgress();

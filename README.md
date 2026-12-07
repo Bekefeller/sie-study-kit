@@ -2,33 +2,61 @@
 
 Free, open study material for FINRA's Securities Industry Essentials (SIE) exam: lessons, practice questions with explanations, timed mock exams, spaced review and an Anki flashcard deck.
 
-**Study online: https://bekefeller.github.io/sie-study-kit/**
+- **Study online:** https://bekefeller.github.io/sie-study-kit/
+- **Just want to read?** Open [the whole guide as one file](downloads/sie-study-guide.md), or use the **Read** page on the site (you can print it or save it as a PDF).
 
 > **Unofficial.** Not affiliated with or endorsed by FINRA. Every question here is original and written from public sources. None of them are real exam questions.
 
-## What's here so far
+## What's in it
 
+<!-- stats:start -->
 | Section | On the exam | Lessons | Practice questions | Flashcards |
 | --- | --- | --- | --- | --- |
 | 1. Knowledge of Capital Markets | 12 questions | 4 of 4 | 96 | 70 |
-| 2. Understanding Products and Their Risks | 33 questions | coming | | |
-| 3. Understanding Trading, Customer Accounts and Prohibited Activities | 23 questions | coming | | |
-| 4. Overview of the Regulatory Framework | 7 questions | coming | | |
+| 2. Understanding Products and Their Risks | 33 questions | 0 of 10 | 0 | 0 |
+| 3. Understanding Trading, Customer Accounts and Prohibited Activities | 23 questions | 0 of 11 | 0 | 0 |
+| 4. Overview of the Regulatory Framework | 7 questions | 0 of 3 | 0 | 0 |
+| **Total** | **75 questions** | **4 of 28** | **96** | **70** |
+<!-- stats:end -->
 
-New material is added one study day at a time: a lesson, about 25 practice questions and a set of flashcards for each topic.
+The practice bank is weighted like the real exam (12 / 33 / 23 / 7 questions per section), so a full mock draws from every section in the right proportions.
 
-## How to use the site
+## Two ways to use it
 
-- **Lessons:** a short read for each topic, ending with exam traps and sources.
+**Study mode**
+
+- **Your next step:** the home page tells you what to do next: read the next lesson, drill a weak topic, clear your reviews, or take a mock.
+- **Lessons:** a short read per topic, ending with exam traps and sources. Mark each one as read.
 - **Practice:** drill a section or a single topic. You see right away whether you're right, why, and the source.
-- **Mock exam:** timed like the real exam (84 seconds per question). Section mocks work now; the full 75-question mock unlocks once every section has enough questions.
+- **Mock exam:** timed like the real exam (84 seconds per question): the full 75 questions in the real section mix, or one section at a time.
 - **Review:** every question you miss comes back right away, then after 1, 3, 7 and 14 days, until you've got it.
-- **Flashcards:** flip through them by topic, or download the Anki deck.
-- **Progress:** accuracy by topic, plus your mock scores.
+- **Flashcards:** by section or by topic, or download the Anki deck.
+- **Search:** find any term across the lessons and flashcards.
+- **Progress:** accuracy by section and topic, plus a readiness check.
+
+**Read mode** (no quizzes)
+
+- The **Read** page shows every lesson in exam order on one page, with a table of contents. Tick "Show each topic's practice questions with answers" to read the questions too.
+- Print it or save it as a PDF from the Read page.
+- Or open [`downloads/sie-study-guide.md`](downloads/sie-study-guide.md): the whole guide as one file, which GitHub shows formatted.
 
 Your progress is saved in your browser only. Nothing is sent anywhere. To move it to another device, use **Export** and **Import** on the Progress page.
 
 Keyboard: 1 to 4 (or A to D) to answer, Enter for the next question, Space to flip a card.
+
+## Am I ready?
+
+The kit's rule: score **80% or better on three full mock exams in a row**, then take [FINRA's free official practice test](https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie-practice-test) as an outside check. FINRA scores the real exam on a scale, so practice percentages are a guide, not a promise. The Progress page tracks the rule for you.
+
+## Rules that changed recently
+
+The content reflects the rules in effect in December 2026. Recent and coming changes the lessons cover:
+
+- **Gifts:** FINRA's gift limit rose from $100 to $300 per person per year (effective March 30, 2026).
+- **Day trading:** the pattern day trader rule and its $25,000 minimum were replaced by intraday margin standards (effective June 4, 2026).
+- **Coming:** performance projections allowed in communications under conditions (February 1, 2027), and one outside activities rule, Rule 3290, replacing Rules 3270 and 3280 (October 25, 2027).
+
+Each lesson says which rule applies now and what's changing. Spot something outdated? Please report it.
 
 ## Flashcards in Anki
 
@@ -36,7 +64,7 @@ Keyboard: 1 to 4 (or A to D) to answer, Enter for the next question, Space to fl
 2. In Anki on a computer, choose **File → Import** and pick the file.
 3. Anki reads the settings from the file's header. Choose the **Basic** note type and a deck, then click **Import**.
 
-Cards are tagged by section and topic (for example `SIE::S1::1.3`), so you can study one topic at a time.
+Cards are tagged by section and topic (for example `SIE::S2::2.3`), so you can study one topic at a time.
 
 ## Run it on your computer
 
@@ -61,22 +89,23 @@ Check [FINRA's SIE page](https://www.finra.org/registration-exams-ce/qualificati
 
 ## How the content is made
 
-- **Original.** Written from public primary sources: the SEC and Investor.gov, FINRA rules, the Federal Reserve, and statutes and regulations (via Cornell LII). Nothing is copied from FINRA's outline, prep companies or the real exam.
+- **Original.** Written from public primary sources: the SEC and Investor.gov, FINRA rules and notices, the Federal Reserve, the Treasury and IRS, FinCEN, and statutes and regulations (via Cornell LII). Nothing is copied from FINRA's outline, prep companies or the real exam.
 - **Sourced.** Every question links its source, and every lesson lists its sources.
-- **Checked.** `scripts/build.py` validates every file (ids, four unique choices, an explanation and an https source for each question) and runs in CI on every push.
+- **Checked.** `scripts/build.py` validates every question, flashcard and lesson (ids, four unique choices, an explanation and an https source for each question; exam traps and sources in each lesson). CI runs it on every push.
 
 ## Repo layout
 
 ```
-index.html               the app: one page, plain JavaScript, no build step
-assets/                  app.js and style.css
-content/topics.json      sections and topics, following FINRA's outline
-content/lessons/         one Markdown lesson per topic (1.1.md, 1.2.md, ...)
-content/questions/       practice questions, one JSON file per section
-content/flashcards/      flashcards in Anki import format, one file per section
-content/manifest.json    generated by scripts/build.py
-downloads/               generated Anki deck with every card
-scripts/build.py         validator and builder (Python standard library only)
+index.html                     the app: one page, plain JavaScript, no build step
+assets/                        app.js and style.css
+content/topics.json            sections and topics, following FINRA's outline, with question targets
+content/lessons/               one Markdown lesson per topic (1.1.md, 1.2.md, ...)
+content/questions/             practice questions, one JSON file per section
+content/flashcards/            flashcards in Anki import format, one file per section
+content/manifest.json          generated: what the site loads
+content/search-index.json      generated: lesson text for search
+downloads/                     generated: the Anki deck and the whole guide as one file
+scripts/build.py               validator and builder (Python standard library only)
 ```
 
 ## Found a mistake?

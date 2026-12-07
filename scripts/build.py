@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
 """Validate the SIE Study Kit content and build the generated files.
 
-    python3 scripts/build.py           validate, then write content/manifest.json
-                                       and downloads/sie-flashcards-all.txt
-    python3 scripts/build.py --check   validate and fail if those files are stale (used in CI)
+    python3 scripts/build.py           validate, then write the generated files
+    python3 scripts/build.py --check   validate and fail if any generated file is stale (used in CI)
+
+Generated files (never edit them by hand):
+    content/manifest.json             what the site loads
+    content/search-index.json         lesson text for the site's search
+    downloads/sie-flashcards-all.txt  every flashcard, ready to import into Anki
+    downloads/sie-study-guide.md      every lesson as one document, for reading only
+    README.md                         only the table between the stats markers
 
 Standard library only, so anyone can run it.
 """
@@ -17,7 +23,11 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 TOPICS_FILE = CONTENT / "topics.json"
 MANIFEST_FILE = CONTENT / "manifest.json"
+SEARCH_FILE = CONTENT / "search-index.json"
 ANKI_ALL = ROOT / "downloads" / "sie-flashcards-all.txt"
+GUIDE = ROOT / "downloads" / "sie-study-guide.md"
+README = ROOT / "README.md"
+STATS_START, STATS_END = "<!-- stats:start -->", "<!-- stats:end -->"
 
 ID_RE = re.compile(r"^(\d+\.\d+)-(\d{3})$")
 TOPIC_TAG_RE = re.compile(r"::(\d+\.\d+)(?:\s|$)")
@@ -36,11 +46,94 @@ def load_json(path):
         return json.load(f)
 
 
+def plain(md):
+    """Markdown to plain text, for the search index."""
+    s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md)
+    s = re.sub(r"^\s*\|?\s*:?-{3,}.*$", "", s, flags=re.M)  # table separator rows
+    s = re.sub(r"^\s*(?:[-*]|\d+\.|>)\s+", "", s, flags=re.M)
+    s = re.sub(r"[*`]", "", s).replace("|", " ")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def search_entries(topic_id, md):
+    """Split a lesson into passages by heading, leaving out the Sources list."""
+    chunks, head, buf = [], "", []
+    for line in md.splitlines():
+        m = re.match(r"^(#{1,4})\s+(.*)$", line)
+        if m:
+            if buf:
+                chunks.append((head, "\n".join(buf)))
+            head, buf = (m.group(2).strip() if len(m.group(1)) > 1 else ""), []
+        else:
+            buf.append(line)
+    if buf:
+        chunks.append((head, "\n".join(buf)))
+    out = []
+    for head, body in chunks:
+        if head.lower() == "sources":
+            continue
+        text = plain(body)
+        if text:
+            out.append({"t": topic_id, "h": head, "x": text})
+    return out
+
+
+def slug(text):
+    """GitHub-style heading anchor."""
+    return re.sub(r"[^\w\- ]", "", text.strip().lower()).replace(" ", "-")
+
+
+def study_guide(topics, lessons):
+    lines = [
+        "# SIE Study Kit: the whole guide",
+        "",
+        "Every lesson of the SIE Study Kit in one document, in the order of FINRA's content outline. "
+        "Unofficial study material, not affiliated with or endorsed by FINRA. "
+        "Rules and dollar limits change, so check current details at https://www.finra.org/sie.",
+        "",
+        f"- Practice questions, timed mock exams and flashcards: {topics['site']}",
+        f"- Source and license (content CC BY 4.0, code MIT): {topics['repo']}",
+        "",
+        "## Contents",
+        "",
+    ]
+    present = [(s, [t for t in s["topics"] if t["id"] in lessons]) for s in topics["sections"]]
+    present = [(s, ts) for s, ts in present if ts]
+    for s, ts in present:
+        title = f"Section {s['id']}: {s['title']}"
+        lines.append(f"- [{title}](#{slug(title)})")
+        for t in ts:
+            name = f"{t['id']} {t['title']}"
+            lines.append(f"  - [{name}](#{slug(name)})")
+    for s, ts in present:
+        lines += ["", "---", "", f"# Section {s['id']}: {s['title']}", "",
+                  f"{s['examQuestions']} of the {topics['exam']['scored']} scored exam questions.", ""]
+        for t in ts:
+            md = re.sub(r"^(#{1,5}) ", lambda m: "#" + m.group(1) + " ", lessons[t["id"]].strip(), flags=re.M)
+            lines += [md, ""]
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def stats_table(topics, q_count, c_count, lessons):
+    rows = ["| Section | On the exam | Lessons | Practice questions | Flashcards |", "| --- | --- | --- | --- | --- |"]
+    totals = [0, 0, 0, 0]
+    for s in topics["sections"]:
+        ids = [t["id"] for t in s["topics"]]
+        nl = sum(1 for i in ids if i in lessons)
+        nq = sum(q_count.get(i, 0) for i in ids)
+        nc = sum(c_count.get(i, 0) for i in ids)
+        rows.append(f"| {s['id']}. {s['title']} | {s['examQuestions']} questions | {nl} of {len(ids)} | {nq} | {nc} |")
+        totals = [totals[0] + nl, totals[1] + len(ids), totals[2] + nq, totals[3] + nc]
+    rows.append(f"| **Total** | **{topics['exam']['scored']} questions** | **{totals[0]} of {totals[1]}** | **{totals[2]}** | **{totals[3]}** |")
+    return "\n".join(rows)
+
+
 def main():
     check_only = "--check" in sys.argv
-    errors = []
+    errors, notes = [], []
 
     topics = load_json(TOPICS_FILE)
+    topic_info = {t["id"]: t for s in topics["sections"] for t in s["topics"]}
     topic_section = {t["id"]: s["id"] for s in topics["sections"] for t in s["topics"]}
 
     # Questions
@@ -122,8 +215,25 @@ def main():
             fronts[k] = where
             anki_lines.append(f"{front}\t{back}\t{tags}")
 
-    # Lessons
-    lessons = {t: f"content/lessons/{t}.md" for t in topic_section if (CONTENT / "lessons" / f"{t}.md").exists()}
+    # Lessons: one per topic, a fixed first line, exam traps and sources
+    lesson_files = sorted((CONTENT / "lessons").glob("*.md"))
+    lessons = {}
+    for p in lesson_files:
+        tid = p.stem
+        if tid not in topic_info:
+            errors.append(f"lessons/{p.name}: no topic {tid} in topics.json")
+            continue
+        text = p.read_text(encoding="utf-8")
+        first = next((l for l in text.splitlines() if l.strip()), "")
+        expected = f"# {tid} {topic_info[tid]['title']}"
+        if first.strip() != expected:
+            errors.append(f"lessons/{p.name}: first line should be '{expected}'")
+        for heading in ("## Exam traps", "## Sources"):
+            if not re.search(rf"^{re.escape(heading)}\s*$", text, re.M):
+                errors.append(f"lessons/{p.name}: missing a '{heading}' section")
+        if "](https://" not in text:
+            errors.append(f"lessons/{p.name}: no https source links")
+        lessons[tid] = text
 
     if errors:
         for e in errors:
@@ -131,15 +241,23 @@ def main():
         print(f"\n{len(errors)} problem(s) found.")
         sys.exit(1)
 
+    for tid, t in topic_info.items():
+        target = t.get("target")
+        if tid in lessons and target and q_count.get(tid, 0) < target:
+            notes.append(f"{tid} has {q_count.get(tid, 0)} of its {target} target questions")
+        if q_count.get(tid) and tid not in lessons:
+            notes.append(f"{tid} has questions but no lesson yet")
+
     digest = hashlib.sha256()
-    for p in [TOPICS_FILE, *q_files, *c_files, *sorted((CONTENT / "lessons").glob("*.md"))]:
+    for p in [TOPICS_FILE, *q_files, *c_files, *lesson_files]:
         digest.update(p.read_bytes())
 
     sections = [
         {
             **{k: v for k, v in s.items() if k != "topics"},
             "topics": [
-                {**t, "lesson": lessons.get(t["id"]), "questions": q_count.get(t["id"], 0), "cards": c_count.get(t["id"], 0)}
+                {**t, "lesson": f"content/lessons/{t['id']}.md" if t["id"] in lessons else None,
+                 "questions": q_count.get(t["id"], 0), "cards": c_count.get(t["id"], 0)}
                 for t in s["topics"]
             ],
         }
@@ -148,31 +266,49 @@ def main():
     manifest = {
         "version": digest.hexdigest()[:12],
         "repo": topics["repo"],
+        "site": topics["site"],
         "exam": topics["exam"],
         "sections": sections,
         "questionFiles": [f"content/questions/{p.name}" for p in q_files],
         "flashcardFiles": [f"content/flashcards/{p.name}" for p in c_files],
-        "downloads": {"ankiAll": "downloads/sie-flashcards-all.txt"},
+        "searchIndex": "content/search-index.json",
+        "downloads": {"ankiAll": "downloads/sie-flashcards-all.txt", "guide": "downloads/sie-study-guide.md"},
         "totals": {"questions": sum(q_count.values()), "lessons": len(lessons), "cards": sum(c_count.values())},
     }
-    manifest_text = json.dumps(manifest, indent=2, ensure_ascii=False) + "\n"
-    anki_text = ANKI_HEADER + "\n".join(anki_lines) + "\n"
+
+    entries = []
+    for s in topics["sections"]:
+        for t in s["topics"]:
+            if t["id"] in lessons:
+                entries += search_entries(t["id"], lessons[t["id"]])
+
+    outputs = {
+        MANIFEST_FILE: json.dumps(manifest, indent=2, ensure_ascii=False) + "\n",
+        SEARCH_FILE: json.dumps(entries, ensure_ascii=False, separators=(",", ":")) + "\n",
+        ANKI_ALL: ANKI_HEADER + "\n".join(anki_lines) + "\n",
+        GUIDE: study_guide(topics, lessons),
+    }
+    readme = README.read_text(encoding="utf-8")
+    if STATS_START in readme and STATS_END in readme:
+        a = readme.index(STATS_START) + len(STATS_START)
+        b = readme.index(STATS_END)
+        outputs[README] = readme[:a] + "\n" + stats_table(topics, q_count, c_count, lessons) + "\n" + readme[b:]
+    else:
+        notes.append(f"README.md has no {STATS_START} ... {STATS_END} block, so its stats table wasn't updated")
 
     if check_only:
-        stale = [
-            str(p.relative_to(ROOT))
-            for p, text in ((MANIFEST_FILE, manifest_text), (ANKI_ALL, anki_text))
-            if not p.exists() or p.read_text(encoding="utf-8") != text
-        ]
+        stale = [str(p.relative_to(ROOT)) for p, text in outputs.items() if not p.exists() or p.read_text(encoding="utf-8") != text]
         if stale:
             for s in stale:
                 print(f"ERROR: {s} is out of date. Run: python3 scripts/build.py")
             sys.exit(1)
     else:
-        MANIFEST_FILE.write_text(manifest_text, encoding="utf-8")
-        ANKI_ALL.parent.mkdir(exist_ok=True)
-        ANKI_ALL.write_text(anki_text, encoding="utf-8")
+        for p, text in outputs.items():
+            p.parent.mkdir(exist_ok=True)
+            p.write_text(text, encoding="utf-8")
 
+    for n in notes:
+        print("NOTE:", n)
     t = manifest["totals"]
     print(f"OK: {t['questions']} questions, {t['lessons']} lessons, {t['cards']} flashcards")
 

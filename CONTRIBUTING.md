@@ -38,7 +38,7 @@ One card per line: `front<TAB>back<TAB>tags`, plain text, with tags like `SIE::S
 
 ## Lessons: `content/lessons/<topic>.md`
 
-The site renders a small Markdown subset: headings, paragraphs, **bold**, *italic*, `code`, https links, bullet and numbered lists (one level of nesting), blockquotes and pipe tables. End each lesson with **Exam traps** and **Sources**.
+The first line must be the topic id and title exactly as in `content/topics.json`, for example `# 2.3 Options`. The site renders a small Markdown subset: headings, paragraphs, **bold**, *italic*, `code`, https links, bullet and numbered lists (one level of nesting), blockquotes and pipe tables. Every lesson needs an `## Exam traps` section and a `## Sources` section. When a rule is changing, say what applies now and what's coming, with dates.
 
 ## Before you open a pull request
 
@@ -46,7 +46,7 @@ The site renders a small Markdown subset: headings, paragraphs, **bold**, *itali
 python3 scripts/build.py
 ```
 
-This checks every content file and rebuilds `content/manifest.json` and `downloads/sie-flashcards-all.txt`. Commit those two files with your change. CI runs `python3 scripts/build.py --check` on every push and pull request.
+This checks every content file and rebuilds the generated files: `content/manifest.json`, `content/search-index.json`, `downloads/sie-flashcards-all.txt`, `downloads/sie-study-guide.md` and the stats table in `README.md`. Commit them with your change. It also prints a note for any topic below its question target in `content/topics.json`. CI runs `python3 scripts/build.py --check` on every push and pull request.
 
 ## License
 

@@ -1,5 +1,5 @@
 {
-  "version": "840009f32e0e",
+  "version": "c8f99c817409",
   "repo": "https://github.com/Bekefeller/sie-study-kit",
   "site": "https://bekefeller.github.io/sie-study-kit/",
   "exam": {
@@ -266,27 +266,27 @@
           "title": "Registration and continuing education",
           "outline": "4.1.1",
           "target": 20,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/4.1.md",
+          "questions": 21,
+          "cards": 8
         },
         {
           "id": "4.2",
           "title": "Employee conduct and complaints",
           "outline": "4.2.1",
           "target": 20,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/4.2.md",
+          "questions": 23,
+          "cards": 10
         },
         {
           "id": "4.3",
           "title": "Reportable events",
           "outline": "4.2.2",
           "target": 16,
-          "lesson": null,
-          "questions": 0,
-          "cards": 0
+          "lesson": "content/lessons/4.3.md",
+          "questions": 18,
+          "cards": 6
         }
       ]
     }
@@ -294,12 +294,14 @@
   "questionFiles": [
     "content/questions/section-1.json",
     "content/questions/section-2.json",
-    "content/questions/section-3.json"
+    "content/questions/section-3.json",
+    "content/questions/section-4.json"
   ],
   "flashcardFiles": [
     "content/flashcards/section-1.tsv",
     "content/flashcards/section-2.tsv",
-    "content/flashcards/section-3.tsv"
+    "content/flashcards/section-3.tsv",
+    "content/flashcards/section-4.tsv"
   ],
   "searchIndex": "content/search-index.json",
   "downloads": {
@@ -307,8 +309,8 @@
     "guide": "downloads/sie-study-guide.md"
   },
   "totals": {
-    "questions": 574,
-    "lessons": 25,
-    "cards": 251
+    "questions": 636,
+    "lessons": 28,
+    "cards": 275
   }
 }

@@ -1,0 +1,27 @@
+#separator:tab
+#html:false
+#tags column:3
+Who must register (FINRA 1210)	Each person in a member's investment banking or securities business. Representatives pass the SIE plus a representative exam.	SIE::S4::4.1
+SIE exam basics	No firm needed; 75 questions in 1 hr 45 min; passing score 70; $100; valid 4 years; not enough alone to register.	SIE::S4::4.1
+SIE retake waits	Now: 30 days after 1st and 2nd fails, 180 after the 3rd. From Jan. 19, 2027: 15 and 60 days.	SIE::S4::4.1
+Form U4 basics	Filed by the firm to register a person. Amend within 30 days of a change (10 days for a statutory disqualification).	SIE::S4::4.1
+Form U5 basics	Filed within 30 days when someone leaves for any reason; copy to the person; jurisdiction lasts at least 2 more years.	SIE::S4::4.1
+When exam qualifications lapse	Rep/principal exams: 2 years unregistered. SIE: 4 years. Maintaining Qualifications Program: up to 5 years with annual CE.	SIE::S4::4.1
+Statutory disqualification triggers	Any felony and certain misdemeanors (10 years), bars/expulsions/current suspensions, injunctions, willful violations, false filings. Firm files U5 or MC-400.	SIE::S4::4.1
+Continuing education (FINRA 1240)	Regulatory Element every year by Dec. 31 (else CE inactive; 2 years inactive means terminated). Firm Element: annual needs analysis and training plan.	SIE::S4::4.1
+Accounts at other firms (FINRA 3210)	Employer's prior written consent; tell the other firm in writing; duplicate statements on request. Not for mutual funds, UITs, 529s or variable contracts.	SIE::S4::4.2
+MSRB Rule G-37 (pay to play)	Municipal finance professionals: up to $250 per election to officials they can vote for. Otherwise a 2-year ban on muni business with that issuer.	SIE::S4::4.2
+FINRA Rule 8210	Members and associated persons must give FINRA information, testimony under oath and records. Refusing is a violation.	SIE::S4::4.2
+Supervision (FINRA 3110)	Written supervisory procedures; principal review of trades and correspondence; yearly compliance meeting; OSJs inspected yearly, other branches every 3 years.	SIE::S4::4.2
+Predispute arbitration agreements (FINRA 2268)	Customer gives up the right to sue in court; awards generally final and binding; copy within 30 days of signing.	SIE::S4::4.2
+Arbitration panel size	$50,000 or less: one arbitrator (simplified). Over $50,000 to $100,000: one. Over $100,000: three, unless the parties agree otherwise.	SIE::S4::4.2
+Arbitration time limit	No claim is eligible once 6 years have passed since the event (FINRA Rule 12206).	SIE::S4::4.2
+Industry disputes	Firm vs. rep and firm vs. firm disputes must be arbitrated, except statutory employment discrimination, certain whistleblower and sexual assault or harassment claims.	SIE::S4::4.2
+FINRA mediation	Voluntary and non-binding; either side can stop at any time.	SIE::S4::4.2
+FINRA disciplinary path	Settle by AWC, or complaint, then 3-person hearing panel, then NAC, then SEC, then federal court. Sanctions: censure, fine, suspension, expulsion, bar.	SIE::S4::4.2
+Form U4 disclosure questions	Criminal (felony charges and convictions, certain misdemeanors), regulatory, civil, customer disputes, terminations, bankruptcy (10 years), bonding, unsatisfied judgments and liens.	SIE::S4::4.3
+U4 customer dispute thresholds	Written complaint claiming $5,000+ (past 24 months); settlements of $15,000+; awards or judgments at any amount; pending cases.	SIE::S4::4.3
+U4 and U5 deadlines	U4 amendments: 30 days (10 for statutory disqualification). U5: within 30 days, copy to the person; amend when facts change.	SIE::S4::4.3
+FINRA Rule 4530(a)	Within 30 calendar days: theft/forgery complaints, settlements over $15,000 (firm: over $25,000), statutory disqualification, certain criminal and regulatory events.	SIE::S4::4.3
+FINRA Rule 4530(b)-(d)	(b) Firm's conclusion of a violation: 30 days. (c) Copies of certain complaints: promptly. (d) Quarterly complaint statistics by the 15th of the next month.	SIE::S4::4.3
+BrokerCheck	Free FINRA tool: registration status, employment history, licenses, disclosures. Rule 2267: hotline number and website given to customers once a year.	SIE::S4::4.3

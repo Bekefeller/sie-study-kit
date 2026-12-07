@@ -35,6 +35,10 @@ Every lesson of the SIE Study Kit in one document, in the order of FINRA's conte
   - [3.9 Market manipulation](#39-market-manipulation)
   - [3.10 Insider trading](#310-insider-trading)
   - [3.11 Other prohibited activities](#311-other-prohibited-activities)
+- [Section 4: Overview of the Regulatory Framework](#section-4-overview-of-the-regulatory-framework)
+  - [4.1 Registration and continuing education](#41-registration-and-continuing-education)
+  - [4.2 Employee conduct and complaints](#42-employee-conduct-and-complaints)
+  - [4.3 Reportable events](#43-reportable-events)
 
 ---
 
@@ -1794,3 +1798,253 @@ For the last three, the rep must notify the firm beforehand and the firm must **
 - [FINRA Rule 3240: Borrowing From or Lending to Customers](https://www.finra.org/rules-guidance/rulebooks/finra-rules/3240)
 - [FINRA: Regulatory Notice 26-05 (gift limit raised to $300)](https://www.finra.org/rules-guidance/notices/26-05)
 - [FINRA: Regulatory Notice 26-20 (new Rule 3290)](https://www.finra.org/rules-guidance/notices/26-20)
+
+
+---
+
+# Section 4: Overview of the Regulatory Framework
+
+7 of the 75 scored exam questions.
+
+## 4.1 Registration and continuing education
+
+> To work in the securities business of a FINRA member firm, a person must be registered with FINRA, pass the right exams, keep their registration form accurate and complete continuing education every year.
+
+### Who must register (FINRA Rule 1210)
+
+- **Each person engaged in the investment banking or securities business** of a member firm must be registered with FINRA.
+- A representative passes the **SIE** plus a representative-level qualification exam (such as the Series 7).
+- A firm generally needs **at least two officers or partners registered as General Securities Principals** (a firm with only one associated person is the exception).
+- Firms may also keep **permissive registrations** for associated persons who don't strictly need them.
+
+### The SIE exam
+
+| Question | Answer |
+| --- | --- |
+| Need a firm to take it? | **No.** Anyone can take it |
+| Format | 75 multiple-choice questions, 1 hour 45 minutes, passing score 70 |
+| Fee | $100 |
+| How long a pass lasts | **4 years** |
+| Enough to register? | **No.** You also need a qualification exam, and you must be associated with a firm to take it |
+| Wait to retake after failing | 30 days after the 1st and 2nd tries, 180 days after the 3rd. **From January 19, 2027:** 15 days and 60 days |
+
+### Form U4 and Form U5
+
+| Form | What it does | Deadlines |
+| --- | --- | --- |
+| **Form U4** | Registers the person. The **firm files it** on the person's behalf | Keep it current: amend within **30 days** of learning of a change (within **10 days** for a statutory disqualification) |
+| **Form U5** | Ends the registration when the person leaves the firm, for any reason | File within **30 days** of the end date and give the person a copy within 30 days |
+
+- After registration ends, the person stays subject to regulators' jurisdiction for **at least two years**.
+
+### When qualifications lapse
+
+- **Representative and principal exams** lapse once a person hasn't been registered for **2 years**.
+- The **SIE** lapses after **4 years**.
+- **Maintaining Qualifications Program:** a person who leaves after at least a year of registration can keep their qualifications for up to **5 years** by electing the program (when the Form U5 is filed or within 2 years after) and completing continuing education each year.
+
+### Statutory disqualification
+
+A person is **statutorily disqualified** from the industry for things like:
+
+- **Any felony** conviction, and certain misdemeanor convictions, for **10 years** from the conviction
+- An **expulsion** or **bar**, or a current **suspension**, by a regulator
+- Court **injunctions** involving securities or investment banking activity
+- Findings of **willful** violations of securities or commodities laws
+- Certain **false statements** in applications or reports to regulators
+
+A firm that wants to keep (or hire) a disqualified person must file a **Form MC-400** and go through FINRA's eligibility proceeding. Otherwise it files a Form U5 to end the association.
+
+### Continuing education (FINRA Rule 1240)
+
+| Part | Requirement |
+| --- | --- |
+| **Regulatory Element** | Every registered person completes it **every year by December 31**, for each registration they hold |
+| If it's missed | Registrations become **CE inactive**: the person must stop all work that requires registration until it's done |
+| CE inactive 2 years in a row | Registrations are **administratively terminated** |
+| **Firm Element** | Each firm does an **annual needs analysis** and keeps a **written training plan** |
+
+### Exam traps
+
+- Everyone in a member's securities or investment banking business must register.
+- SIE: no firm needed, valid 4 years, not enough alone to register.
+- Form U4 changes: 30 days (10 days for a statutory disqualification). Form U5: 30 days.
+- Exam qualifications lapse after 2 years out (the SIE after 4); the Maintaining Qualifications Program can stretch this to 5 years.
+- Any felony means a 10-year statutory disqualification.
+- Regulatory Element: every year by December 31. Missed means CE inactive; 2 years inactive means terminated.
+
+### Sources
+
+- [FINRA Rule 1210: Registration Requirements](https://www.finra.org/rules-guidance/rulebooks/finra-rules/1210)
+- [FINRA: Securities Industry Essentials Exam (SIE)](https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie)
+- [FINRA: Form U4](https://www.finra.org/registration-exams-ce/broker-dealers/registration-forms/form-u4)
+- [FINRA: Notice to Members 04-23 (Form U4 amendment deadlines)](https://www.finra.org/rules-guidance/notices/04-23)
+- [FINRA: Form U5](https://www.finra.org/registration-exams-ce/broker-dealers/registration-forms/form-u5)
+- [FINRA: Statutory Disqualification and Eligibility Proceedings](https://www.finra.org/rules-guidance/guidance/eligibility-requirements)
+- [FINRA Rule 1240: Continuing Education Requirements](https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240)
+
+## 4.2 Employee conduct and complaints
+
+> Registered people follow rules about their own brokerage accounts, outside work and political giving. They must cooperate with FINRA and work under their firm's supervision. When disputes come up, most are resolved through FINRA arbitration or mediation.
+
+### Accounts at other firms (FINRA Rule 3210)
+
+- Before opening an account at another firm, get the employer's **prior written consent**.
+- Tell the other firm **in writing** that you're associated with your employer.
+- On the employer's **written request**, the other firm must send **duplicate confirmations and statements** (or the data in them).
+- An account opened before joining needs the new employer's consent within **30 calendar days**.
+- Not covered: accounts limited to mutual funds (and other redeemable investment company shares), unit investment trusts, 529 plans and other municipal fund securities, and variable contracts.
+
+### Other conduct rules (see 3.11)
+
+| Topic | Rule |
+| --- | --- |
+| Outside business and private securities transactions | Rules 3270 and 3280 now; Rule 3290 from October 25, 2027 |
+| Gifts | $300 per person per year (FINRA Rule 3220) |
+| Borrowing from or lending to customers | Only in listed cases, some with written pre-approval (FINRA Rule 3240) |
+| Guarantees and sharing in accounts | Guarantees banned; sharing needs written approval (FINRA Rule 2150) |
+
+### Political contributions (MSRB Rule G-37)
+
+- The rule aims to cut any link between political contributions and winning municipal securities business ("pay to play").
+- A **municipal finance professional** may give up to **$250 per election** to an issuer official **they're entitled to vote for**.
+- Other contributions to an issuer official ban the firm from **municipal securities business with that issuer for 2 years**.
+
+### Cooperating with FINRA (FINRA Rule 8210)
+
+- FINRA staff can require members and associated persons to provide information **orally, in writing or electronically**, to **testify under oath**, and to let FINRA inspect and copy books and records.
+- Failing to provide information or testimony is itself a violation, and FINRA's sanctions go up to a **bar**.
+
+### Supervision (FINRA Rule 3110)
+
+- Firms keep **written supervisory procedures** and designate **offices of supervisory jurisdiction (OSJs)**, such as offices that execute orders or give final approval to new accounts.
+- A **registered principal** reviews transactions and correspondence.
+- Every registered representative and principal takes part in a **compliance meeting or interview at least once a year**.
+- **Inspections:** every OSJ at least **annually**; non-supervisory branch offices at least **every three years**; non-branch locations on a regular periodic schedule.
+
+### Arbitration and mediation
+
+- **Predispute arbitration agreements (FINRA Rule 2268):** most account agreements require customers to arbitrate. The agreement must say that the parties are **giving up the right to sue in court**, that **awards are generally final and binding**, that discovery is more limited, and that arbitrators don't have to explain their reasoning. A highlighted statement goes right before the signature line, and the customer gets a copy **within 30 days** of signing (or within 10 business days of asking for one).
+- Customers can request FINRA arbitration even without such an agreement.
+- **Industry disputes** (firm vs. firm, firm vs. employee, employee vs. employee) **must be arbitrated**. Statutory employment discrimination claims, certain whistleblower claims, and sexual assault or harassment claims aren't required to be arbitrated, though the parties can agree to it.
+- **Time limit:** a claim isn't eligible for arbitration once **six years** have passed since the event.
+
+| Claim size (excluding interest and expenses) | Arbitrators |
+| --- | --- |
+| $50,000 or less | One. **Simplified arbitration**, decided on the papers unless the customer asks for a hearing |
+| Over $50,000 to $100,000 | One, unless the parties agree in writing to three |
+| Over $100,000, or not stated | Three, unless the parties agree in writing to one |
+
+- **Mediation** is **voluntary and non-binding**: a mediator helps the sides settle but can't impose a result, and either side can stop at any time.
+
+### FINRA discipline
+
+- Enforcement often **settles** a case with a **Letter of Acceptance, Waiver and Consent (AWC)**.
+- Otherwise it files a **complaint** with the Office of Hearing Officers, and a **three-person hearing panel** (a Hearing Officer and two industry panelists) hears the case.
+- Appeals go to the **National Adjudicatory Council (NAC)**. A firm or person can then appeal FINRA's final decision to the **SEC**, and then to **federal court**.
+- **Sanctions (FINRA Rule 8310):** censure, fine, suspension, expulsion, bar, cease-and-desist orders and other fitting sanctions. A bar, expulsion or current suspension also means statutory disqualification (see 4.1).
+
+### Exam traps
+
+- Account at another firm: employer's prior written consent; tell the other firm; duplicate statements on request.
+- G-37: $250 per election, only to officials you can vote for; otherwise a 2-year ban on business with that issuer.
+- Rule 8210: you must answer FINRA. Refusing is a violation.
+- Inspections: OSJ every year; non-supervisory branch every 3 years.
+- Arbitration awards are final and binding; mediation is non-binding.
+- Simplified arbitration: $50,000 or less, one arbitrator.
+- Arbitration time limit: 6 years.
+- Discipline path: hearing panel, then NAC, then SEC, then federal court.
+
+### Sources
+
+- [FINRA Rule 3210: Accounts At Other Broker-Dealers and Financial Institutions](https://www.finra.org/rules-guidance/rulebooks/finra-rules/3210)
+- [FINRA: Regulatory Notice 26-05 (gift limit)](https://www.finra.org/rules-guidance/notices/26-05)
+- [FINRA: Regulatory Notice 26-20 (Rule 3290)](https://www.finra.org/rules-guidance/notices/26-20)
+- [MSRB Rule G-37: Political Contributions](https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-37)
+- [MSRB: Review of Rule G-37](https://www.msrb.org/MSRB-Review-Rule-G-37)
+- [FINRA Rule 8210: Provision of Information and Testimony](https://www.finra.org/rules-guidance/rulebooks/finra-rules/8210)
+- [FINRA Rule 3110: Supervision](https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110)
+- [FINRA Rule 2268: Requirements When Using Predispute Arbitration Agreements](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2268)
+- [FINRA: Regulatory Notice 16-25 (customers' right to FINRA arbitration)](https://www.finra.org/rules-guidance/notices/16-25)
+- [FINRA Rule 13200: Required Arbitration (industry disputes)](https://www.finra.org/rules-guidance/rulebooks/finra-rules/13200)
+- [FINRA Rule 13201: Claims Not Required to Be Arbitrated](https://www.finra.org/rules-guidance/rulebooks/finra-rules/13201)
+- [FINRA Rule 12206: Time Limits](https://www.finra.org/rules-guidance/rulebooks/finra-rules/12206)
+- [FINRA Rule 12401: Number of Arbitrators](https://www.finra.org/rules-guidance/rulebooks/finra-rules/12401)
+- [FINRA Rule 12800: Simplified Arbitration](https://www.finra.org/rules-guidance/rulebooks/finra-rules/12800)
+- [FINRA: Investor's Guide to Securities Industry Disputes (PDF)](https://www.finra.org/sites/default/files/Investors_Guide_to_Securities_Industry_Disputes.pdf)
+- [FINRA: What to Expect, FINRA's Dispute Resolution Process (PDF)](https://www.finra.org/sites/default/files/Education/p117486.pdf)
+- [FINRA: Enforcement](https://www.finra.org/rules-guidance/enforcement)
+- [FINRA: Adjudications and Decisions](https://www.finra.org/rules-guidance/adjudication-decisions)
+- [FINRA: National Adjudicatory Council](https://www.finra.org/rules-guidance/adjudication-decisions/national-adjudicatory-council-nac)
+- [FINRA Rule 8310: Sanctions for Violation of the Rules](https://www.finra.org/rules-guidance/rulebooks/finra-rules/8310)
+
+## 4.3 Reportable events
+
+> Regulators and investors rely on accurate disclosure. Registered people report events on their **Form U4**; firms file a **Form U5** when someone leaves and report certain events directly under **FINRA Rule 4530**. Much of this shows up on **BrokerCheck**.
+
+### What Form U4 asks about
+
+| Questions | Cover |
+| --- | --- |
+| 14A–14B Criminal | Felony **charges** and convictions; certain misdemeanors, such as ones involving investments or fraud |
+| 14C–14G Regulatory | Findings and orders by the SEC, CFTC, other regulators and SROs; pending regulatory proceedings and investigations |
+| 14H Civil judicial | Investment-related injunctions and findings, and pending investment-related civil actions |
+| 14I Customer disputes | Complaints, arbitrations and lawsuits alleging sales practice violations |
+| 14J Termination | Leaving a job after allegations of investment-related violations, fraud or failure to supervise |
+| 14K Financial | Bankruptcy, a compromise with creditors, or a SIPA trustee within the past **10 years** |
+| 14L Bonding | A bonding company denied, paid out on or revoked a bond |
+| 14M Judgments and liens | **Unsatisfied** judgments or liens |
+
+#### Customer dispute thresholds (question 14I)
+
+- A pending arbitration or lawsuit alleging sales practice violations: report it.
+- An arbitration award or civil judgment against the person: report it **regardless of amount**.
+- A complaint, arbitration or lawsuit **settled for $15,000 or more**: report it.
+- A **written** complaint in the past **24 months** alleging sales practice violations and claiming **$5,000 or more** in damages: report it (if no amount is claimed, report it unless the firm decides in good faith the damages would be under $5,000).
+
+### Deadlines for the forms
+
+| Filing | Deadline |
+| --- | --- |
+| Form U4 amendment | Within **30 days** of learning the facts |
+| Form U4 amendment for a statutory disqualification | Within **10 days** |
+| Form U5 when someone leaves | Within **30 days**; copy to the person within 30 days |
+| Form U5 amendment | Whenever the firm learns facts that make an earlier U5 inaccurate or incomplete |
+
+### Firm reporting under FINRA Rule 4530
+
+| Part | What the firm reports | When |
+| --- | --- | --- |
+| **4530(a)** | Listed events, such as a **written customer complaint alleging theft, misappropriation or forgery**; a securities-related civil action or arbitration resolved by judgment, award or settlement over **$15,000** (over **$25,000** when the firm itself is the party); a **statutory disqualification**; and certain criminal and regulatory events | Within **30 calendar days** after the firm knows or should have known |
+| **4530(b)** | The firm's own conclusion that it or an associated person **violated** securities laws or rules (limited to conduct with widespread impact, or other serious matters the rule describes) | Within **30 calendar days** |
+| **4530(c)** | **Copies** of certain criminal complaints, private securities civil complaints, and arbitration claims filed outside FINRA | Promptly |
+| **4530(d)** | **Statistical summaries** of written customer complaints | **Quarterly**, by the **15th day of the month after** the quarter |
+
+### BrokerCheck
+
+- A **free FINRA tool** that shows whether a person or firm is registered, plus **employment history, licenses, regulatory actions, and customer complaints and arbitrations**.
+- Much of the information comes from the registration forms, including Forms U4 and U5.
+- **FINRA Rule 2267:** at least once every calendar year, firms must give each customer in writing the **BrokerCheck hotline number**, the **FINRA website address**, and a statement that an investor brochure describing BrokerCheck is available.
+
+### Exam traps
+
+- Form U4 updates: 30 days; 10 days for a statutory disqualification.
+- U4 customer disputes: written complaints claiming $5,000+ (past 24 months); settlements of $15,000+; awards against the person at any amount.
+- Felony charges count, not only convictions. Bankruptcy: past 10 years. Judgments and liens: only unsatisfied ones.
+- Rule 4530: 30 calendar days for listed events; quarterly complaint statistics by the 15th of the next month.
+- Settlement reporting under 4530: over $15,000 for a person, over $25,000 when the firm is the party.
+- BrokerCheck details go to customers once a year (Rule 2267).
+
+### Sources
+
+- [FINRA: Form U4 (PDF)](https://www.finra.org/sites/default/files/2026-02/form-u4.pdf)
+- [FINRA: Form U4](https://www.finra.org/registration-exams-ce/broker-dealers/registration-forms/form-u4)
+- [FINRA: Notice to Members 04-23 (Form U4 amendment deadlines)](https://www.finra.org/rules-guidance/notices/04-23)
+- [FINRA: Statutory Disqualification and Eligibility Proceedings](https://www.finra.org/rules-guidance/guidance/eligibility-requirements)
+- [FINRA: Form U5](https://www.finra.org/registration-exams-ce/broker-dealers/registration-forms/form-u5)
+- [FINRA: Regulatory Notice 10-39 (Form U5)](https://www.finra.org/rules-guidance/notices/10-39)
+- [FINRA Rule 4530: Reporting Requirements](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530)
+- [FINRA: About BrokerCheck](https://www.finra.org/investors/investing/working-with-investment-professional/about-brokercheck)
+- [FINRA BrokerCheck](https://brokercheck.finra.org/)
+- [FINRA Rule 8312: FINRA BrokerCheck Disclosure](https://www.finra.org/rules-guidance/rulebooks/finra-rules/8312)
+- [FINRA Rule 2267: Investor Education and Protection](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2267)

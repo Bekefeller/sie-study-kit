@@ -1,0 +1,502 @@
+{
+  "section": 4,
+  "title": "Overview of the Regulatory Framework",
+  "questions": [
+    {
+      "id": "4.1-001", "topic": "4.1", "difficulty": "easy",
+      "question": "Under FINRA Rule 1210, who must be registered with FINRA?",
+      "choices": ["Only officers and directors of the member firm", "Each person engaged in a member's securities business", "Only people who hold a principal-level license", "Only employees who personally place trades for customers"],
+      "answer": 1,
+      "explanation": "Each person engaged in the investment banking or securities business of a member must be registered with FINRA.",
+      "source": {"label": "FINRA Rule 1210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1210"}
+    },
+    {
+      "id": "4.1-002", "topic": "4.1", "difficulty": "easy",
+      "question": "Do you need to be associated with a FINRA member firm to take the SIE exam?",
+      "choices": ["Yes; a member firm must sponsor every candidate", "No, but you must be enrolled in college", "No; association with a firm isn't required", "Yes, unless you already hold a state license"],
+      "answer": 2,
+      "explanation": "FINRA says association with a firm is not required to take the SIE.",
+      "source": {"label": "FINRA: Securities Industry Essentials Exam (SIE)", "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie"}
+    },
+    {
+      "id": "4.1-003", "topic": "4.1", "difficulty": "medium",
+      "question": "A candidate passes the SIE. Which statement is accurate?",
+      "choices": ["She may now act as a principal at any firm", "She may now register as a representative", "She still needs a qualification exam to register", "She may now sell mutual funds without other exams"],
+      "answer": 2,
+      "explanation": "Passing the SIE alone doesn't qualify an individual for registration. A qualification exam is also needed, and the candidate must be associated with a firm to take it.",
+      "source": {"label": "FINRA: Securities Industry Essentials Exam (SIE)", "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie"}
+    },
+    {
+      "id": "4.1-004", "topic": "4.1", "difficulty": "easy",
+      "question": "A passing SIE result stays valid for:",
+      "choices": ["2 years", "10 years", "1 year", "4 years"],
+      "answer": 3,
+      "explanation": "Passing SIE results are valid for four years.",
+      "source": {"label": "FINRA: Securities Industry Essentials Exam (SIE)", "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie"}
+    },
+    {
+      "id": "4.1-005", "topic": "4.1", "difficulty": "medium",
+      "question": "Under the waiting rules in effect through January 18, 2027, how long must a candidate wait to retake the SIE after a first failed attempt?",
+      "choices": ["60 days", "180 days", "30 days", "15 days"],
+      "answer": 2,
+      "explanation": "The wait is 30 days after the first and second unsuccessful attempts and 180 days after the third. From January 19, 2027 these become 15 days and 60 days.",
+      "source": {"label": "FINRA: Securities Industry Essentials Exam (SIE)", "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie"}
+    },
+    {
+      "id": "4.1-006", "topic": "4.1", "difficulty": "hard",
+      "question": "From January 19, 2027, after a third failed SIE attempt, a candidate must wait:",
+      "choices": ["180 days", "15 days", "60 days", "30 days"],
+      "answer": 2,
+      "explanation": "From January 19, 2027, the waits drop to 15 days (from 30) after the first and second attempts and 60 days (from 180) after the third.",
+      "source": {"label": "FINRA: Securities Industry Essentials Exam (SIE)", "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie"}
+    },
+    {
+      "id": "4.1-007", "topic": "4.1", "difficulty": "medium",
+      "question": "Who files a registered person's Form U4 with FINRA?",
+      "choices": ["The member firm, on the person's behalf", "The state securities regulator only", "The exam vendor, after the person passes", "The person, directly with the SEC"],
+      "answer": 0,
+      "explanation": "FINRA member broker-dealers must file Forms U4 on behalf of proposed associated persons under FINRA Rule 1013.",
+      "source": {"label": "FINRA: Form U4", "url": "https://www.finra.org/registration-exams-ce/broker-dealers/registration-forms/form-u4"}
+    },
+    {
+      "id": "4.1-008", "topic": "4.1", "difficulty": "medium",
+      "question": "A registered rep learns of a change that must be reported on Form U4. Generally, the Form U4 must be amended within:",
+      "choices": ["10 days", "30 days", "1 year", "60 days"],
+      "answer": 1,
+      "explanation": "Form U4 must be kept current by amendments filed not later than 30 days after learning of the facts; an amendment involving a statutory disqualification is due within 10 days.",
+      "source": {"label": "FINRA: Notice to Members 04-23", "url": "https://www.finra.org/rules-guidance/notices/04-23"}
+    },
+    {
+      "id": "4.1-009", "topic": "4.1", "difficulty": "medium",
+      "question": "If the change involves a statutory disqualification, the Form U4 amendment is due within:",
+      "choices": ["90 days", "10 days", "5 business days", "30 days"],
+      "answer": 1,
+      "explanation": "The member must amend the Form U4 within 10 days of learning of a statutory disqualifying event.",
+      "source": {"label": "FINRA: Statutory Disqualification and Eligibility Proceedings", "url": "https://www.finra.org/rules-guidance/guidance/eligibility-requirements"}
+    },
+    {
+      "id": "4.1-010", "topic": "4.1", "difficulty": "medium",
+      "question": "A rep leaves her firm. The firm must file Form U5:",
+      "choices": ["Within 10 days, with no copy to her", "Within 30 days, and give her a copy", "Within 1 year, if she joins another firm", "Only if she was fired for cause"],
+      "answer": 1,
+      "explanation": "A Form U5 must be filed within 30 days of the individual's end date whenever someone leaves for any reason, and the firm must give the individual a copy within 30 days.",
+      "source": {"label": "FINRA: Form U5", "url": "https://www.finra.org/registration-exams-ce/broker-dealers/registration-forms/form-u5"}
+    },
+    {
+      "id": "4.1-011", "topic": "4.1", "difficulty": "medium",
+      "question": "After a person's registration is terminated, the person remains subject to regulators' jurisdiction for at least:",
+      "choices": ["Five years", "Ten years", "Six months", "Two years"],
+      "answer": 3,
+      "explanation": "Individuals continue to be subject to the jurisdiction of the regulators they were registered with for at least two years after registration is terminated.",
+      "source": {"label": "FINRA: Form U5", "url": "https://www.finra.org/registration-exams-ce/broker-dealers/registration-forms/form-u5"}
+    },
+    {
+      "id": "4.1-012", "topic": "4.1", "difficulty": "medium",
+      "question": "A rep leaves the industry and doesn't elect the Maintaining Qualifications Program. Her representative exam qualification generally lapses after:",
+      "choices": ["4 years", "2 years", "6 months", "5 years"],
+      "answer": 1,
+      "explanation": "Under Rule 1210.08, representative and principal qualifications lapse after two years without registration; the SIE lapses after four years.",
+      "source": {"label": "FINRA Rule 1210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1210"}
+    },
+    {
+      "id": "4.1-013", "topic": "4.1", "difficulty": "hard",
+      "question": "Through FINRA's Maintaining Qualifications Program, a person who leaves the industry can keep exam qualifications for up to:",
+      "choices": ["10 years, with no conditions", "Life, after 1 year registered", "2 years, with no CE needed", "5 years, with annual CE"],
+      "answer": 3,
+      "explanation": "Eligible people (registered at least a year, electing at the time of the Form U5 or within two years) can keep their qualifications for up to five years by completing continuing education each year.",
+      "source": {"label": "FINRA Rule 1240", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240"}
+    },
+    {
+      "id": "4.1-014", "topic": "4.1", "difficulty": "medium",
+      "question": "Which event makes a person statutorily disqualified?",
+      "choices": ["A customer complaint that was later denied", "A personal bankruptcy filed 3 years ago", "A felony conviction within the past 10 years", "A traffic ticket issued in the last 12 months"],
+      "answer": 2,
+      "explanation": "All felony convictions and certain misdemeanor convictions are statutory disqualifications for ten years from the date of conviction.",
+      "source": {"label": "FINRA: Statutory Disqualification and Eligibility Proceedings", "url": "https://www.finra.org/rules-guidance/guidance/eligibility-requirements"}
+    },
+    {
+      "id": "4.1-015", "topic": "4.1", "difficulty": "medium",
+      "question": "Besides criminal convictions, which of these also causes statutory disqualification?",
+      "choices": ["A move to a new member firm", "A failed attempt at the SIE exam", "A bar or expulsion by a regulator", "A customer arbitration that settled"],
+      "answer": 2,
+      "explanation": "Statutory disqualification also covers expulsions, bars and current suspensions by an SRO, investment-related injunctions, willful violations and certain false statements.",
+      "source": {"label": "FINRA: Statutory Disqualification and Eligibility Proceedings", "url": "https://www.finra.org/rules-guidance/guidance/eligibility-requirements"}
+    },
+    {
+      "id": "4.1-016", "topic": "4.1", "difficulty": "hard",
+      "question": "A firm wants to keep employing a rep who has become statutorily disqualified. The firm must:",
+      "choices": ["File Form MC-400 and seek FINRA's approval", "Move the rep to a non-registered role with no filing", "Simply amend the rep's Form U4 within 30 days", "Get written consent from the rep's customers"],
+      "answer": 0,
+      "explanation": "Once a firm learns of a disqualification, it must either file a Form U5 or file an MC-400 application to sponsor the person's continued association through FINRA's eligibility proceedings.",
+      "source": {"label": "FINRA: Statutory Disqualification and Eligibility Proceedings", "url": "https://www.finra.org/rules-guidance/guidance/eligibility-requirements"}
+    },
+    {
+      "id": "4.1-017", "topic": "4.1", "difficulty": "easy",
+      "question": "Under FINRA Rule 1240, registered persons must complete the Regulatory Element of continuing education:",
+      "choices": ["Once, within 120 days of registering", "Every 3 years, on their anniversary", "Only when their firm requests it", "Every year, by December 31"],
+      "answer": 3,
+      "explanation": "The Regulatory Element must be completed annually by December 31 for each registration held.",
+      "source": {"label": "FINRA Rule 1240", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240"}
+    },
+    {
+      "id": "4.1-018", "topic": "4.1", "difficulty": "medium",
+      "question": "A rep misses the annual Regulatory Element deadline. Until she completes it, her registration is:",
+      "choices": ["Moved to her branch manager's supervision", "Unaffected, as long as she pays a late fee", "Automatically terminated by FINRA that day", "CE inactive, so she can't do registered work"],
+      "answer": 3,
+      "explanation": "A person who doesn't complete the Regulatory Element on time has their registrations deemed CE inactive and must stop all activity that requires registration until it's done.",
+      "source": {"label": "FINRA Rule 1240", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240"}
+    },
+    {
+      "id": "4.1-019", "topic": "4.1", "difficulty": "medium",
+      "question": "If a person stays CE inactive for two consecutive years, FINRA will:",
+      "choices": ["Require the person to retake only the SIE exam", "Waive the CE requirement for the next year", "Fine the person but keep registrations active", "Administratively terminate the registrations"],
+      "answer": 3,
+      "explanation": "Registrations that stay CE inactive for two consecutive years are administratively terminated.",
+      "source": {"label": "FINRA Rule 1240", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240"}
+    },
+    {
+      "id": "4.1-020", "topic": "4.1", "difficulty": "medium",
+      "question": "Under FINRA's continuing education rule, the Firm Element requires each firm to:",
+      "choices": ["Send CE certificates to customers each year", "Pay for each rep's yearly Regulatory Element", "Do an annual needs analysis and training plan", "Have every rep retake the SIE every four years"],
+      "answer": 2,
+      "explanation": "Each firm must conduct an annual needs analysis and keep a written training plan for its Firm Element program.",
+      "source": {"label": "FINRA Rule 1240", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240"}
+    },
+    {
+      "id": "4.1-021", "topic": "4.1", "difficulty": "medium",
+      "question": "Under FINRA Rule 1210, a member firm generally must have at least how many officers or partners registered as General Securities Principals?",
+      "choices": ["Five", "Three", "One", "Two"],
+      "answer": 3,
+      "explanation": "A member must have at least two officers or partners registered as General Securities Principals, unless it has only one associated person; limited-scope firms can use principal categories matching their business.",
+      "source": {"label": "FINRA Rule 1210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1210"}
+    },
+    {
+      "id": "4.2-001", "topic": "4.2", "difficulty": "easy",
+      "question": "Before opening a brokerage account at another firm, a registered rep must get:",
+      "choices": ["Her branch customers' written approval", "Permission from the SEC's regional office", "Her employer's prior written consent", "FINRA's approval of the new account"],
+      "answer": 2,
+      "explanation": "An associated person may not open an account at another firm without the prior written consent of the employing member.",
+      "source": {"label": "FINRA Rule 3210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3210"}
+    },
+    {
+      "id": "4.2-002", "topic": "4.2", "difficulty": "medium",
+      "question": "Under FINRA Rule 3210, on the employer's written request, the firm holding the rep's outside account must:",
+      "choices": ["Send duplicate confirmations and statements", "Report each trade to the SEC within a day", "Close the outside account within 30 calendar days", "Freeze the account until FINRA reviews it"],
+      "answer": 0,
+      "explanation": "The executing member must, upon written request by the employer member, transmit duplicate copies of confirmations and statements, or the transactional data in them.",
+      "source": {"label": "FINRA Rule 3210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3210"}
+    },
+    {
+      "id": "4.2-003", "topic": "4.2", "difficulty": "medium",
+      "question": "A new hire already has an account at another broker-dealer. Under Rule 3210, she must get her new employer's written consent:",
+      "choices": ["Within 30 calendar days of joining", "Only if the account is a margin account", "Within one year, at her annual review", "Before her first day of work"],
+      "answer": 0,
+      "explanation": "For an account opened before the person's association with the member, consent must be obtained within 30 calendar days of beginning the association.",
+      "source": {"label": "FINRA Rule 3210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3210"}
+    },
+    {
+      "id": "4.2-004", "topic": "4.2", "difficulty": "hard",
+      "question": "Rule 3210's consent requirement doesn't apply to an employee's account limited to:",
+      "choices": ["Mutual funds and 529 plans", "Options and other derivatives", "Common stocks and corporate bonds", "Municipal bonds and Treasury notes"],
+      "answer": 0,
+      "explanation": "The rule doesn't apply to transactions in unit investment trusts, municipal fund securities such as 529 plans, variable contracts, or redeemable securities of registered investment companies such as mutual funds.",
+      "source": {"label": "FINRA Rule 3210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3210"}
+    },
+    {
+      "id": "4.2-005", "topic": "4.2", "difficulty": "medium",
+      "question": "Under MSRB Rule G-37, a municipal finance professional may contribute without triggering a ban:",
+      "choices": ["Any amount, as long as she gives it through her political party", "Up to $250 per election to an official she can vote for", "Up to $1,000 per year to any official in her state", "Up to $250 per election to any official at all"],
+      "answer": 1,
+      "explanation": "The de minimis exception lets a municipal finance professional contribute up to $250 per candidate per election if entitled to vote for that issuer official.",
+      "source": {"label": "MSRB Rule G-37", "url": "https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-37"}
+    },
+    {
+      "id": "4.2-006", "topic": "4.2", "difficulty": "medium",
+      "question": "A municipal finance professional gives $1,000 to the mayor of a city whose bonds her firm underwrites. Under Rule G-37:",
+      "choices": ["The firm must report it but may keep doing business", "The firm can't do muni business with the city for 2 years", "She is personally fined $1,000 by the MSRB", "The firm is banned from all muni business for 6 months"],
+      "answer": 1,
+      "explanation": "Rule G-37 prohibits a dealer from engaging in municipal securities business with an issuer within two years after certain contributions to an official of that issuer by the dealer or its municipal finance professionals.",
+      "source": {"label": "MSRB: Review of Rule G-37", "url": "https://www.msrb.org/MSRB-Review-Rule-G-37"}
+    },
+    {
+      "id": "4.2-007", "topic": "4.2", "difficulty": "medium",
+      "question": "A former rep refuses to provide documents FINRA requested under Rule 8210. This:",
+      "choices": ["Is itself a violation that can lead to a bar", "Is allowed once the person has left the industry", "Only matters if a customer lost money", "Is fine if the documents belong to the old firm"],
+      "answer": 0,
+      "explanation": "Rule 8210(c) says no member or person may fail to provide information or testimony. Failing to respond is a violation, and FINRA's sanctions include a bar.",
+      "source": {"label": "FINRA Rule 8210", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/8210"}
+    },
+    {
+      "id": "4.2-008", "topic": "4.2", "difficulty": "easy",
+      "question": "Under FINRA Rule 3110, each registered representative and principal must take part in a compliance meeting or interview at least:",
+      "choices": ["Once a year", "Every 3 years", "Once a month", "Every 5 years"],
+      "answer": 0,
+      "explanation": "Each registered representative and principal must participate, no less than annually, in an interview or meeting conducted by persons the member designates.",
+      "source": {"label": "FINRA Rule 3110", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110"}
+    },
+    {
+      "id": "4.2-009", "topic": "4.2", "difficulty": "medium",
+      "question": "Under FINRA Rule 3110, a firm must inspect each office of supervisory jurisdiction (OSJ) at least:",
+      "choices": ["Every five years", "Every three years", "Annually", "Monthly"],
+      "answer": 2,
+      "explanation": "Each member must inspect every OSJ at least annually, on a calendar-year basis.",
+      "source": {"label": "FINRA Rule 3110", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110"}
+    },
+    {
+      "id": "4.2-010", "topic": "4.2", "difficulty": "medium",
+      "question": "A non-supervisory branch office must generally be inspected at least:",
+      "choices": ["Every month", "Every five years", "Every three years", "Every year"],
+      "answer": 2,
+      "explanation": "Each member must inspect every non-supervisory branch office at least every three years; non-branch locations are inspected on a regular periodic schedule.",
+      "source": {"label": "FINRA Rule 3110", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110"}
+    },
+    {
+      "id": "4.2-011", "topic": "4.2", "difficulty": "easy",
+      "question": "By signing a predispute arbitration agreement, a customer generally:",
+      "choices": ["Agrees to pay all of the firm's legal costs", "Gives up the right to file any complaint at all", "Gives up the right to sue the firm in court", "Agrees to mediation that the firm will decide"],
+      "answer": 2,
+      "explanation": "The required disclosure says all parties are giving up the right to sue each other in court, including the right to a jury trial, except as the forum's rules provide.",
+      "source": {"label": "FINRA Rule 2268", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2268"}
+    },
+    {
+      "id": "4.2-012", "topic": "4.2", "difficulty": "medium",
+      "question": "Under FINRA Rule 2268, a customer who signs an account agreement with an arbitration clause must receive a copy of it:",
+      "choices": ["Only if a dispute arises", "Within 30 days of signing", "Within 6 months of signing", "Within 1 year of signing"],
+      "answer": 1,
+      "explanation": "Within 30 days of signing, the customer must be given a copy of the agreement containing the clause; a later request must be answered within 10 business days.",
+      "source": {"label": "FINRA Rule 2268", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2268"}
+    },
+    {
+      "id": "4.2-013", "topic": "4.2", "difficulty": "medium",
+      "question": "Which statement about FINRA arbitration awards is accurate?",
+      "choices": ["They're advisory until both sides accept", "They're generally final and binding", "They must be approved by the SEC first", "They can be appealed to FINRA's NAC"],
+      "answer": 1,
+      "explanation": "Arbitration awards are generally final and binding, and a party's ability to have a court reverse or modify one is very limited.",
+      "source": {"label": "FINRA Rule 2268", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2268"}
+    },
+    {
+      "id": "4.2-014", "topic": "4.2", "difficulty": "medium",
+      "question": "A customer files a FINRA arbitration claim for $40,000. The case will be:",
+      "choices": ["Decided by one arbitrator, usually on the papers", "Heard by three arbitrators at an in-person hearing", "Decided by FINRA staff with no arbitrator", "Sent to court, since it's below the minimum"],
+      "answer": 0,
+      "explanation": "Simplified arbitration covers claims of $50,000 or less: a single public arbitrator decides on the pleadings and materials unless the customer requests a hearing.",
+      "source": {"label": "FINRA Rule 12800", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/12800"}
+    },
+    {
+      "id": "4.2-015", "topic": "4.2", "difficulty": "hard",
+      "question": "A customer's arbitration claim seeks $250,000. Unless the parties agree otherwise in writing, how many arbitrators hear it?",
+      "choices": ["One", "Two", "Five", "Three"],
+      "answer": 3,
+      "explanation": "Claims over $100,000 (or unspecified or non-monetary claims) go to three arbitrators unless the parties agree in writing to one.",
+      "source": {"label": "FINRA Rule 12401", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/12401"}
+    },
+    {
+      "id": "4.2-016", "topic": "4.2", "difficulty": "medium",
+      "question": "Under FINRA's Code of Arbitration, a claim isn't eligible for arbitration once how much time has passed since the event?",
+      "choices": ["Six years", "Ten years", "One year", "Two years"],
+      "answer": 0,
+      "explanation": "No claim is eligible for arbitration where six years have elapsed from the occurrence or event giving rise to the claim.",
+      "source": {"label": "FINRA Rule 12206", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/12206"}
+    },
+    {
+      "id": "4.2-017", "topic": "4.2", "difficulty": "medium",
+      "question": "A dispute between a broker-dealer and one of its registered reps over a commission split must be:",
+      "choices": ["Arbitrated at FINRA", "Heard in federal court", "Decided by the SEC", "Settled by the firm's CEO"],
+      "answer": 0,
+      "explanation": "Disputes arising out of business activities between members and associated persons must be arbitrated under FINRA's Industry Code, with limited exceptions.",
+      "source": {"label": "FINRA Rule 13200", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/13200"}
+    },
+    {
+      "id": "4.2-018", "topic": "4.2", "difficulty": "hard",
+      "question": "Which industry claim is not required to be arbitrated under FINRA's Code?",
+      "choices": ["A firm's claim that a rep owes a loan balance", "A dispute over a rep's unpaid commissions", "A dispute between two member firms over a trade", "A statutory employment discrimination claim"],
+      "answer": 3,
+      "explanation": "Statutory employment discrimination claims aren't required to be arbitrated; they can be arbitrated only if the parties agreed to it.",
+      "source": {"label": "FINRA Rule 13201", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/13201"}
+    },
+    {
+      "id": "4.2-019", "topic": "4.2", "difficulty": "easy",
+      "question": "Mediation through FINRA is:",
+      "choices": ["Voluntary and binding", "Mandatory but non-binding", "Mandatory and binding", "Voluntary and non-binding"],
+      "answer": 3,
+      "explanation": "Mediation is a voluntary process, and it's non-binding: the parties can walk away without settling.",
+      "source": {"label": "FINRA: Investor's Guide to Securities Industry Disputes", "url": "https://www.finra.org/sites/default/files/Investors_Guide_to_Securities_Industry_Disputes.pdf"}
+    },
+    {
+      "id": "4.2-020", "topic": "4.2", "difficulty": "medium",
+      "question": "FINRA's Enforcement staff settles many disciplinary cases using a:",
+      "choices": ["Predispute arbitration agreement", "Statement of Claim filed in the arbitration forum", "Letter of Acceptance, Waiver and Consent (AWC)", "Form U5 marked as a voluntary resignation"],
+      "answer": 2,
+      "explanation": "When Enforcement and the respondent agree on settlement terms, Enforcement sends a Letter of Acceptance, Waiver and Consent setting out findings, violations and sanctions.",
+      "source": {"label": "FINRA: Enforcement", "url": "https://www.finra.org/rules-guidance/enforcement"}
+    },
+    {
+      "id": "4.2-021", "topic": "4.2", "difficulty": "medium",
+      "question": "If a FINRA hearing panel's decision is appealed, the next level of review is the:",
+      "choices": ["National Adjudicatory Council (NAC)", "State securities administrator", "U.S. Supreme Court", "Municipal Securities Rulemaking Board"],
+      "answer": 0,
+      "explanation": "The NAC reviews initial decisions in FINRA disciplinary proceedings and may affirm, modify or reverse findings and sanctions.",
+      "source": {"label": "FINRA: National Adjudicatory Council", "url": "https://www.finra.org/rules-guidance/adjudication-decisions/national-adjudicatory-council-nac"}
+    },
+    {
+      "id": "4.2-022", "topic": "4.2", "difficulty": "medium",
+      "question": "After FINRA's final decision in a disciplinary case, a firm or individual can appeal to:",
+      "choices": ["The state attorney general's office", "The SEC, and then a federal court", "No one; FINRA decisions can't be appealed", "The MSRB, and then the U.S. Treasury"],
+      "answer": 1,
+      "explanation": "A firm or individual can appeal FINRA's decision to the SEC and then to federal court.",
+      "source": {"label": "FINRA: Adjudications and Decisions", "url": "https://www.finra.org/rules-guidance/adjudication-decisions"}
+    },
+    {
+      "id": "4.2-023", "topic": "4.2", "difficulty": "easy",
+      "question": "Which of these is not a sanction FINRA can impose?",
+      "choices": ["A suspension", "A prison sentence", "A bar from the industry", "A fine"],
+      "answer": 1,
+      "explanation": "FINRA's sanctions include censure, fines, suspension, expulsion, bars and cease-and-desist orders. Prison sentences come only from criminal courts.",
+      "source": {"label": "FINRA Rule 8310", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/8310"}
+    },
+    {
+      "id": "4.3-001", "topic": "4.3", "difficulty": "medium",
+      "question": "Which of these must a registered rep disclose on Form U4?",
+      "choices": ["A felony charge, even before any conviction", "A change in the rep's marital status", "A speeding ticket the rep paid off last month", "A personal loan from a family member"],
+      "answer": 0,
+      "explanation": "Question 14A asks whether the person has ever been convicted of or pled guilty or no contest to any felony, and separately whether they've been charged with any felony.",
+      "source": {"label": "FINRA: Form U4 (PDF)", "url": "https://www.finra.org/sites/default/files/2026-02/form-u4.pdf"}
+    },
+    {
+      "id": "4.3-002", "topic": "4.3", "difficulty": "medium",
+      "question": "On Form U4, which financial event must be disclosed?",
+      "choices": ["A bankruptcy filed within the past 10 years", "A mortgage refinanced within the past year", "A judgment against the rep that was fully paid", "A credit card balance of more than $10,000"],
+      "answer": 0,
+      "explanation": "Question 14K covers bankruptcy, a compromise with creditors or a SIPA trustee within the past 10 years; only unsatisfied judgments and liens are asked about.",
+      "source": {"label": "FINRA: Form U4 (PDF)", "url": "https://www.finra.org/sites/default/files/2026-02/form-u4.pdf"}
+    },
+    {
+      "id": "4.3-003", "topic": "4.3", "difficulty": "medium",
+      "question": "A rep has an unpaid court judgment against him. On Form U4, this is:",
+      "choices": ["Reportable only after 10 years have passed", "Not reportable, since it's a personal matter", "Reportable only if it exceeds $100,000", "Reportable, because it's unsatisfied"],
+      "answer": 3,
+      "explanation": "Question 14M asks whether there are any unsatisfied judgments or liens against the person.",
+      "source": {"label": "FINRA: Form U4 (PDF)", "url": "https://www.finra.org/sites/default/files/2026-02/form-u4.pdf"}
+    },
+    {
+      "id": "4.3-004", "topic": "4.3", "difficulty": "medium",
+      "question": "In the past 24 months, a customer sent a written complaint alleging a sales practice violation and $8,000 in damages. On Form U4, this is:",
+      "choices": ["Reportable only if the firm agrees", "Not reportable unless it's settled", "Not reportable unless arbitration is filed", "Reportable"],
+      "answer": 3,
+      "explanation": "Question 14I(3) covers written complaints in the past 24 months alleging sales practice violations with claimed damages of $5,000 or more.",
+      "source": {"label": "FINRA: Form U4 (PDF)", "url": "https://www.finra.org/sites/default/files/2026-02/form-u4.pdf"}
+    },
+    {
+      "id": "4.3-005", "topic": "4.3", "difficulty": "medium",
+      "question": "Form U4 requires reporting a customer complaint, arbitration or lawsuit alleging sales practice violations that was settled for at least:",
+      "choices": ["$100,000", "$5,000", "$15,000", "$25,000"],
+      "answer": 2,
+      "explanation": "Form U4 asks about customer complaints, arbitrations and civil litigation alleging sales practice violations that were settled for $15,000 or more (on or after May 18, 2009).",
+      "source": {"label": "FINRA: Form U4 (PDF)", "url": "https://www.finra.org/sites/default/files/2026-02/form-u4.pdf"}
+    },
+    {
+      "id": "4.3-006", "topic": "4.3", "difficulty": "hard",
+      "question": "A customer arbitration alleging sales practice violations ends in a $3,000 award against a rep. On Form U4, the award is:",
+      "choices": ["Not reportable, as it's under $5,000", "Reportable, regardless of the amount", "Not reportable, as it's under $15,000", "Reportable only if the rep can't pay it"],
+      "answer": 1,
+      "explanation": "Question 14I(1)(b) covers arbitrations or civil litigation alleging sales practice violations that resulted in an award or judgment against the person, regardless of amount.",
+      "source": {"label": "FINRA: Form U4 (PDF)", "url": "https://www.finra.org/sites/default/files/2026-02/form-u4.pdf"}
+    },
+    {
+      "id": "4.3-007", "topic": "4.3", "difficulty": "medium",
+      "question": "Which situation falls under Form U4's termination disclosure questions?",
+      "choices": ["Leaving a firm to join a competitor for higher pay", "Being let go after allegations of investment fraud", "Retiring after 30 years in the industry", "Being laid off when the branch office closed"],
+      "answer": 1,
+      "explanation": "Question 14J asks about leaving a job after allegations involving investment-related violations, fraud or failure to supervise.",
+      "source": {"label": "FINRA: Form U4 (PDF)", "url": "https://www.finra.org/sites/default/files/2026-02/form-u4.pdf"}
+    },
+    {
+      "id": "4.3-008", "topic": "4.3", "difficulty": "easy",
+      "question": "Under FINRA Rule 4530(a), a firm must report a listed event to FINRA within:",
+      "choices": ["30 calendar days", "90 calendar days", "1 year", "10 business days"],
+      "answer": 0,
+      "explanation": "Members must report promptly, and in any event within 30 calendar days after they know or should have known of the event.",
+      "source": {"label": "FINRA Rule 4530", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530"}
+    },
+    {
+      "id": "4.3-009", "topic": "4.3", "difficulty": "medium",
+      "question": "Under FINRA Rule 4530(a), which written customer complaint must the firm report to FINRA within 30 days?",
+      "choices": ["One about the branch office's parking lot", "One about slow responses to the customer's emails", "One about a fee the firm has already refunded", "One alleging theft, misappropriation or forgery"],
+      "answer": 3,
+      "explanation": "Rule 4530(a) covers written customer complaints involving allegations of theft or misappropriation of funds or securities, or of forgery.",
+      "source": {"label": "FINRA Rule 4530", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530"}
+    },
+    {
+      "id": "4.3-010", "topic": "4.3", "difficulty": "hard",
+      "question": "Under Rule 4530, a securities arbitration naming a rep must be reported when it's settled for more than:",
+      "choices": ["$15,000", "$5,000", "$50,000", "$25,000"],
+      "answer": 0,
+      "explanation": "A securities-related civil action or arbitration is reportable once disposed of by judgment, award or settlement above $15,000; the threshold is above $25,000 when the member itself is the party.",
+      "source": {"label": "FINRA Rule 4530", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530"}
+    },
+    {
+      "id": "4.3-011", "topic": "4.3", "difficulty": "hard",
+      "question": "When the member firm itself is the respondent, Rule 4530 requires reporting an arbitration settlement above:",
+      "choices": ["$15,000", "$100,000", "$25,000", "$10,000"],
+      "answer": 2,
+      "explanation": "When the member is the defendant or respondent, reporting is required only for a judgment, award or settlement above $25,000.",
+      "source": {"label": "FINRA Rule 4530", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530"}
+    },
+    {
+      "id": "4.3-012", "topic": "4.3", "difficulty": "medium",
+      "question": "After a firm concludes that one of its reps violated securities rules in a way Rule 4530(b) covers, it must report this:",
+      "choices": ["Within 30 calendar days", "At year-end only", "Within 1 business day", "Only if a customer asks"],
+      "answer": 0,
+      "explanation": "Rule 4530(b) requires reporting within 30 calendar days after the firm has concluded, or reasonably should have concluded, that a violation occurred.",
+      "source": {"label": "FINRA Rule 4530", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530"}
+    },
+    {
+      "id": "4.3-013", "topic": "4.3", "difficulty": "medium",
+      "question": "Firms report statistical information about written customer complaints to FINRA:",
+      "choices": ["Monthly, by the last business day", "Only when a complaint is in arbitration", "Annually, with the firm's audit report", "Quarterly, by the 15th of the next month"],
+      "answer": 3,
+      "explanation": "Rule 4530(d) requires statistical and summary information on written customer complaints by the 15th day of the month after each calendar quarter.",
+      "source": {"label": "FINRA Rule 4530", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530"}
+    },
+    {
+      "id": "4.3-014", "topic": "4.3", "difficulty": "medium",
+      "question": "Under FINRA Rule 4530(c), a firm must promptly file with FINRA:",
+      "choices": ["Copies of all of its customers' tax returns", "Copies of every email its reps sent that week", "Copies of certain criminal and civil complaints", "Copies of each new account form it opened"],
+      "answer": 2,
+      "explanation": "Rule 4530(c) requires copies of certain criminal complaints and indictments, private securities civil complaints naming the firm, and arbitration claims filed outside FINRA.",
+      "source": {"label": "FINRA Rule 4530", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530"}
+    },
+    {
+      "id": "4.3-015", "topic": "4.3", "difficulty": "medium",
+      "question": "After filing a Form U5, a firm learns new facts that make it inaccurate. The firm must:",
+      "choices": ["Do nothing; a filed U5 can't be changed", "File an amended Form U5", "Report it only in its next annual audit", "Ask the former rep to file a new Form U4"],
+      "answer": 1,
+      "explanation": "Firms must file an amended Form U5 when they learn of facts or circumstances that make a previously filed Form U5 inaccurate or incomplete.",
+      "source": {"label": "FINRA: Regulatory Notice 10-39", "url": "https://www.finra.org/rules-guidance/notices/10-39"}
+    },
+    {
+      "id": "4.3-016", "topic": "4.3", "difficulty": "easy",
+      "question": "What is FINRA BrokerCheck?",
+      "choices": ["A list of stocks that FINRA recommends", "A paid credit report on each investor", "FINRA's system for checking trade prices", "A free tool to research brokers and firms"],
+      "answer": 3,
+      "explanation": "BrokerCheck is a free FINRA tool for researching the professional backgrounds of investment professionals, brokerage firms and investment adviser firms.",
+      "source": {"label": "FINRA: About BrokerCheck", "url": "https://www.finra.org/investors/investing/working-with-investment-professional/about-brokercheck"}
+    },
+    {
+      "id": "4.3-017", "topic": "4.3", "difficulty": "medium",
+      "question": "Under FINRA Rule 2267, at least once every calendar year, firms must give each customer:",
+      "choices": ["A copy of every rep's Form U4 and Form U5", "The BrokerCheck hotline number and FINRA's website", "A list of all complaints filed against the firm", "The firm's audited financial statements in full"],
+      "answer": 1,
+      "explanation": "Each member must give each customer, once every calendar year in writing, the BrokerCheck hotline number, the FINRA website address and a statement about an investor brochure describing BrokerCheck.",
+      "source": {"label": "FINRA Rule 2267", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2267"}
+    },
+    {
+      "id": "4.3-018", "topic": "4.3", "difficulty": "medium",
+      "question": "Which information can investors see about a broker on BrokerCheck?",
+      "choices": ["Annual pay and commission rates", "Home address, phone and Social Security number", "Employment history, licenses and disclosures", "Personal brokerage account balances"],
+      "answer": 2,
+      "explanation": "BrokerCheck gives a snapshot of a broker's employment history, regulatory actions, licensing information, arbitrations and complaints.",
+      "source": {"label": "FINRA BrokerCheck", "url": "https://brokercheck.finra.org/"}
+    }
+  ]
+}

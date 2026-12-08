@@ -98,7 +98,7 @@ Check [FINRA's SIE page](https://www.finra.org/registration-exams-ce/qualificati
 
 ```
 index.html                     the app: one page, plain JavaScript, no build step
-assets/                        app.js and style.css
+assets/                        app.js, style.css and the fonts (Public Sans and Source Serif 4)
 content/topics.json            sections and topics, following FINRA's outline, with question targets
 content/lessons/               one Markdown lesson per topic (1.1.md, 1.2.md, ...)
 content/questions/             practice questions, one JSON file per section
@@ -117,5 +117,6 @@ scripts/build.py               validator and builder (Python standard library on
 
 - **Content** (lessons, questions, flashcards): [CC BY 4.0](LICENSE-CONTENT.md). Share or adapt it, with credit.
 - **Code:** [MIT](LICENSE).
+- **Fonts:** Public Sans and Source Serif 4, under the [SIL Open Font License](assets/fonts/). They're stored in the repo, so the site loads nothing from other websites.
 
 SIE® and Securities Industry Essentials® are registered trademarks of FINRA.
